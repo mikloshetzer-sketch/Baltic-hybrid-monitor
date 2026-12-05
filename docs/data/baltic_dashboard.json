@@ -3,53 +3,53 @@
   "title": "Baltic Hybrid Intelligence Platform",
   "subtitle": "Event-based OSINT monitoring of hybrid threats in the Baltic states and Poland",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-04T06:10:39.579731+00:00",
-  "latest_update": "2026-12-04T06:10:38.776435+00:00",
+  "generated_at": "2026-12-05T14:35:30.181119+00:00",
+  "latest_update": "2026-12-05T14:35:29.289475+00:00",
   "version": "Baltic Dashboard Data v1.7",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
   "summary": {
-    "threat_index": 23.81,
-    "threat_level": "guarded",
-    "operational_index": 26.67,
-    "early_warning_index": 12.38,
-    "event_count": 28,
-    "incident_count": 2,
+    "threat_index": 40.95,
+    "threat_level": "elevated",
+    "operational_index": 48.0,
+    "early_warning_index": 12.75,
+    "event_count": 36,
+    "incident_count": 6,
     "activity_count": 1,
-    "indicator_count": 18,
-    "assessment_count": 7,
-    "score_total": 245,
-    "average_score": 11.67,
-    "highest_score": 40,
-    "raw_item_count": 411,
-    "filtered_item_count": 214,
-    "clustered_event_count": 174,
-    "merged_item_count": 40
+    "indicator_count": 21,
+    "assessment_count": 8,
+    "score_total": 494,
+    "average_score": 17.64,
+    "highest_score": 65,
+    "raw_item_count": 457,
+    "filtered_item_count": 232,
+    "clustered_event_count": 188,
+    "merged_item_count": 44
   },
   "current_threat_picture": {
     "location_hotspot": {
-      "location": "Kaliningrad",
-      "event_count": 2,
-      "score_total": 8,
-      "highest_score": 8,
+      "location": "Baltic Sea",
+      "event_count": 1,
+      "score_total": 65,
+      "highest_score": 65,
       "basis": "explicit_event_locations"
     },
     "most_affected_country": {
       "country": "Estonia",
-      "event_count": 10,
-      "score_total": 150,
-      "highest_score": 40,
+      "event_count": 14,
+      "score_total": 238,
+      "highest_score": 65,
       "level": "low",
       "basis": "country_threat_concentration"
     },
     "key_driver": {
       "category": "sabotage",
-      "event_count": 17,
-      "score_total": 207
+      "event_count": 16,
+      "score_total": 213
     },
     "dominant_actor": {
       "actor": "Russia",
-      "event_count": 24,
-      "score_total": 197
+      "event_count": 31,
+      "score_total": 465
     },
     "semantics": {
       "location_hotspot": "Highest-scoring non-country location from event location fields inside the current 14-day window.",
@@ -61,28 +61,28 @@
     {
       "subtype": "incident",
       "label": "Incident",
-      "event_count": 2,
-      "score_total": 69,
-      "average_score": 34.5
+      "event_count": 6,
+      "score_total": 279,
+      "average_score": 46.5
     },
     {
       "subtype": "activity",
       "label": "Activity",
       "event_count": 1,
-      "score_total": 11,
-      "average_score": 11.0
+      "score_total": 17,
+      "average_score": 17.0
     },
     {
       "subtype": "indicator",
       "label": "Indicator",
-      "event_count": 18,
-      "score_total": 165,
-      "average_score": 9.17
+      "event_count": 21,
+      "score_total": 198,
+      "average_score": 9.43
     },
     {
       "subtype": "assessment",
       "label": "Assessment",
-      "event_count": 7,
+      "event_count": 8,
       "score_total": 0,
       "average_score": 0.0
     }
@@ -90,53 +90,77 @@
   "country_cards": [
     {
       "country": "Estonia",
-      "event_count": 10,
-      "incident_count": 2,
+      "event_count": 14,
+      "incident_count": 3,
       "activity_count": 0,
-      "indicator_count": 7,
-      "assessment_count": 1,
-      "score_total": 150,
-      "average_score": 16.67,
-      "highest_score": 40,
+      "indicator_count": 9,
+      "assessment_count": 2,
+      "score_total": 238,
+      "average_score": 19.83,
+      "highest_score": 65,
       "level": "low",
       "top_categories": [
         {
           "name": "sabotage",
           "count": 9
-        }
-      ],
-      "top_actors": [
+        },
         {
-          "name": "Russia",
-          "count": 8
-        }
-      ]
-    },
-    {
-      "country": "Poland",
-      "event_count": 7,
-      "incident_count": 0,
-      "activity_count": 1,
-      "indicator_count": 3,
-      "assessment_count": 3,
-      "score_total": 39,
-      "average_score": 9.75,
-      "highest_score": 13,
-      "level": "low",
-      "top_categories": [
+          "name": "gps_interference",
+          "count": 1
+        },
         {
-          "name": "sabotage",
+          "name": "border_pressure",
           "count": 1
         }
       ],
       "top_actors": [
         {
           "name": "Russia",
-          "count": 7
+          "count": 12
         },
         {
           "name": "NATO",
           "count": 2
+        }
+      ]
+    },
+    {
+      "country": "Poland",
+      "event_count": 11,
+      "incident_count": 3,
+      "activity_count": 0,
+      "indicator_count": 5,
+      "assessment_count": 3,
+      "score_total": 194,
+      "average_score": 24.25,
+      "highest_score": 45,
+      "level": "guarded",
+      "top_categories": [
+        {
+          "name": "drone_incident",
+          "count": 4
+        },
+        {
+          "name": "sabotage",
+          "count": 1
+        },
+        {
+          "name": "disinformation",
+          "count": 1
+        },
+        {
+          "name": "military_provocation",
+          "count": 1
+        }
+      ],
+      "top_actors": [
+        {
+          "name": "Russia",
+          "count": 11
+        },
+        {
+          "name": "NATO",
+          "count": 4
         },
         {
           "name": "Belarus",
@@ -145,39 +169,67 @@
       ]
     },
     {
+      "country": "Lithuania",
+      "event_count": 5,
+      "incident_count": 0,
+      "activity_count": 1,
+      "indicator_count": 2,
+      "assessment_count": 2,
+      "score_total": 25,
+      "average_score": 8.33,
+      "highest_score": 17,
+      "level": "low",
+      "top_categories": [
+        {
+          "name": "disinformation",
+          "count": 2
+        }
+      ],
+      "top_actors": [
+        {
+          "name": "Russia",
+          "count": 3
+        },
+        {
+          "name": "NATO",
+          "count": 1
+        }
+      ]
+    },
+    {
       "country": "Regional",
-      "event_count": 6,
+      "event_count": 5,
       "incident_count": 0,
       "activity_count": 0,
-      "indicator_count": 5,
+      "indicator_count": 4,
       "assessment_count": 1,
-      "score_total": 31,
-      "average_score": 6.2,
+      "score_total": 25,
+      "average_score": 6.25,
       "highest_score": 7,
       "level": "low",
       "top_categories": [
         {
           "name": "sabotage",
-          "count": 6
+          "count": 5
         }
       ],
       "top_actors": [
         {
           "name": "Russia",
-          "count": 5
+          "count": 4
         }
       ]
     },
     {
       "country": "Latvia",
-      "event_count": 2,
+      "event_count": 1,
       "incident_count": 0,
       "activity_count": 0,
       "indicator_count": 1,
-      "assessment_count": 1,
-      "score_total": 13,
-      "average_score": 13.0,
-      "highest_score": 13,
+      "assessment_count": 0,
+      "score_total": 12,
+      "average_score": 12.0,
+      "highest_score": 12,
       "level": "low",
       "top_categories": [
         {
@@ -188,31 +240,7 @@
       "top_actors": [
         {
           "name": "Russia",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "country": "Lithuania",
-      "event_count": 3,
-      "incident_count": 0,
-      "activity_count": 0,
-      "indicator_count": 2,
-      "assessment_count": 1,
-      "score_total": 12,
-      "average_score": 6.0,
-      "highest_score": 8,
-      "level": "low",
-      "top_categories": [
-        {
-          "name": "disinformation",
           "count": 1
-        }
-      ],
-      "top_actors": [
-        {
-          "name": "Russia",
-          "count": 2
         }
       ]
     }
@@ -220,47 +248,193 @@
   "category_drivers": [
     {
       "category": "sabotage",
-      "event_count": 17,
-      "score_total": 207,
-      "average_score": 12.18,
+      "event_count": 16,
+      "score_total": 213,
+      "average_score": 13.31,
       "highest_score": 40
     },
     {
-      "category": "disinformation",
+      "category": "drone_incident",
+      "event_count": 4,
+      "score_total": 146,
+      "average_score": 36.5,
+      "highest_score": 45
+    },
+    {
+      "category": "gps_interference",
       "event_count": 1,
-      "score_total": 4,
-      "average_score": 4.0,
-      "highest_score": 4
+      "score_total": 65,
+      "average_score": 65.0,
+      "highest_score": 65
+    },
+    {
+      "category": "disinformation",
+      "event_count": 3,
+      "score_total": 21,
+      "average_score": 7.0,
+      "highest_score": 13
+    },
+    {
+      "category": "military_provocation",
+      "event_count": 1,
+      "score_total": 12,
+      "average_score": 12.0,
+      "highest_score": 12
+    },
+    {
+      "category": "border_pressure",
+      "event_count": 1,
+      "score_total": 6,
+      "average_score": 6.0,
+      "highest_score": 6
     }
   ],
   "actor_drivers": [
     {
       "actor": "Russia",
-      "event_count": 24,
-      "score_total": 197,
-      "average_score": 8.21,
-      "highest_score": 40
+      "event_count": 31,
+      "score_total": 465,
+      "average_score": 15.0,
+      "highest_score": 65
+    },
+    {
+      "actor": "NATO",
+      "event_count": 7,
+      "score_total": 117,
+      "average_score": 16.71,
+      "highest_score": 65
     },
     {
       "actor": "Belarus",
       "event_count": 1,
-      "score_total": 13,
-      "average_score": 13.0,
-      "highest_score": 13
-    },
-    {
-      "actor": "NATO",
-      "event_count": 2,
-      "score_total": 9,
-      "average_score": 4.5,
-      "highest_score": 9
+      "score_total": 15,
+      "average_score": 15.0,
+      "highest_score": 15
     }
   ],
   "top_events": [
     {
-      "event_id": "b1715e94d85f1b0a",
-      "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZUh4bG9OMm85TkdXRkhUSTB4X0ZFRTVKUlV0LWo0S3lDOEhyQ0dNckVtSHNUUmUzZnJOUkFuT1N3eU10VW9GZWlIMGdJT1VRR2NZblJVZlpPQ0VXeEtwYl9yOXN4WF8xUDIycW5xX0hmUElIM1JvSV84VVhPUzFqVmpwWnpkS05zOFFUWDhKdV9zSDc5QlhWTGV4TzI2V0F5SF9IckY2aHBOSnAtaWVqVjFnbzZHQjhlTzlvSk5NdUlZR042Zk5hRk9hMmUzVmstVDdhdDlSOGMtNWNEdzhRZHNmRHFmVFg2TnJJZGZDMGdhcG9uU2pKM0o1THdYQ0M2QWlTUQ?oc=5",
+      "event_id": "124bac2a17f81af6",
+      "title": "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked—and Take War Into Russia - UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHh4WXpzb3lsVEFGUlNXX3RSMjhCMF9oWFBkN0NlWHYtdlFELTc5MXhMZ1VXQ2pIcHBhdkd0QTNoSlMxbnRnWWVsQkgwSlMybjI3UXEtQm5fU01Gb2VYazJCdk9DT3VHMHMzR0FrczNpNXBJSTRVLVJUbFJaRjNZcUtrbGR3VXJHRUw0elFYT0V2V21ZbVdJTXBMdGlRX3A1Vm9BLWYtT0JZVjZiMXo1akl0R3FxckFpcGloVmp3aEcyREcxMGxrSV9BV1BnWHFXV29CVHNrRQ?oc=5",
+      "published_at": "2026-12-04T09:00:46+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia",
+        "Lithuania"
+      ],
+      "categories": [
+        "gps_interference"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [
+        "Baltic Sea"
+      ],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "source_count": 3,
+      "confidence": "medium",
+      "confidence_score": 64,
+      "hybrid_threat_score": 65,
+      "hybrid_threat_level": "high",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland",
+        "Google News - Kaliningrad hybrid threat",
+        "Google News - Baltic GPS jamming"
+      ],
+      "related_item_count": 3
+    },
+    {
+      "event_id": "d03c9198eda717e4",
+      "title": "Czech Republic will support Poland after Russian airspace violation - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWluNkZpVmFUUW5ISkV3MHFTWHRHcjNBUlpRN08yZlF0dkx6N3A5Tk1UMEdVMHJicDgwWXJ6WEpCenRRLVV3UnZONHdmVXV2VGhDN1BuaUR2ci0zajZoaDFXTW4zSlVvNXBBV3Z1Vy1PYUtHY3M5UkhRVDlxdjlvTEd2UUlyd3hJbDZQVU9vWXNTeHF3Z2tDcm10dTRCaDA2UTlHeg?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "drone_incident"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 45,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic airspace violation Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "e76c82d49d624d8d",
+      "title": "Poland accused Russia of an intentional airspace violation by a surveillance drone - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlRKUmJGZW5aMFp2VDZHSTlIdHJtNU82Y2ZMVFNpdGRFUnJiWWpLTlBpMFNqdlVhLWFNT045Wk44aWk0aGRSTUtfZ1BsNHBCdWZvZktNM1AxYXRoV1ZWY2otS3ctUnRMNkM4dldTQTliYnQzSVpnenZnRGxEUnFvcWRzUXFmUUU?oc=5",
+      "published_at": "2026-11-24T21:20:19+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "drone_incident"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 45,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic airspace violation Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "c328983a86c28ed2",
+      "title": "Poland hands diplomatic note to Russian ambassador over 'airspace violation' - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUmpsMHRaQm5tbEw2aFNJY1Z3djVhSmt0dG56eENVOFhOa3RkWnR1blhjT21acmRHbE1LbzRkeTlpY2hia24teHVoYzlhM2h1LWkyUDQycUc1WU5yX1NzSGNRVVczOFI4TXM1c3FJNm0zVS1Rc3RmQ0lmTmM2UlFrazM3VkZyeUNPangxTzdwLU1HZTFZT3F4bFk0OGlQbHNCazY5ektSRnpWczBpbWpB?oc=5",
+      "published_at": "2026-11-24T20:14:07+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "drone_incident"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 45,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic airspace violation Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "2fb44eb4bf22ccad",
+      "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
       "published_at": "2026-12-02T00:21:00+00:00",
       "primary_country": "Estonia",
       "countries": [
@@ -286,10 +460,10 @@
       "related_item_count": 2
     },
     {
-      "event_id": "16c63019921893b7",
-      "title": "‘Closing the border does not eliminate the threat’: Estonia foils new sabotage attempt at drone plant - The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXllZUZEQ1hDaUFQbzhjbjlYR2lSNFAxNTZFRWlIYjJnU015YW5oTThxamwydlFXeE1GNjg0aGFkUTlhTXk5VF9POENNaTZSYU9fVWNsR2hsNjVONGJTNzM3dHVJRnpSNE9jZXpwSHp4RnI0RjI4VnJlS19Hc1d4VG5Bb1pOZ1VnWkg1RkRvVlhTRXpLM2l3MkhRYWtrT3BSWHNESmR5MlFIVGVLUlFsbnVyanU2RzZSTEdDTXEzejN5ay1x0gHAAUFVX3lxTE1RNDVGdWxWVGZRRFpoajF5NVdjYW0xQl9LNWJWVHhTLTU5SjBNejRaVGRDVk1XQjVIUUU0THZlVmJMTVpsLWNicUlMa0p6MzJlTHpyTnFoWFZtTVVMOXV3bUtQMUlpcUVpNjBZMllFNFdBc2p3a1ZOTFRzYXVwMTMzN1dCS2RZRE9nS2MxQjF6bjBEaHI3eWVkaU4zZG1oeWJLbWpnNVRyeW9kemlrRTIwdGpFZGY5aHlNQmNNQURfbw?oc=5",
-      "published_at": "2026-12-02T13:49:00+00:00",
+      "event_id": "8419c6e200a4e49b",
+      "title": "Estonia Shuts Border With Russia as Europe Toughens Response to Alleged Sabotage Attempt - Homeland Security Today",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU0FjQnpnSjBsa2Jwd181ZmU2NDUtbVpodk85ei1ZTlM3T0FJSzFnXzlTUmx1enFTN3QtZ19PVl91LVVDUENULXM5ajZZZk9Cd0JIS1F5Mmc1aGFicWdKVmQ3aTA2QWNETzk0OW1Falp2VUJ0Vkg0V2lNQkU2bkdyYkI4cGVVc2p4cWpjazlSMUpmdWtfMzlsZDhERVFUVFpPLXByd2xyUk1iYU83aVBMUmhGczJwalkwMlZnM0NhMjRCem9PdVY1OEJIb01VSXlPTnVlWFVvN3ZDbHZuWHBfeXVtQQ?oc=5",
+      "published_at": "2026-12-01T14:08:02+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
@@ -297,17 +471,46 @@
       "categories": [
         "sabotage"
       ],
-      "actors": [],
+      "actors": [
+        "Russia"
+      ],
       "locations": [],
       "event_type": "operational",
       "event_subtype": "incident",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 29,
+      "hybrid_threat_score": 39,
       "hybrid_threat_level": "guarded",
       "source_names": [
-        "Google News - Baltic drone incident Russia"
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "497000763119be9e",
+      "title": "DW News. . German Defense Minister Boris Pistorius is visiting Lithuania ahead of Christmas to see how preparations are going on Germany’s first brigade to be permanently deployed abroad. As Russia’s threat to NATO’s eastern flank grows, the deployment sends a clear message to Moscow: Germany is serious about its new role in helping defend its NATO allies. #dwgermanpolitics - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3MxYWJ5d1prN1JsUDJadnR1eDI3T1ZySUt4d09DcG03bTgya2VPbkNHNkw0ZVd0ajl1RmViRUhkU1FhM2dMcmhjX1IyaGY1WXBHMEN0SHpUUG9mb0NCNlo4cXIxRzFteFlQNWxxalIzc3dTcUVDSXFpWktKQmoxYkpOeENoVGRWN2hOMDVhV2twUUpPXzVkN0pHWUJFZDdjaG1ZTzFWcjV2SjNxVGtrZ283bkJCRDJLbTJzclBkbms4MTctSkwxWWNTRGxDcjFhMzdXREhVdDM0X0swUjhYOHln?oc=5",
+      "published_at": "2026-12-01T21:04:54+00:00",
+      "primary_country": "Lithuania",
+      "countries": [
+        "Lithuania"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "activity",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 17,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat"
       ],
       "related_item_count": 1
     },
@@ -333,71 +536,13 @@
       "source_count": 2,
       "confidence": "low",
       "confidence_score": 46,
-      "hybrid_threat_score": 13,
+      "hybrid_threat_score": 15,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Poland Belarus border hybrid",
-        "Google News - Baltic Russia hybrid threat"
+        "Google News - Baltic sabotage Russia"
       ],
       "related_item_count": 2
-    },
-    {
-      "event_id": "a66d6642ddc4577e",
-      "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11cVVjclhLdDlsQkpsZko5akJaWU4zbDVqbjVuazdhaHc1bkt5MHg5REJ5N2dqOGY4czVJdzFFVTZPVFJ1dUg3WkxLdDlpS09oZ0ZmVG9DZzJ5dnpfUXMxbG9rMUdYUdIBXEFVX3lxTE1Ga19hTDFWeVZFWC1ueDFyYTQyQU5tcEdkZWdNWi1iMl9FbzR2YXU0ZUg4Z0hOTm5iV0pMSTBzSVByUWNxcndvd3BFbEdVSXNicHRpSERRaDVHSGJZ?oc=5",
-      "published_at": "2026-12-01T21:10:00+00:00",
-      "primary_country": "Estonia",
-      "countries": [
-        "Estonia"
-      ],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 2,
-      "confidence": "low",
-      "confidence_score": 46,
-      "hybrid_threat_score": 13,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Google News - Baltic Russia hybrid threat"
-      ],
-      "related_item_count": 5
-    },
-    {
-      "event_id": "2e09e730cef57437",
-      "title": "Latvia tightens Russia border crossing security, but will not shut frontier - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmstLTRDT1NqaExyZy1iY2dyTmptVV9ZQ2RrdXVjRXlMQ2s2S2hjRnF0LU5HbnZUTEFfcTZMdk1uaDV6bUJvZldycDNkZjlqaTJIUmtFb25qNWc4ZEdGU2tHdUNuZ1BDejhnMWI2TUZZYXZuZHhiZk54UjhRc0xGNDVXU2NxNENUS05TX1RmYk91SEFtdEhQY21B?oc=5",
-      "published_at": "2026-12-02T12:35:19+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Estonia",
-        "Latvia"
-      ],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 13,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic critical infrastructure Russia"
-      ],
-      "related_item_count": 1
     },
     {
       "event_id": "04bd24738afe6df0",
@@ -412,7 +557,8 @@
         "sabotage"
       ],
       "actors": [
-        "Russia"
+        "Russia",
+        "NATO"
       ],
       "locations": [],
       "event_type": "warning",
@@ -420,12 +566,43 @@
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 12,
+      "hybrid_threat_score": 14,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Baltic sabotage Russia"
       ],
-      "related_item_count": 3
+      "related_item_count": 5
+    },
+    {
+      "event_id": "31286ec0898c1694",
+      "title": "Russia is spreading fake news about a \"NATO attack\" on Kaliningrad – Poland warned of a wave of disinformation - Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcnpWYUNKbFFKZnR3M3V4eHhGRGdwZzFEbEl4aGtTbnRvMk0xVW5xMzZVVHRIc1RERVlQRVJNamkwVmNDYXo5RW1BQUd0UDZQY3NNLUduRk5HYlRaeGpTbkQyWDlDNGxLcURiRGFSTmoyaWRIMXJSMmVXcC1Xc3FhU3lWQ3RBUTNUcjF3eGhOWko1dzFySGduc3o2blBxX1RBeWFTYVZ1SFBYUktxcWJ3R1lqVExjeGxqV094Y0RjTlJTVUdrbnVQbtIBxwFBVV95cUxQZkQzTWE2RWhvbHYtQUhtNUNicVNyLWRnWXhJVzhNWXJlUG5DWXZZeTU3TG50ZEdjV3VkVHBscjVxZmZucDBsMFc4M3lfRTR3dVN5U3RyZ3B5ZUhMaEd0eEFxTm1VWS03TUpkb216YVZRZThFMkZhX2pmOFViV19ZSUY2UjRIUHVCdVhaUWF0enl5SUE3VnNWMUFodDRxZWE4SlBoQU1SQlNGZFJtTjhrR0gzYlI2ZjVJOHI5ODl6MmFTUTR4X05J?oc=5",
+      "published_at": "2026-11-22T08:00:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "disinformation"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [
+        "Kaliningrad"
+      ],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 13,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic disinformation Russia"
+      ],
+      "related_item_count": 1
     },
     {
       "event_id": "1eb9b603cab9d340",
@@ -456,9 +633,9 @@
       "related_item_count": 1
     },
     {
-      "event_id": "aae81271a6940750",
-      "title": "Estonia blames Russia for sabotage attacks, closes borders - https://www.irishsun.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1NpVk1hdjM4bjEyODdUVGxkTjZWS3kwWmdPSXJQYTlwSVFSNXVVNXAyQ05FOU5NS3IyMmdLamMybWZZT3FKRlVrdzhTSjdsWWU2TG9uRHVHazNtSm1NZ0JBZ09LVndYcGc0b29ySEd1V3pGQks0N1lfel9uaUtuSTFESjIwNFd1Tkt1VWFzVGY1cm5kM0ZMTFFzb1FLQQ?oc=5",
+      "event_id": "f9313cdc2eaf667f",
+      "title": "Estonia blames Russia for sabotage attacks, closes borders - indiagazette.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQREN3WWJGY1BIcjdNT3ptUlcxdVJGSDUyOVZIWlU1Z1VrSmRKX1NyTVFnb0ZCYnJsaFA2U3VHR2pld0h2ck5RbjlyYmFmUDhaX3BDTUREd0o4ZHdDeWlvTk9kU0dib2pDLXJCaE50dXBINDM0bThqX2hwUzljR3dPV0hENkNuckpkajB6MTdSU0s4WkJyWXc?oc=5",
       "published_at": "2026-12-02T15:19:00+00:00",
       "primary_country": "Estonia",
       "countries": [
@@ -481,13 +658,69 @@
       "source_names": [
         "Google News - Baltic sabotage Russia"
       ],
-      "related_item_count": 7
+      "related_item_count": 6
     },
     {
-      "event_id": "8b8259fe1c3d1c7d",
-      "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Awani International",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1VEVk5LbEJQcmZPaWYwMldYMVJxQjZxZHJYNHZXcE1vM1pubkY0V0wzSGxFdXRSMDhRN3NlMUFTZW8tSDVZYmlfRE5yQV9sRlhIMWxCM0FUOGhPRVhCMWllaVVPa3hxaGlaTVc4UkdVSHdPRVdlWl9LSkFsTy1iUER0VklnR2dEMllzcGdFTHliVS1RWVo1b2Rtc2NsMm1PRldzTFFDRmlHbEpkdVZmNTZ6LXZHOUpNVjNwUHRSbDc?oc=5",
-      "published_at": "2026-12-02T01:03:01+00:00",
+      "event_id": "63d211e0dfac97ab",
+      "title": "Ukraine-Russia war latest: Latvia ramps up security at crossings with Russia amid growing sabotage fears - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaMW95M2tHOEtPN1JWZ2IxeTZuajlkQVFsc2NSWHlEVjVBbTBLbnNfVnNPSmt5YUFKSjEwS0ZxUHhTMmpIM0JkcmhicTFub25aNUNYWGYxUGdacDZOQ1hyVUM2Q3FOTjZjNXFraGdGcmQ4VkdURkVzdw?oc=5",
+      "published_at": "2026-12-02T15:08:15+00:00",
+      "primary_country": "Latvia",
+      "countries": [
+        "Latvia"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "267191200699d0d5",
+      "title": "Video: Estonia Shuts Border With Russia Over Suspected Sabotage - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkJ4aldVcjNTMG12bGxuc2ZoTVpyZWxRRVhMYU5UekNHMlNHcnFweTNXcEowM0tsbGh6UGpuX3l4UFZ2NGFoUUpuSnFtZlNfV1ZiNGkxV05KNDlkRW1QYW9ORE5NRHcyU01Oa2lDWmxJUTE1Wi1ILXNoLTFNRmthbGhyVW51OFZ1OFEyNHRlX0pHaFlqWmJz?oc=5",
+      "published_at": "2026-12-01T17:58:44+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 6
+    },
+    {
+      "event_id": "7fc65c4534585265",
+      "title": "Razor wire, concrete blocks seal Estonia with Russia amid sabotage saga - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GRTdrOXBKdURXcUJ3eVhXbG1TQ1ctZHBjTV9JX09YTTQ2RGdXOGdhRzdCZENPM3JYSk81TXRRS0lobmtSU3JRTzZzTC12TUJJOEJOMXkyODlUbHpheGZmVU9OUFFxd1E?oc=5",
+      "published_at": "2026-12-01T15:20:11+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
@@ -512,10 +745,10 @@
       "related_item_count": 2
     },
     {
-      "event_id": "0f0dee95edf05064",
-      "title": "Estonia Closes Russian Border for Six Months After Sabotage - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13eGxERkVSb0VFN0djMmlFMXJqTnBUb2pVaUlUcE05bWN5THNWMkYzMHBOblAwWnlFcVltT3FtRFY1Qk1tNXdDbjVWOXZvRHUxMzNTRU93MnAyX2hQXzVndUZOQTQ2MVBkV0FfQmNR?oc=5",
-      "published_at": "2026-12-01T11:26:42+00:00",
+      "event_id": "7be1672c39f7dd06",
+      "title": "Estonia Closes Russian Border Amid Allegations Of Sabotage Plot - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFNqc0szbnBSeFRreVptLWppZl9pbWpwUHJUTk1tMWJ5RmM3MnlBV3ZXZXQxdmZuU2NPeE1wVUtESkpxNEJiMVExcURGT2JYTnBra3pwbWlsUFhzbmJ1andMVHdTOFdtd0FuZzVjVm5sNVNLVVFlX0lxQVFydzVaNHJ30gGEAUFVX3lxTE9QZ3JxREJJWWRMdG94QkF5b1BkdmFVSEJTQk9zUnpHVTU2X2VWR1pIRVJHY2JqMFlLUnAxeTk2dVlqWE55VzVtMU82WjlWdmM3dlpwSThYTG0wcUFqUGJ0S0FDSTY2dWpaMEV2Y3BxQ1cxenVYMnpxVHNrNS0xLV9Yc2pvcw?oc=5",
+      "published_at": "2026-11-30T22:48:30+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
@@ -540,25 +773,27 @@
       "related_item_count": 1
     },
     {
-      "event_id": "46e981b9d6c4ea74",
-      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wTkZBWEhyWUxyWHJPbmJIZ1pVcFZwMTkwQXduY1F5bWN0c0FfZ3o4SXJyd0FtckdncnJIbFRWcHo2bjFncDYwOGhZNERnUWRlWXNaWkVsUXBpX1E?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00",
+      "event_id": "eb30c61b309fd937",
+      "title": "Russian drone violates Polish airspace deliberately, Polish defense ministry says, days after missile incursion - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFJOazFNcm1lcEg2SlduZm9OZU9aVTA3c3UtYkQtOUk3d3BSV0ExbVhkdUZ2SGF6TGNubFRlYW5qTmFVeXNoMXVnOXgtWFdDSTNSNE9LM1hmODdNWllxWEVaekd4R1BiV2dDS0VOYldoRTk3T2xLMVVyd0tTVC1TNkhoT2ZWV0g5TVJJVHRoZ0NnZTZPbXpycjNpSHExNjV3Z0xBcjJwYkRFSDNUOTVjbHVYTjU?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
       ],
-      "categories": [],
+      "categories": [
+        "military_provocation"
+      ],
       "actors": [
         "Russia"
       ],
       "locations": [],
-      "event_type": "operational",
-      "event_subtype": "activity",
+      "event_type": "warning",
+      "event_subtype": "indicator",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 11,
+      "hybrid_threat_score": 12,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Baltic airspace violation Russia"
@@ -566,10 +801,38 @@
       "related_item_count": 1
     },
     {
-      "event_id": "9b50a5e5ae01065d",
-      "title": "Another Warning for NATO’s Eastern Flank: Russian Missiles on Polish Territory - Central European Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSW1fS1lsT3FXZTE5Q1VTY1ZGWjlIVlMyMHF4dEp5TC1vRlZhUlZNZEU5a2xscHVUbUZjMHVDYnFHT2lNVWJFZk1MQ2FUbGlBZFd2RHF6dzhyV20xUkp4Y3ZZUGZyLW85TmVMVEFaZ2pneV9ZdC1IUXJRMEYyQ2VEVzdzR0dSVVh2OVZHei1uSXpwelRkWTlMVDU2WEZkb2RiODFrWW5YNTNHMEdDRUVz?oc=5",
-      "published_at": "2026-11-24T14:09:07+00:00",
+      "event_id": "725148c63a77f998",
+      "title": "Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX19VdjJFWVphYWtTX2pLMnB6WnZSU2VLTi1XbnVwZVEtdkEzQlhnejVUeEpOTXVRLTJBRzJfZlA1amVLS28yQW9ZamJjTTJ0ZERsNk5KdWdrcUd3eTZYazhzSV9ENl9tZHQ5RmlFd3cyMmdMRTBid3FSdnFPV2VHYzJVeXJvWm9MOUkwNEZZTHcxeHlobXZNYWd4SmxOY1k2cUcxUVgzY1FjSXhCUF9Ba3k4ZDRBT1JjbFU4NEdxRG44UmpVV0tnNnY0QW1OcGNGei1vZlV0RQ?oc=5",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "drone_incident"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 11,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic drone incident Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "79e4729c15ef7bba",
+      "title": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
+      "published_at": "2026-12-03T19:56:27+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
@@ -585,38 +848,10 @@
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 48,
-      "hybrid_threat_score": 9,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - NATO Eastern Flank Baltic Poland"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "0be76c3cd61112e5",
-      "title": "Lithuania Reinforces Kaliningrad Border as Nausėda Warns of Possible Russian Provocations - UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzBfdDh4Z0p2ejRZVlFmanNwcjZNaG5EU2g0YkV5M2d4S2lIMFJwaGozVHJCcGJ4V3BYZ1hxWmRXbHhJRWtMOW1LdzVlLVc3VDJjUThfR1BFUnZZZk1xd2JPR2RFRjFzRVdBVllSS1dEOEQxeUVuZ29ZczVaZFd5bG9KanB5SVU1RnBsQy0xbHk2VzFub0ZHYVlrYlA4dTRQVHF2UnJzbkJIZVM1eHFZakVFVHV6Mk9wWUUtRHo0c0pMS3NGNFE?oc=5",
-      "published_at": "2026-12-02T10:16:49+00:00",
-      "primary_country": "Lithuania",
-      "countries": [
-        "Lithuania"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [
-        "Kaliningrad"
-      ],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
       "hybrid_threat_score": 8,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - NATO Baltic hybrid threat"
+        "Google News - NATO Eastern Flank Baltic Poland"
       ],
       "related_item_count": 1
     },
@@ -671,36 +906,36 @@
       "related_item_count": 1
     },
     {
-      "event_id": "165b30b4247ac2ab",
-      "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
-      "published_at": "2026-12-02T16:45:04+00:00",
-      "primary_country": "Poland",
+      "event_id": "25590dfb60dc0194",
+      "title": "Mothers returning from parental leave face discrimination in Estonia",
+      "url": "https://news.err.ee/1610215906/mothers-returning-from-parental-leave-face-discrimination-in-estonia",
+      "published_at": "2026-12-05T07:21:00+00:00",
+      "primary_country": "Estonia",
       "countries": [
-        "Poland"
+        "Estonia"
       ],
-      "categories": [],
-      "actors": [
-        "Russia"
+      "categories": [
+        "border_pressure"
       ],
+      "actors": [],
       "locations": [],
       "event_type": "warning",
       "event_subtype": "indicator",
       "source_count": 1,
       "confidence": "low",
-      "confidence_score": 48,
+      "confidence_score": 38,
       "hybrid_threat_score": 6,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - NATO Eastern Flank Baltic Poland"
+        "ERR News Estonia"
       ],
       "related_item_count": 1
     },
     {
-      "event_id": "7e25a022c2c4d816",
-      "title": "Russia in twisted plot to 'steal data from phones and blackmail victims into sabotage' - AOL.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjJWekdqazI3LWF2SmhTUTNwbzgyaG1GTEZtQkpUaDF1Mnp4OU1FX1ZrVGZXQk5vNWdtVXAwZ1RiUDNESGRERTVNbnBKZTZFZ3VNYkFSU2FaMzdkY2x5VDBXenh3TDNSLXVZekRtQmN0Q29tcnlqeUdmdWtJN3RYbExn?oc=5",
-      "published_at": "2026-12-03T12:57:49+00:00",
+      "event_id": "6a0faaaa97e8dbb5",
+      "title": "Operation Proxy Break Exposes Russian Sabotage Network - Oj - Odessa Journal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQakY3WHU1VUsxWmtELXBzSHluWWNoRnpCeDVrbklOSjZYSUtQWDJCRFBBX1FRN285cEhOU2NpeEk3TDRVRW82bVNDS1RaQkhmRHlqbmdabnpjSm9TcWEzTFJkaEFUTDZYTS1rakoxY1p0aFkwR0tjOVJXcFo2NlNPV2xJQUZLRU9kdHMxQ09INzUxN2dFZGc?oc=5",
+      "published_at": "2026-12-04T09:56:56+00:00",
       "primary_country": "Regional",
       "countries": [],
       "categories": [
@@ -723,36 +958,10 @@
       "related_item_count": 1
     },
     {
-      "event_id": "305f6f90d60cbbf4",
-      "title": "Russia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn - CBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ha1lORlBiSTFnRHlWQ2VvMDRySVVaSmJJSnFBOWtIRU5nYkdfV2tRTGNCUDRCRElieVkwNjdpdUhESUN2TW85M3RDTFlvNDR3alVXVHRNa21wX3ItR3dpMVNuZzRrTFNXRjhQX0x3Rlc?oc=5",
-      "published_at": "2026-12-01T09:00:00+00:00",
-      "primary_country": "Regional",
-      "countries": [],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 6,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic Russia hybrid threat"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "607b62a7d5e72a40",
-      "title": "Germany confirms Russia was behind Starlink sabotage across Europe – Bild - RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzZCSG4zNVhrcnV6Vmh1S1pXcXF4VTJSTXNtMFhkNUs3SVdjckszcWRpSm4tMFQ5NVFqeF9Za3pxdTZGVW5QYWdrbzcyWWtobVhUUWM2Wm1rWF9SazkzSDlDYWhqUnVoUDVhTUpCdG5TQWI4dXd4c1FRVlN5c0d3ZFAzeC05RjIyQmRaZ0h3cHN4Wnhnenc?oc=5",
-      "published_at": "2026-11-30T16:35:00+00:00",
+      "event_id": "c9315bfb98c4b36a",
+      "title": "German intelligence links Starlink sabotage attacks across Europe to Russia, media reports - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUNMazVHMFBCcm4zWWVqY1BTbFBYYU44YWYtd1laV1FsR3JXamxiZ00yeGtuVUxMUm50eVpuVFY3YnBvbndvM00zYWwyV2daTjhqelRuNG9EMzFYcXNCY1lXRkNLMmticUg0YmZEcHhyWXdHeDY2UmpGRUV3ZUpfVDk3QjdwZGlIb3RwTTUwSTB0Z3JWSEhHRGFBMzBlX0owUkJkNDZJRTM3X2hERG9FS2FiekxYWXplNmc?oc=5",
+      "published_at": "2026-11-30T17:39:01+00:00",
       "primary_country": "Regional",
       "countries": [],
       "categories": [
@@ -801,6 +1010,58 @@
       "related_item_count": 1
     },
     {
+      "event_id": "dd9a959a3bb6bd8a",
+      "title": "Estonia warns of growing Russian hybrid threats, to close remaining road border crossings - CNA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXI3TjM0R3cwS09jUE1uNDUwZ0J5a2VYcnhfSEFxcHlKMUdNQTJPSm40b3pBdlBTc2drWFNOT2lLbDdfbU8yWVRkVklxZk41d3NUcUpZMTVlcVhQenhkMnYzdUJHZmpyZTBBODBuTkhnNzZWZDZ2cjF2dnFrYllmMmpadTZIT3FHdEEzNm83LXdZX1JfRmJhbjNnOE8yX1IyRjItZW1kVm9NS3FBem54S3hRbWJPand6?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 6,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "e7fc06d18a596673",
+      "title": "Lithuaniaâs MoD triples funding for NGO projects to combat disinformation",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3134301/lithuania-s-mod-triples-funding-for-ngo-projects-to-combat-disinformation",
+      "published_at": "2026-12-04T12:48:00+00:00",
+      "primary_country": "Lithuania",
+      "countries": [
+        "Lithuania"
+      ],
+      "categories": [
+        "disinformation"
+      ],
+      "actors": [],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 4,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "LRT English Lithuania"
+      ],
+      "related_item_count": 1
+    },
+    {
       "event_id": "37847ebc9f5bb697",
       "title": "Lithuanian MEP: Stop using the podium for political propaganda â opinion",
       "url": "https://www.lrt.lt/en/news-in-english/19/3133411/lithuanian-mep-stop-using-the-podium-for-political-propaganda-opinion",
@@ -827,17 +1088,19 @@
       "related_item_count": 1
     },
     {
-      "event_id": "41e450fb0ccf9791",
-      "title": "Russian sabotage in Europe growing more capable even as more plots are foiled, IISS finds - The International Institute for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXBqTHo2VG5JalJidXlxUVN5S2hyRnNRMW1vTkJmeDdGOGkxZjJEMHlMeHBPa0V1TXZXeWFkVGNDZlVPT0tvdlZJOXY5SHV3X3g4WUpzZWhIdzhOWGt5VjFfZ2tHQTV5X1Bsak9VeEJmNzl5Y0xpbU5Tdzhpa05hSlByX2FJcTd4UTlvYzVhdW9PZzFKOS12VFlSaFRaMnZ2emVHTWFmRkFGNU1ubDBTUl9JT3YyX1hZOS0wYkplWVliZw?oc=5",
-      "published_at": "2026-11-26T13:52:41+00:00",
-      "primary_country": "Regional",
-      "countries": [],
-      "categories": [
-        "sabotage"
+      "event_id": "de4f102c458090f9",
+      "title": "Poland beefs up its military defenses as Russian threat looms - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT3VITTRnUDdkUVlpdEE5TmhzZWxQRmFjTlAzYWRrUnZPUkM5MFVSRi1rQTU3QUNwWEhucXBxdVk5YXZ2aU96MjFvSEdYR0hBMWRsRFFqUzU1TXlQMU56TDJRRkoxZ1YwUUpBQzJXU20yQkQzWUtjTTN1aXVGSG02ZnU5OVlUUkNMdFRWc2lZX2xfdkk4bVBaVGtRMVNCTnlS?oc=5",
+      "published_at": "2026-12-03T01:06:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland",
+        "Lithuania"
       ],
+      "categories": [],
       "actors": [
-        "Russia"
+        "Russia",
+        "NATO"
       ],
       "locations": [],
       "event_type": "background",
@@ -848,42 +1111,16 @@
       "hybrid_threat_score": 0,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Google News - NATO Baltic hybrid threat"
+        "Google News - NATO Baltic hybrid threat",
+        "Google News - Suwalki Gap Russia Belarus"
       ],
       "related_item_count": 2
     },
     {
-      "event_id": "c8f2164ba8441e31",
-      "title": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMHdxd3A2VU5lVEVyWlVVTDI5YmNfRHhoSlp3bnNkZkk3V3dmR2dadTVuVkltNTNoMzlubGhTQnR1SWQ4cXJ4OUpLakRDQ1V5U1RXV0tXN1JHRnQyY3RleU9IaVMzcWhSRThFMDBOOFYwVlUybG5TQUh4QUtTYmxjMUNNVEN3N3Vaa2pUeVYzSUNmLUpZcTVXaHpvdTJrUGtHRTVMdEVCdkU3Q1ZYU3ZMT3ktVUJnX3BkWUE?oc=5",
-      "published_at": "2026-12-03T23:39:09+00:00",
-      "primary_country": "Poland",
-      "countries": [
-        "Poland"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - NATO Eastern Flank Baltic Poland"
-      ],
-      "related_item_count": 2
-    },
-    {
-      "event_id": "de4f102c458090f9",
-      "title": "Poland beefs up its military defenses as Russian threat looms - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT3VITTRnUDdkUVlpdEE5TmhzZWxQRmFjTlAzYWRrUnZPUkM5MFVSRi1rQTU3QUNwWEhucXBxdVk5YXZ2aU96MjFvSEdYR0hBMWRsRFFqUzU1TXlQMU56TDJRRkoxZ1YwUUpBQzJXU20yQkQzWUtjTTN1aXVGSG02ZnU5OVlUUkNMdFRWc2lZX2xfdkk4bVBaVGtRMVNCTnlS?oc=5",
-      "published_at": "2026-12-03T01:06:00+00:00",
+      "event_id": "b2a25b98fa1f19dd",
+      "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace - France 24",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5",
+      "published_at": "2026-12-04T15:32:16+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
@@ -904,94 +1141,66 @@
         "Google News - NATO Baltic hybrid threat"
       ],
       "related_item_count": 1
-    },
+    }
+  ],
+  "recent_events": [
     {
-      "event_id": "d1a167ef2c1be54d",
-      "title": "Threat from Poland to Russia! It will take action without waiting for NATO. - Haberler.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0ZBSmVZX2tRUmxoWERpbVFuTlJfWjF0cnRkLTdrOXZfdm1xcGFuNFR5WVU4U3dPOEszTWZmTkp4OFExcGpwdTBxYl90WDc5eGZic1pQcy1XR0ViQ1pXVG5hU085R0Etc3ZPbW5lMlZSaDVwU19aNG81dXZ6a1JCOXVySThsclE?oc=5",
-      "published_at": "2026-12-01T21:33:44+00:00",
-      "primary_country": "Poland",
+      "event_id": "25590dfb60dc0194",
+      "title": "Mothers returning from parental leave face discrimination in Estonia",
+      "url": "https://news.err.ee/1610215906/mothers-returning-from-parental-leave-face-discrimination-in-estonia",
+      "published_at": "2026-12-05T07:21:00+00:00",
+      "primary_country": "Estonia",
       "countries": [
-        "Poland"
+        "Estonia"
       ],
-      "categories": [],
-      "actors": [
-        "Russia",
-        "NATO"
+      "categories": [
+        "border_pressure"
       ],
+      "actors": [],
       "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - NATO Eastern Flank Baltic Poland"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "cd4de54dfb2fdf05",
-      "title": "Lithuania deploys more troops to Kaliningrad border over threat of Russian provocations - The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGFkQXY4LWJ3QUdMRUY1ZTloVGdFZ3djeGJMNlJ4d2h3dDdlN0VHWllPNVdIYUhmQ2ZZWmpTN0pweUdPZ05VOVlTY1JBa1BDUzZXZ3Y0RDYtdkNEelAwXzdPVzdVV2Z6NDR2clZaNks5UWJ6V1lzeXNsRG4yQmFxNU9VMXFSLXZSdHhBMmpiLWlYR1VOUkZKRlQ4REtKVVVJcm83UElZUFJEc3AtY3Uya0RQMldNbE5EbmFtaDJR0gG6AUFVX3lxTFBfQ1ZvbU5taFZqT29VQXU0X1I0TmtIWkp3eTJOTFd0cFNSaDBEZVhWRThnVzFRRVZxQ0JmZ1Z0MEtfakFfQ09lUVB3Qk5kN1hxRmE4Ym0yRWRkYXRCQ214cUdxaUFzREtpdF96MmhrazNUM29KM2U3Z0w1NjBMMi1wcW8tRHltck5zX3ZsTnZNWXBEcXhTcU1kbng4Z09PMlU0X3pGOGpZQWFmUEw4NUpKeDlCc2NsLXJlQQ?oc=5",
-      "published_at": "2026-12-02T07:04:00+00:00",
-      "primary_country": "Lithuania",
-      "countries": [
-        "Lithuania"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [
-        "Kaliningrad"
-      ],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "source_count": 2,
-      "confidence": "low",
-      "confidence_score": 46,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic Russia hybrid threat",
-        "Google News - Baltic critical infrastructure Russia"
-      ],
-      "related_item_count": 2
-    },
-    {
-      "event_id": "22d1320400232bbe",
-      "title": "Latvia tightens Russian border security due to hybrid attack fears - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2J4YmVCRjRBMHcxd0NhUUt4Mi1FQzk2eFM1ekpxQU80RXFQQVRsRjlYa2hEOXg4LXJWbzlocURkTjF3TEVFRnQ4aXBwRTZmc3A2SVYxdEsyOWRVSm1ZbWVHSkRWczVISF85azVIcXd4RmxsSEw1QUtQMU1YY0lKUWVqOUdtendtVk1QX1l2elY5V0hBcmxfd21Fc1U?oc=5",
-      "published_at": "2026-12-02T14:27:00+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Latvia"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
+      "event_type": "warning",
+      "event_subtype": "indicator",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 0,
+      "hybrid_threat_score": 6,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - Baltic sabotage Russia"
+        "ERR News Estonia"
       ],
       "related_item_count": 1
     },
     {
-      "event_id": "fc7b7d647195b060",
-      "title": "Government Office pushes back against justice chancellor on Russia border closure",
-      "url": "https://news.err.ee/1610212975/government-office-pushes-back-against-justice-chancellor-on-russia-border-closure",
-      "published_at": "2026-12-02T13:21:00+00:00",
+      "event_id": "b2a25b98fa1f19dd",
+      "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace - France 24",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5",
+      "published_at": "2026-12-04T15:32:16+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Baltic hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "1d9a66399a9528a0",
+      "title": "EDF colonel: No increase in military threat other side of the Russian border",
+      "url": "https://news.err.ee/1610215897/edf-colonel-no-increase-in-military-threat-other-side-of-the-russian-border",
+      "published_at": "2026-12-04T13:39:00+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
@@ -1012,34 +1221,119 @@
         "ERR News Estonia"
       ],
       "related_item_count": 1
-    }
-  ],
-  "recent_events": [
+    },
     {
-      "event_id": "c8f2164ba8441e31",
-      "title": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMHdxd3A2VU5lVEVyWlVVTDI5YmNfRHhoSlp3bnNkZkk3V3dmR2dadTVuVkltNTNoMzlubGhTQnR1SWQ4cXJ4OUpLakRDQ1V5U1RXV0tXN1JHRnQyY3RleU9IaVMzcWhSRThFMDBOOFYwVlUybG5TQUh4QUtTYmxjMUNNVEN3N3Vaa2pUeVYzSUNmLUpZcTVXaHpvdTJrUGtHRTVMdEVCdkU3Q1ZYU3ZMT3ktVUJnX3BkWUE?oc=5",
-      "published_at": "2026-12-03T23:39:09+00:00",
+      "event_id": "e7fc06d18a596673",
+      "title": "Lithuaniaâs MoD triples funding for NGO projects to combat disinformation",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3134301/lithuania-s-mod-triples-funding-for-ngo-projects-to-combat-disinformation",
+      "published_at": "2026-12-04T12:48:00+00:00",
+      "primary_country": "Lithuania",
+      "countries": [
+        "Lithuania"
+      ],
+      "categories": [
+        "disinformation"
+      ],
+      "actors": [],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 4,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "LRT English Lithuania"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "6a0faaaa97e8dbb5",
+      "title": "Operation Proxy Break Exposes Russian Sabotage Network - Oj - Odessa Journal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQakY3WHU1VUsxWmtELXBzSHluWWNoRnpCeDVrbklOSjZYSUtQWDJCRFBBX1FRN285cEhOU2NpeEk3TDRVRW82bVNDS1RaQkhmRHlqbmdabnpjSm9TcWEzTFJkaEFUTDZYTS1rakoxY1p0aFkwR0tjOVJXcFo2NlNPV2xJQUZLRU9kdHMxQ09INzUxN2dFZGc?oc=5",
+      "published_at": "2026-12-04T09:56:56+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 6,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "124bac2a17f81af6",
+      "title": "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked—and Take War Into Russia - UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHh4WXpzb3lsVEFGUlNXX3RSMjhCMF9oWFBkN0NlWHYtdlFELTc5MXhMZ1VXQ2pIcHBhdkd0QTNoSlMxbnRnWWVsQkgwSlMybjI3UXEtQm5fU01Gb2VYazJCdk9DT3VHMHMzR0FrczNpNXBJSTRVLVJUbFJaRjNZcUtrbGR3VXJHRUw0elFYT0V2V21ZbVdJTXBMdGlRX3A1Vm9BLWYtT0JZVjZiMXo1akl0R3FxckFpcGloVmp3aEcyREcxMGxrSV9BV1BnWHFXV29CVHNrRQ?oc=5",
+      "published_at": "2026-12-04T09:00:46+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia",
+        "Lithuania"
+      ],
+      "categories": [
+        "gps_interference"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [
+        "Baltic Sea"
+      ],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "source_count": 3,
+      "confidence": "medium",
+      "confidence_score": 64,
+      "hybrid_threat_score": 65,
+      "hybrid_threat_level": "high",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland",
+        "Google News - Kaliningrad hybrid threat",
+        "Google News - Baltic GPS jamming"
+      ],
+      "related_item_count": 3
+    },
+    {
+      "event_id": "79e4729c15ef7bba",
+      "title": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
+      "published_at": "2026-12-03T19:56:27+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
       ],
       "categories": [],
       "actors": [
-        "Russia"
+        "Russia",
+        "NATO"
       ],
       "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
+      "event_type": "warning",
+      "event_subtype": "indicator",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 48,
-      "hybrid_threat_score": 0,
+      "hybrid_threat_score": 8,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - NATO Eastern Flank Baltic Poland"
       ],
-      "related_item_count": 2
+      "related_item_count": 1
     },
     {
       "event_id": "85ecc53a5d867564",
@@ -1118,56 +1412,33 @@
       "related_item_count": 1
     },
     {
-      "event_id": "7e25a022c2c4d816",
-      "title": "Russia in twisted plot to 'steal data from phones and blackmail victims into sabotage' - AOL.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjJWekdqazI3LWF2SmhTUTNwbzgyaG1GTEZtQkpUaDF1Mnp4OU1FX1ZrVGZXQk5vNWdtVXAwZ1RiUDNESGRERTVNbnBKZTZFZ3VNYkFSU2FaMzdkY2x5VDBXenh3TDNSLXVZekRtQmN0Q29tcnlqeUdmdWtJN3RYbExn?oc=5",
-      "published_at": "2026-12-03T12:57:49+00:00",
-      "primary_country": "Regional",
-      "countries": [],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 6,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic sabotage Russia"
-      ],
-      "related_item_count": 1
-    },
-    {
       "event_id": "de4f102c458090f9",
       "title": "Poland beefs up its military defenses as Russian threat looms - NBC News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT3VITTRnUDdkUVlpdEE5TmhzZWxQRmFjTlAzYWRrUnZPUkM5MFVSRi1rQTU3QUNwWEhucXBxdVk5YXZ2aU96MjFvSEdYR0hBMWRsRFFqUzU1TXlQMU56TDJRRkoxZ1YwUUpBQzJXU20yQkQzWUtjTTN1aXVGSG02ZnU5OVlUUkNMdFRWc2lZX2xfdkk4bVBaVGtRMVNCTnlS?oc=5",
       "published_at": "2026-12-03T01:06:00+00:00",
       "primary_country": "Poland",
       "countries": [
-        "Poland"
+        "Poland",
+        "Lithuania"
       ],
       "categories": [],
       "actors": [
-        "Russia"
+        "Russia",
+        "NATO"
       ],
       "locations": [],
       "event_type": "background",
       "event_subtype": "assessment",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 56,
       "hybrid_threat_score": 0,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - NATO Baltic hybrid threat"
+        "Google News - NATO Baltic hybrid threat",
+        "Google News - Suwalki Gap Russia Belarus"
       ],
-      "related_item_count": 1
+      "related_item_count": 2
     },
     {
       "event_id": "04bd24738afe6df0",
@@ -1182,7 +1453,8 @@
         "sabotage"
       ],
       "actors": [
-        "Russia"
+        "Russia",
+        "NATO"
       ],
       "locations": [],
       "event_type": "warning",
@@ -1190,12 +1462,12 @@
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 12,
+      "hybrid_threat_score": 14,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Baltic sabotage Russia"
       ],
-      "related_item_count": 3
+      "related_item_count": 5
     },
     {
       "event_id": "1eb9b603cab9d340",
@@ -1226,35 +1498,9 @@
       "related_item_count": 1
     },
     {
-      "event_id": "165b30b4247ac2ab",
-      "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
-      "published_at": "2026-12-02T16:45:04+00:00",
-      "primary_country": "Poland",
-      "countries": [
-        "Poland"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
-      "hybrid_threat_score": 6,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - NATO Eastern Flank Baltic Poland"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "aae81271a6940750",
-      "title": "Estonia blames Russia for sabotage attacks, closes borders - https://www.irishsun.com/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1NpVk1hdjM4bjEyODdUVGxkTjZWS3kwWmdPSXJQYTlwSVFSNXVVNXAyQ05FOU5NS3IyMmdLamMybWZZT3FKRlVrdzhTSjdsWWU2TG9uRHVHazNtSm1NZ0JBZ09LVndYcGc0b29ySEd1V3pGQks0N1lfel9uaUtuSTFESjIwNFd1Tkt1VWFzVGY1cm5kM0ZMTFFzb1FLQQ?oc=5",
+      "event_id": "f9313cdc2eaf667f",
+      "title": "Estonia blames Russia for sabotage attacks, closes borders - indiagazette.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQREN3WWJGY1BIcjdNT3ptUlcxdVJGSDUyOVZIWlU1Z1VrSmRKX1NyTVFnb0ZCYnJsaFA2U3VHR2pld0h2ck5RbjlyYmFmUDhaX3BDTUREd0o4ZHdDeWlvTk9kU0dib2pDLXJCaE50dXBINDM0bThqX2hwUzljR3dPV0hENkNuckpkajB6MTdSU0s4WkJyWXc?oc=5",
       "published_at": "2026-12-02T15:19:00+00:00",
       "primary_country": "Estonia",
       "countries": [
@@ -1277,94 +1523,15 @@
       "source_names": [
         "Google News - Baltic sabotage Russia"
       ],
-      "related_item_count": 7
+      "related_item_count": 6
     },
     {
-      "event_id": "22d1320400232bbe",
-      "title": "Latvia tightens Russian border security due to hybrid attack fears - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2J4YmVCRjRBMHcxd0NhUUt4Mi1FQzk2eFM1ekpxQU80RXFQQVRsRjlYa2hEOXg4LXJWbzlocURkTjF3TEVFRnQ4aXBwRTZmc3A2SVYxdEsyOWRVSm1ZbWVHSkRWczVISF85azVIcXd4RmxsSEw1QUtQMU1YY0lKUWVqOUdtendtVk1QX1l2elY5V0hBcmxfd21Fc1U?oc=5",
-      "published_at": "2026-12-02T14:27:00+00:00",
+      "event_id": "63d211e0dfac97ab",
+      "title": "Ukraine-Russia war latest: Latvia ramps up security at crossings with Russia amid growing sabotage fears - Yahoo News Singapore",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaMW95M2tHOEtPN1JWZ2IxeTZuajlkQVFsc2NSWHlEVjVBbTBLbnNfVnNPSmt5YUFKSjEwS0ZxUHhTMmpIM0JkcmhicTFub25aNUNYWGYxUGdacDZOQ1hyVUM2Q3FOTjZjNXFraGdGcmQ4VkdURkVzdw?oc=5",
+      "published_at": "2026-12-02T15:08:15+00:00",
       "primary_country": "Latvia",
       "countries": [
-        "Latvia"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic sabotage Russia"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "16c63019921893b7",
-      "title": "‘Closing the border does not eliminate the threat’: Estonia foils new sabotage attempt at drone plant - The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXllZUZEQ1hDaUFQbzhjbjlYR2lSNFAxNTZFRWlIYjJnU015YW5oTThxamwydlFXeE1GNjg0aGFkUTlhTXk5VF9POENNaTZSYU9fVWNsR2hsNjVONGJTNzM3dHVJRnpSNE9jZXpwSHp4RnI0RjI4VnJlS19Hc1d4VG5Bb1pOZ1VnWkg1RkRvVlhTRXpLM2l3MkhRYWtrT3BSWHNESmR5MlFIVGVLUlFsbnVyanU2RzZSTEdDTXEzejN5ay1x0gHAAUFVX3lxTE1RNDVGdWxWVGZRRFpoajF5NVdjYW0xQl9LNWJWVHhTLTU5SjBNejRaVGRDVk1XQjVIUUU0THZlVmJMTVpsLWNicUlMa0p6MzJlTHpyTnFoWFZtTVVMOXV3bUtQMUlpcUVpNjBZMllFNFdBc2p3a1ZOTFRzYXVwMTMzN1dCS2RZRE9nS2MxQjF6bjBEaHI3eWVkaU4zZG1oeWJLbWpnNVRyeW9kemlrRTIwdGpFZGY5aHlNQmNNQURfbw?oc=5",
-      "published_at": "2026-12-02T13:49:00+00:00",
-      "primary_country": "Estonia",
-      "countries": [
-        "Estonia"
-      ],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [],
-      "locations": [],
-      "event_type": "operational",
-      "event_subtype": "incident",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 29,
-      "hybrid_threat_level": "guarded",
-      "source_names": [
-        "Google News - Baltic drone incident Russia"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "fc7b7d647195b060",
-      "title": "Government Office pushes back against justice chancellor on Russia border closure",
-      "url": "https://news.err.ee/1610212975/government-office-pushes-back-against-justice-chancellor-on-russia-border-closure",
-      "published_at": "2026-12-02T13:21:00+00:00",
-      "primary_country": "Estonia",
-      "countries": [
-        "Estonia"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "ERR News Estonia"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "2e09e730cef57437",
-      "title": "Latvia tightens Russia border crossing security, but will not shut frontier - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmstLTRDT1NqaExyZy1iY2dyTmptVV9ZQ2RrdXVjRXlMQ2s2S2hjRnF0LU5HbnZUTEFfcTZMdk1uaDV6bUJvZldycDNkZjlqaTJIUmtFb25qNWc4ZEdGU2tHdUNuZ1BDejhnMWI2TUZZYXZuZHhiZk54UjhRc0xGNDVXU2NxNENUS05TX1RmYk91SEFtdEhQY21B?oc=5",
-      "published_at": "2026-12-02T12:35:19+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Estonia",
         "Latvia"
       ],
       "categories": [
@@ -1379,38 +1546,10 @@
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 13,
+      "hybrid_threat_score": 12,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Baltic critical infrastructure Russia"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "0be76c3cd61112e5",
-      "title": "Lithuania Reinforces Kaliningrad Border as Nausėda Warns of Possible Russian Provocations - UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzBfdDh4Z0p2ejRZVlFmanNwcjZNaG5EU2g0YkV5M2d4S2lIMFJwaGozVHJCcGJ4V3BYZ1hxWmRXbHhJRWtMOW1LdzVlLVc3VDJjUThfR1BFUnZZZk1xd2JPR2RFRjFzRVdBVllSS1dEOEQxeUVuZ29ZczVaZFd5bG9KanB5SVU1RnBsQy0xbHk2VzFub0ZHYVlrYlA4dTRQVHF2UnJzbkJIZVM1eHFZakVFVHV6Mk9wWUUtRHo0c0pMS3NGNFE?oc=5",
-      "published_at": "2026-12-02T10:16:49+00:00",
-      "primary_country": "Lithuania",
-      "countries": [
-        "Lithuania"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [
-        "Kaliningrad"
-      ],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
-      "hybrid_threat_score": 8,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - NATO Baltic hybrid threat"
       ],
       "related_item_count": 1
     },
@@ -1439,7 +1578,7 @@
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Baltic Russia hybrid threat",
-        "Google News - Baltic critical infrastructure Russia"
+        "Google News - Baltic sabotage Russia"
       ],
       "related_item_count": 2
     },
@@ -1465,46 +1604,47 @@
       "source_count": 2,
       "confidence": "low",
       "confidence_score": 46,
-      "hybrid_threat_score": 13,
+      "hybrid_threat_score": 15,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - Poland Belarus border hybrid",
-        "Google News - Baltic Russia hybrid threat"
-      ],
-      "related_item_count": 2
-    },
-    {
-      "event_id": "8b8259fe1c3d1c7d",
-      "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Awani International",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1VEVk5LbEJQcmZPaWYwMldYMVJxQjZxZHJYNHZXcE1vM1pubkY0V0wzSGxFdXRSMDhRN3NlMUFTZW8tSDVZYmlfRE5yQV9sRlhIMWxCM0FUOGhPRVhCMWllaVVPa3hxaGlaTVc4UkdVSHdPRVdlWl9LSkFsTy1iUER0VklnR2dEMllzcGdFTHliVS1RWVo1b2Rtc2NsMm1PRldzTFFDRmlHbEpkdVZmNTZ6LXZHOUpNVjNwUHRSbDc?oc=5",
-      "published_at": "2026-12-02T01:03:01+00:00",
-      "primary_country": "Estonia",
-      "countries": [
-        "Estonia"
-      ],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 12,
-      "hybrid_threat_level": "low",
-      "source_names": [
         "Google News - Baltic sabotage Russia"
       ],
       "related_item_count": 2
     },
     {
-      "event_id": "b1715e94d85f1b0a",
-      "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZUh4bG9OMm85TkdXRkhUSTB4X0ZFRTVKUlV0LWo0S3lDOEhyQ0dNckVtSHNUUmUzZnJOUkFuT1N3eU10VW9GZWlIMGdJT1VRR2NZblJVZlpPQ0VXeEtwYl9yOXN4WF8xUDIycW5xX0hmUElIM1JvSV84VVhPUzFqVmpwWnpkS05zOFFUWDhKdV9zSDc5QlhWTGV4TzI2V0F5SF9IckY2aHBOSnAtaWVqVjFnbzZHQjhlTzlvSk5NdUlZR042Zk5hRk9hMmUzVmstVDdhdDlSOGMtNWNEdzhRZHNmRHFmVFg2TnJJZGZDMGdhcG9uU2pKM0o1THdYQ0M2QWlTUQ?oc=5",
+      "event_id": "dda4aa8354b3091e",
+      "title": "Lithuania bolsters Kaliningrad border amid Russia’s hybrid threats - TVP World",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHVuVTVFdDVLMGJZRFFWdi10bjBrVnNxT2otdGwxMFlMcTd6S19YcjhjLVFLRGU1QVNhWnByREM0QUlmVFJieTZLQU9vZlhpQ28yTlBlMVpnMl9LR3cybUpQcENDVFNEbEZvUVBldnd3VkVkQ0hpOWFyc1BHX2s1WUNUbXhjZGZMN0lDNWJnNFhQSjNDQ3NMbW1aRmU2ZU9HWmxNczItdGgzdw?oc=5",
+      "published_at": "2026-12-02T06:34:00+00:00",
+      "primary_country": "Lithuania",
+      "countries": [
+        "Lithuania"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [
+        "Kaliningrad"
+      ],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "source_count": 2,
+      "confidence": "low",
+      "confidence_score": 46,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia",
+        "Google News - Kaliningrad hybrid threat"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "2fb44eb4bf22ccad",
+      "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
       "published_at": "2026-12-02T00:21:00+00:00",
       "primary_country": "Estonia",
       "countries": [
@@ -1532,8 +1672,8 @@
     {
       "event_id": "d1a167ef2c1be54d",
       "title": "Threat from Poland to Russia! It will take action without waiting for NATO. - Haberler.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0ZBSmVZX2tRUmxoWERpbVFuTlJfWjF0cnRkLTdrOXZfdm1xcGFuNFR5WVU4U3dPOEszTWZmTkp4OFExcGpwdTBxYl90WDc5eGZic1pQcy1XR0ViQ1pXVG5hU085R0Etc3ZPbW5lMlZSaDVwU19aNG81dXZ6a1JCOXVySThsclE?oc=5",
-      "published_at": "2026-12-01T21:33:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWdYMlJkeUFraTA2RDVkN2laVS1pR19nazMtZXMzMHlXQkpYVDNXN2tVZ1lteXpjT2ZUSnVId3p4Q0tfTkdONHlfR2hDZmU0cUxmRXZBT1pFaHM5a2JBcE1ydWpxekpMZVZCYlNmR2pfaEc3SUhCNklmbl9oRnU1aEZPNkxtT3BU?oc=5",
+      "published_at": "2026-12-01T21:48:45+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
@@ -1557,10 +1697,37 @@
       "related_item_count": 1
     },
     {
-      "event_id": "a66d6642ddc4577e",
-      "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11cVVjclhLdDlsQkpsZko5akJaWU4zbDVqbjVuazdhaHc1bkt5MHg5REJ5N2dqOGY4czVJdzFFVTZPVFJ1dUg3WkxLdDlpS09oZ0ZmVG9DZzJ5dnpfUXMxbG9rMUdYUdIBXEFVX3lxTE1Ga19hTDFWeVZFWC1ueDFyYTQyQU5tcEdkZWdNWi1iMl9FbzR2YXU0ZUg4Z0hOTm5iV0pMSTBzSVByUWNxcndvd3BFbEdVSXNicHRpSERRaDVHSGJZ?oc=5",
-      "published_at": "2026-12-01T21:10:00+00:00",
+      "event_id": "497000763119be9e",
+      "title": "DW News. . German Defense Minister Boris Pistorius is visiting Lithuania ahead of Christmas to see how preparations are going on Germany’s first brigade to be permanently deployed abroad. As Russia’s threat to NATO’s eastern flank grows, the deployment sends a clear message to Moscow: Germany is serious about its new role in helping defend its NATO allies. #dwgermanpolitics - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3MxYWJ5d1prN1JsUDJadnR1eDI3T1ZySUt4d09DcG03bTgya2VPbkNHNkw0ZVd0ajl1RmViRUhkU1FhM2dMcmhjX1IyaGY1WXBHMEN0SHpUUG9mb0NCNlo4cXIxRzFteFlQNWxxalIzc3dTcUVDSXFpWktKQmoxYkpOeENoVGRWN2hOMDVhV2twUUpPXzVkN0pHWUJFZDdjaG1ZTzFWcjV2SjNxVGtrZ283bkJCRDJLbTJzclBkbms4MTctSkwxWWNTRGxDcjFhMzdXREhVdDM0X0swUjhYOHln?oc=5",
+      "published_at": "2026-12-01T21:04:54+00:00",
+      "primary_country": "Lithuania",
+      "countries": [
+        "Lithuania"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "activity",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 17,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "267191200699d0d5",
+      "title": "Video: Estonia Shuts Border With Russia Over Suspected Sabotage - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkJ4aldVcjNTMG12bGxuc2ZoTVpyZWxRRVhMYU5UekNHMlNHcnFweTNXcEowM0tsbGh6UGpuX3l4UFZ2NGFoUUpuSnFtZlNfV1ZiNGkxV05KNDlkRW1QYW9ORE5NRHcyU01Oa2lDWmxJUTE1Wi1ILXNoLTFNRmthbGhyVW51OFZ1OFEyNHRlX0pHaFlqWmJz?oc=5",
+      "published_at": "2026-12-01T17:58:44+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
@@ -1574,22 +1741,103 @@
       "locations": [],
       "event_type": "warning",
       "event_subtype": "indicator",
-      "source_count": 2,
+      "source_count": 1,
       "confidence": "low",
-      "confidence_score": 46,
-      "hybrid_threat_score": 13,
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Google News - Baltic Russia hybrid threat"
+        "Google News - Baltic sabotage Russia"
       ],
-      "related_item_count": 5
+      "related_item_count": 6
     },
     {
-      "event_id": "0f0dee95edf05064",
-      "title": "Estonia Closes Russian Border for Six Months After Sabotage - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13eGxERkVSb0VFN0djMmlFMXJqTnBUb2pVaUlUcE05bWN5THNWMkYzMHBOblAwWnlFcVltT3FtRFY1Qk1tNXdDbjVWOXZvRHUxMzNTRU93MnAyX2hQXzVndUZOQTQ2MVBkV0FfQmNR?oc=5",
-      "published_at": "2026-12-01T11:26:42+00:00",
+      "event_id": "7fc65c4534585265",
+      "title": "Razor wire, concrete blocks seal Estonia with Russia amid sabotage saga - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GRTdrOXBKdURXcUJ3eVhXbG1TQ1ctZHBjTV9JX09YTTQ2RGdXOGdhRzdCZENPM3JYSk81TXRRS0lobmtSU3JRTzZzTC12TUJJOEJOMXkyODlUbHpheGZmVU9OUFFxd1E?oc=5",
+      "published_at": "2026-12-01T15:20:11+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "8419c6e200a4e49b",
+      "title": "Estonia Shuts Border With Russia as Europe Toughens Response to Alleged Sabotage Attempt - Homeland Security Today",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU0FjQnpnSjBsa2Jwd181ZmU2NDUtbVpodk85ei1ZTlM3T0FJSzFnXzlTUmx1enFTN3QtZ19PVl91LVVDUENULXM5ajZZZk9Cd0JIS1F5Mmc1aGFicWdKVmQ3aTA2QWNETzk0OW1Falp2VUJ0Vkg0V2lNQkU2bkdyYkI4cGVVc2p4cWpjazlSMUpmdWtfMzlsZDhERVFUVFpPLXByd2xyUk1iYU83aVBMUmhGczJwalkwMlZnM0NhMjRCem9PdVY1OEJIb01VSXlPTnVlWFVvN3ZDbHZuWHBfeXVtQQ?oc=5",
+      "published_at": "2026-12-01T14:08:02+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 39,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "10421b33604575fb",
+      "title": "Estonia closes Russia border for six months amid 'hybrid war' allegations - Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tQzFOSUpTSDFrNEVTRjdTR21ueFFrRHNxaUNWOFEtaWtKcUZZRkFLT3pENkc2M21qM0IyOTU2bE0tUjhHZFJTV0xONUlkRWpBcDBhLUVHU0ppN0F6WjFhVEZHa0pDVGPSAVxBVV95cUxPWTM5NXBFNTFnRHhWVTNTa1RqS2NqZy1Mc0NOVzlYYTgzeEltS1dkUUlwQXE4RmV3elNPOEc4ZlU1b1Nmdy1JbFlPdHRJNm5pTXkwcnBuNl9BSHprMw?oc=5",
+      "published_at": "2026-12-01T04:00:00+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "7be1672c39f7dd06",
+      "title": "Estonia Closes Russian Border Amid Allegations Of Sabotage Plot - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFNqc0szbnBSeFRreVptLWppZl9pbWpwUHJUTk1tMWJ5RmM3MnlBV3ZXZXQxdmZuU2NPeE1wVUtESkpxNEJiMVExcURGT2JYTnBra3pwbWlsUFhzbmJ1andMVHdTOFdtd0FuZzVjVm5sNVNLVVFlX0lxQVFydzVaNHJ30gGEAUFVX3lxTE9QZ3JxREJJWWRMdG94QkF5b1BkdmFVSEJTQk9zUnpHVTU2X2VWR1pIRVJHY2JqMFlLUnAxeTk2dVlqWE55VzVtMU82WjlWdmM3dlpwSThYTG0wcUFqUGJ0S0FDSTY2dWpaMEV2Y3BxQ1cxenVYMnpxVHNrNS0xLV9Yc2pvcw?oc=5",
+      "published_at": "2026-11-30T22:48:30+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
@@ -1614,36 +1862,10 @@
       "related_item_count": 1
     },
     {
-      "event_id": "305f6f90d60cbbf4",
-      "title": "Russia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn - CBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ha1lORlBiSTFnRHlWQ2VvMDRySVVaSmJJSnFBOWtIRU5nYkdfV2tRTGNCUDRCRElieVkwNjdpdUhESUN2TW85M3RDTFlvNDR3alVXVHRNa21wX3ItR3dpMVNuZzRrTFNXRjhQX0x3Rlc?oc=5",
-      "published_at": "2026-12-01T09:00:00+00:00",
-      "primary_country": "Regional",
-      "countries": [],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 6,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic Russia hybrid threat"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "607b62a7d5e72a40",
-      "title": "Germany confirms Russia was behind Starlink sabotage across Europe – Bild - RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzZCSG4zNVhrcnV6Vmh1S1pXcXF4VTJSTXNtMFhkNUs3SVdjckszcWRpSm4tMFQ5NVFqeF9Za3pxdTZGVW5QYWdrbzcyWWtobVhUUWM2Wm1rWF9SazkzSDlDYWhqUnVoUDVhTUpCdG5TQWI4dXd4c1FRVlN5c0d3ZFAzeC05RjIyQmRaZ0h3cHN4Wnhnenc?oc=5",
-      "published_at": "2026-11-30T16:35:00+00:00",
+      "event_id": "c9315bfb98c4b36a",
+      "title": "German intelligence links Starlink sabotage attacks across Europe to Russia, media reports - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUNMazVHMFBCcm4zWWVqY1BTbFBYYU44YWYtd1laV1FsR3JXamxiZ00yeGtuVUxMUm50eVpuVFY3YnBvbndvM00zYWwyV2daTjhqelRuNG9EMzFYcXNCY1lXRkNLMmticUg0YmZEcHhyWXdHeDY2UmpGRUV3ZUpfVDk3QjdwZGlIb3RwTTUwSTB0Z3JWSEhHRGFBMzBlX0owUkJkNDZJRTM3X2hERG9FS2FiekxYWXplNmc?oc=5",
+      "published_at": "2026-11-30T17:39:01+00:00",
       "primary_country": "Regional",
       "countries": [],
       "categories": [
@@ -1692,10 +1914,10 @@
       "related_item_count": 1
     },
     {
-      "event_id": "41e450fb0ccf9791",
-      "title": "Russian sabotage in Europe growing more capable even as more plots are foiled, IISS finds - The International Institute for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXBqTHo2VG5JalJidXlxUVN5S2hyRnNRMW1vTkJmeDdGOGkxZjJEMHlMeHBPa0V1TXZXeWFkVGNDZlVPT0tvdlZJOXY5SHV3X3g4WUpzZWhIdzhOWGt5VjFfZ2tHQTV5X1Bsak9VeEJmNzl5Y0xpbU5Tdzhpa05hSlByX2FJcTd4UTlvYzVhdW9PZzFKOS12VFlSaFRaMnZ2emVHTWFmRkFGNU1ubDBTUl9JT3YyX1hZOS0wYkplWVliZw?oc=5",
-      "published_at": "2026-11-26T13:52:41+00:00",
+      "event_id": "9575ebdc651c50ef",
+      "title": "Russia’s Unconventional War on Europe: Sabotage, Deterrence and Future Scenarios - The International Institute for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2dPdEtIRUVhSTJTblFnVHVGZEE1ZDU4SGhRa1p4UERzZVdLS180ZEh4RTBuOG1vbXhFWEtoSWUwbnpIVFo3cjJCYk9uZjc5bnoxZDZZNHJWN3NOWFF4ZVlQSXFuZ0RMMWxFUE4wN24yT0o1R0xxR1lRdzh5a25XaEpNaEdFVG5FMnI4Z3kzQUlYNFdId3JBam5NQ0JNUENGWkM0ZnFLWUtjVmFlS2FBbDE3R2hzeTF1bUlpVUw5bw?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00",
       "primary_country": "Regional",
       "countries": [],
       "categories": [
@@ -1707,65 +1929,39 @@
       "locations": [],
       "event_type": "background",
       "event_subtype": "assessment",
-      "source_count": 2,
-      "confidence": "medium",
-      "confidence_score": 56,
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
       "hybrid_threat_score": 0,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Google News - NATO Baltic hybrid threat"
+        "Google News - Baltic sabotage Russia"
       ],
       "related_item_count": 2
     },
     {
-      "event_id": "9b50a5e5ae01065d",
-      "title": "Another Warning for NATO’s Eastern Flank: Russian Missiles on Polish Territory - Central European Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSW1fS1lsT3FXZTE5Q1VTY1ZGWjlIVlMyMHF4dEp5TC1vRlZhUlZNZEU5a2xscHVUbUZjMHVDYnFHT2lNVWJFZk1MQ2FUbGlBZFd2RHF6dzhyV20xUkp4Y3ZZUGZyLW85TmVMVEFaZ2pneV9ZdC1IUXJRMEYyQ2VEVzdzR0dSVVh2OVZHei1uSXpwelRkWTlMVDU2WEZkb2RiODFrWW5YNTNHMEdDRUVz?oc=5",
-      "published_at": "2026-11-24T14:09:07+00:00",
+      "event_id": "d03c9198eda717e4",
+      "title": "Czech Republic will support Poland after Russian airspace violation - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWluNkZpVmFUUW5ISkV3MHFTWHRHcjNBUlpRN08yZlF0dkx6N3A5Tk1UMEdVMHJicDgwWXJ6WEpCenRRLVV3UnZONHdmVXV2VGhDN1BuaUR2ci0zajZoaDFXTW4zSlVvNXBBV3Z1Vy1PYUtHY3M5UkhRVDlxdjlvTEd2UUlyd3hJbDZQVU9vWXNTeHF3Z2tDcm10dTRCaDA2UTlHeg?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
       ],
-      "categories": [],
-      "actors": [
-        "Russia",
-        "NATO"
+      "categories": [
+        "drone_incident"
       ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
-      "hybrid_threat_score": 9,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - NATO Eastern Flank Baltic Poland"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "46e981b9d6c4ea74",
-      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wTkZBWEhyWUxyWHJPbmJIZ1pVcFZwMTkwQXduY1F5bWN0c0FfZ3o4SXJyd0FtckdncnJIbFRWcHo2bjFncDYwOGhZNERnUWRlWXNaWkVsUXBpX1E?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00",
-      "primary_country": "Poland",
-      "countries": [
-        "Poland"
-      ],
-      "categories": [],
       "actors": [
         "Russia"
       ],
       "locations": [],
       "event_type": "operational",
-      "event_subtype": "activity",
+      "event_subtype": "incident",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 11,
-      "hybrid_threat_level": "low",
+      "hybrid_threat_score": 45,
+      "hybrid_threat_level": "elevated",
       "source_names": [
         "Google News - Baltic airspace violation Russia"
       ],
@@ -1782,7 +1978,6 @@
   },
   "history": {
     "labels": [
-      "2026-11-04",
       "2026-11-05",
       "2026-11-06",
       "2026-11-07",
@@ -1811,114 +2006,114 @@
       "2026-11-30",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "threat_index": [
-      22.4,
-      0.0,
-      7.0,
-      12.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      17.0,
-      3.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      29.0,
-      8.8,
-      0.0,
-      0.0,
+      14.0,
       9.0,
       0.0,
+      0.0,
+      0.0,
+      0.0,
+      20.8,
+      0.0,
+      3.0,
+      0.0,
+      41.6,
+      30.4,
+      0.0,
+      0.0,
+      25.6,
+      23.52,
+      25.86,
+      13.0,
+      0.0,
+      38.3,
+      37.2,
       0.0,
       6.0,
       0.0,
       0.0,
-      0.0,
-      29.8,
-      6.25,
-      0.0
+      12.0,
+      34.6,
+      6.75,
+      53.0,
+      6.0
     ],
     "daily_threat_index": [
-      22.4,
-      0.0,
-      7.0,
-      12.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      17.0,
-      3.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      29.0,
-      8.8,
-      0.0,
-      0.0,
+      14.0,
       9.0,
       0.0,
+      0.0,
+      0.0,
+      0.0,
+      20.8,
+      0.0,
+      3.0,
+      0.0,
+      41.6,
+      30.4,
+      0.0,
+      0.0,
+      25.6,
+      23.52,
+      25.86,
+      13.0,
+      0.0,
+      38.3,
+      37.2,
       0.0,
       6.0,
       0.0,
       0.0,
-      0.0,
-      29.8,
-      6.25,
-      0.0
+      12.0,
+      34.6,
+      6.75,
+      53.0,
+      6.0
     ],
     "daily_operational_index": [
-      28.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
+      26.0,
+      0.0,
+      0.0,
+      0.0,
+      52.0,
+      38.0,
+      0.0,
+      0.0,
+      32.0,
+      29.4,
+      32.33,
+      0.0,
+      0.0,
+      45.0,
+      45.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
+      40.0,
       0.0,
-      0.0,
-      0.0,
-      0.0,
-      36.25,
-      11.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      34.5,
-      0.0,
+      65.0,
       0.0
     ],
     "daily_early_warning_index": [
-      0.0,
-      0.0,
-      7.0,
-      12.0,
-      0.0,
+      14.0,
+      9.0,
       0.0,
       0.0,
       0.0,
-      17.0,
+      0.0,
+      0.0,
+      0.0,
       3.0,
       0.0,
       0.0,
@@ -1928,30 +2123,21 @@
       0.0,
       0.0,
       0.0,
+      13.0,
       0.0,
-      0.0,
-      9.0,
-      0.0,
+      11.5,
+      6.0,
       0.0,
       6.0,
       0.0,
       0.0,
-      0.0,
-      11.0,
-      6.25,
-      0.0
+      12.0,
+      13.0,
+      6.75,
+      5.0,
+      6.0
     ],
     "daily_level": [
-      "guarded",
-      "low",
-      "low",
-      "low",
-      "low",
-      "low",
-      "low",
-      "low",
-      "low",
-      "low",
       "low",
       "low",
       "low",
@@ -1962,8 +2148,17 @@
       "low",
       "low",
       "low",
+      "elevated",
+      "guarded",
       "low",
       "low",
+      "guarded",
+      "guarded",
+      "guarded",
+      "low",
+      "low",
+      "guarded",
+      "guarded",
       "low",
       "low",
       "low",
@@ -1971,119 +2166,110 @@
       "low",
       "guarded",
       "low",
+      "elevated",
       "low"
     ],
     "rolling_threat_index": [
-      24.2,
-      24.2,
-      24.07,
-      24.25,
-      24.25,
-      24.25,
-      24.25,
-      24.25,
-      24.8,
-      24.44,
-      24.44,
-      24.44,
-      24.35,
-      24.35,
-      9.75,
-      9.75,
-      31.13,
-      26.96,
-      26.96,
-      26.96,
-      26.89,
-      26.89,
-      26.16,
-      26.46,
-      26.46,
-      26.46,
-      26.46,
-      34.32,
-      34.32,
-      23.81
+      12.0,
+      11.4,
+      11.4,
+      11.4,
+      11.4,
+      12.25,
+      23.25,
+      23.25,
+      22.88,
+      22.88,
+      33.28,
+      33.02,
+      32.94,
+      32.94,
+      30.8,
+      34.36,
+      35.96,
+      36.96,
+      36.96,
+      39.39,
+      39.24,
+      39.24,
+      39.36,
+      39.36,
+      38.24,
+      38.32,
+      38.87,
+      38.87,
+      42.07,
+      40.95
     ],
     "rolling_operational_index": [
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
-      28.0,
       0.0,
       0.0,
-      36.25,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      31.2,
-      39.8,
-      39.8,
-      26.67
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      26.0,
+      26.0,
+      26.0,
+      26.0,
+      39.0,
+      38.67,
+      38.67,
+      38.67,
+      37.0,
+      42.2,
+      44.2,
+      44.2,
+      44.2,
+      46.8,
+      46.8,
+      46.8,
+      46.8,
+      46.8,
+      45.4,
+      45.4,
+      45.4,
+      45.4,
+      49.4,
+      48.0
     ],
     "rolling_early_warning_index": [
-      9.0,
-      9.0,
-      8.33,
-      9.25,
-      9.25,
-      9.25,
-      9.25,
-      9.25,
       12.0,
-      10.2,
-      10.2,
-      10.2,
-      9.75,
-      9.75,
-      9.75,
-      9.75,
-      10.67,
+      11.4,
+      11.4,
+      11.4,
+      11.4,
+      12.25,
+      12.25,
+      12.25,
+      10.4,
+      10.4,
+      10.4,
+      10.4,
       10.0,
       10.0,
-      10.0,
-      9.67,
-      9.67,
       6.0,
-      7.5,
-      7.5,
-      7.5,
-      7.5,
-      12.38,
-      12.38,
-      12.38
+      3.0,
+      3.0,
+      8.0,
+      8.0,
+      9.75,
+      9.0,
+      9.0,
+      9.6,
+      9.6,
+      9.6,
+      10.0,
+      12.75,
+      12.75,
+      12.75,
+      12.75
     ],
     "rolling_level": [
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
-      "guarded",
+      "low",
+      "low",
+      "low",
+      "low",
       "low",
       "low",
       "guarded",
@@ -2099,38 +2285,48 @@
       "guarded",
       "guarded",
       "guarded",
-      "guarded"
+      "guarded",
+      "guarded",
+      "guarded",
+      "guarded",
+      "guarded",
+      "guarded",
+      "guarded",
+      "guarded",
+      "guarded",
+      "elevated",
+      "elevated"
     ],
     "incident_count": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      3,
+      2,
+      0,
+      0,
+      2,
       1,
       0,
       0,
       0,
       0,
       0,
+      1,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2,
-      0,
+      1,
       0
     ],
     "activity_count": [
@@ -2149,9 +2345,9 @@
       0,
       0,
       0,
+      2,
+      1,
       0,
-      1,
-      1,
       0,
       0,
       0,
@@ -2166,18 +2362,15 @@
       0
     ],
     "indicator_count": [
-      0,
-      0,
-      1,
+      2,
       1,
       0,
       0,
       0,
       0,
-      1,
-      1,
       0,
       0,
+      1,
       0,
       0,
       0,
@@ -2188,14 +2381,17 @@
       0,
       1,
       0,
+      2,
+      1,
       0,
       1,
       0,
       0,
-      1,
-      8,
+      2,
+      5,
       4,
-      0
+      2,
+      1
     ],
     "assessment_count": [
       0,
@@ -2207,10 +2403,9 @@
       0,
       0,
       0,
+      1,
       0,
-      0,
-      0,
-      0,
+      1,
       1,
       0,
       0,
@@ -2225,7 +2420,8 @@
       0,
       0,
       0,
-      3,
+      2,
+      1,
       2,
       0
     ],
@@ -2241,6 +2437,8 @@
         0.0,
         0.0,
         0.0,
+        41.6,
+        30.4,
         0.0,
         0.0,
         0.0,
@@ -2249,18 +2447,16 @@
         0.0,
         0.0,
         0.0,
+        6.0,
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        30.04,
+        12.0,
+        34.53,
         8.0,
-        0.0
+        52.0,
+        6.0
       ],
       "Latvia": [
         0.0,
@@ -2289,8 +2485,8 @@
         0.0,
         0.0,
         0.0,
+        12.0,
         0.0,
-        13.0,
         0.0,
         0.0
       ],
@@ -2322,20 +2518,18 @@
         0.0,
         0.0,
         0.0,
-        8.0,
         4.0,
+        52.8,
         0.0
       ],
       "Poland": [
         0.0,
         0.0,
         0.0,
-        12.0,
         0.0,
         0.0,
         0.0,
-        0.0,
-        17.0,
+        20.8,
         0.0,
         0.0,
         0.0,
@@ -2343,25 +2537,26 @@
         0.0,
         0.0,
         0.0,
-        29.0,
-        8.8,
+        25.6,
+        23.52,
+        25.86,
+        13.0,
+        0.0,
+        38.3,
+        36.0,
         0.0,
         0.0,
-        9.0,
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        9.5,
+        15.0,
+        8.0,
         0.0,
         0.0
       ],
       "Regional": [
-        22.4,
-        0.0,
-        7.0,
+        14.0,
+        9.0,
         0.0,
         0.0,
         0.0,
@@ -2387,7 +2582,8 @@
         0.0,
         0.0,
         0.0,
-        6.5,
+        7.0,
+        6.0,
         0.0
       ]
     },
@@ -2403,26 +2599,26 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        30.06,
-        29.95,
-        29.95
+        41.6,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        37.2,
+        37.2,
+        37.2,
+        37.2,
+        31.6,
+        9.0,
+        33.89,
+        33.8,
+        40.6,
+        40.6
       ],
       "Latvia": [
         0.0,
@@ -2451,10 +2647,10 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        13.0,
-        13.0,
-        13.0
+        12.0,
+        12.0,
+        12.0,
+        12.0
       ],
       "Lithuania": [
         0.0,
@@ -2483,10 +2679,10 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        8.0,
-        6.0,
-        6.0
+        13.6,
+        14.4,
+        33.6,
+        33.6
       ],
       "Poland": [
         12.0,
@@ -2495,48 +2691,47 @@
         12.0,
         12.0,
         12.0,
-        12.0,
-        12.0,
-        13.67,
-        13.67,
-        13.67,
-        13.67,
-        14.5,
-        14.5,
-        14.5,
-        14.5,
-        31.9,
-        28.36,
-        28.36,
-        28.36,
-        27.56,
-        27.56,
-        26.76,
-        26.76,
-        26.76,
-        26.76,
-        26.76,
-        26.83,
-        26.83,
-        10.67
+        23.2,
+        23.2,
+        23.2,
+        23.2,
+        23.2,
+        23.2,
+        20.8,
+        20.8,
+        23.2,
+        28.64,
+        33.12,
+        35.72,
+        35.72,
+        37.76,
+        38.72,
+        38.72,
+        38.72,
+        38.72,
+        38.72,
+        38.72,
+        38.87,
+        38.68,
+        37.72,
+        38.36
       ],
       "Regional": [
-        23.6,
-        23.6,
-        23.7,
-        23.7,
-        23.7,
-        23.7,
-        23.7,
-        23.7,
-        23.8,
-        23.4,
-        23.4,
-        23.4,
-        23.4,
-        23.4,
-        5.0,
-        5.0,
+        12.0,
+        11.25,
+        11.25,
+        11.25,
+        11.25,
+        12.33,
+        12.33,
+        12.33,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        6.0,
         3.0,
         3.0,
         3.0,
@@ -2549,16 +2744,12 @@
         6.0,
         6.0,
         6.0,
-        6.25,
-        6.25
+        6.5,
+        6.33,
+        6.33
       ]
     },
     "daily_hotspots": [
-      {
-        "location": "Kaliningrad",
-        "score": 11,
-        "event_count": 1
-      },
       {
         "location": "Baltic Sea",
         "score": 21,
@@ -2703,14 +2894,14 @@
         "location": null,
         "score": 0,
         "event_count": 0
+      },
+      {
+        "location": "Estonia",
+        "score": 6,
+        "event_count": 1
       }
     ],
     "rolling_hotspots": [
-      {
-        "location": "Kaliningrad",
-        "score": 114,
-        "event_count": 6
-      },
       {
         "location": "Kaliningrad",
         "score": 48,
@@ -2855,10 +3046,14 @@
         "location": "Kaliningrad",
         "score": 8,
         "event_count": 2
+      },
+      {
+        "location": "Baltic Sea",
+        "score": 65,
+        "event_count": 1
       }
     ],
     "key_drivers": [
-      "cyber",
       "sabotage",
       "sabotage",
       null,
@@ -2887,10 +3082,10 @@
       "sabotage",
       null,
       null,
-      null
+      null,
+      "border_pressure"
     ],
     "trends": [
-      "decreasing",
       "increasing",
       "decreasing",
       "decreasing",
@@ -2919,7 +3114,8 @@
       "stable",
       "stable",
       "stable",
-      "stable"
+      "stable",
+      "increasing"
     ],
     "history_window": 30,
     "exact_day_availability": {
@@ -3040,7 +3236,8 @@
         "2026-11-30",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ],
       "rule": "A missing historical snapshot is represented as null, never as a synthetic zero-event day."
     },
@@ -3056,33 +3253,33 @@
     },
     "current_alignment": {
       "comparable": true,
-      "history_latest_date": "2026-12-04",
-      "scorer_reference_date": "2026-12-04",
-      "summary_threat_index": 23.81,
-      "history_latest_rolling_threat_index": 23.81,
+      "history_latest_date": "2026-12-05",
+      "scorer_reference_date": "2026-12-05",
+      "summary_threat_index": 40.95,
+      "history_latest_rolling_threat_index": 40.95,
       "matches_current_summary": true
     }
   },
   "manual_review_queue": {
-    "pending_count": 50,
+    "pending_count": 43,
     "priority_counts": {
       "P1": 6,
       "P2": 1,
-      "P3": 43
+      "P3": 36
     },
     "current_pending_count": 7,
-    "historical_pending_count": 43,
+    "historical_pending_count": 36,
     "current_items": [
       {
-        "event_id": "16c63019921893b7",
-        "title": "‘Closing the border does not eliminate the threat’: Estonia foils new sabotage attempt at drone plant - The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXllZUZEQ1hDaUFQbzhjbjlYR2lSNFAxNTZFRWlIYjJnU015YW5oTThxamwydlFXeE1GNjg0aGFkUTlhTXk5VF9POENNaTZSYU9fVWNsR2hsNjVONGJTNzM3dHVJRnpSNE9jZXpwSHp4RnI0RjI4VnJlS19Hc1d4VG5Bb1pOZ1VnWkg1RkRvVlhTRXpLM2l3MkhRYWtrT3BSWHNESmR5MlFIVGVLUlFsbnVyanU2RzZSTEdDTXEzejN5ay1x0gHAAUFVX3lxTE1RNDVGdWxWVGZRRFpoajF5NVdjYW0xQl9LNWJWVHhTLTU5SjBNejRaVGRDVk1XQjVIUUU0THZlVmJMTVpsLWNicUlMa0p6MzJlTHpyTnFoWFZtTVVMOXV3bUtQMUlpcUVpNjBZMllFNFdBc2p3a1ZOTFRzYXVwMTMzN1dCS2RZRE9nS2MxQjF6bjBEaHI3eWVkaU4zZG1oeWJLbWpnNVRyeW9kemlrRTIwdGpFZGY5aHlNQmNNQURfbw?oc=5",
-        "published_at": "2026-12-02T13:49:00+00:00",
-        "primary_country": "Estonia",
-        "event_subtype": "incident",
-        "hybrid_threat_score": 29,
+        "event_id": "497000763119be9e",
+        "title": "DW News. . German Defense Minister Boris Pistorius is visiting Lithuania ahead of Christmas to see how preparations are going on Germany’s first brigade to be permanently deployed abroad. As Russia’s threat to NATO’s eastern flank grows, the deployment sends a clear message to Moscow: Germany is serious about its new role in helping defend its NATO allies. #dwgermanpolitics - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3MxYWJ5d1prN1JsUDJadnR1eDI3T1ZySUt4d09DcG03bTgya2VPbkNHNkw0ZVd0ajl1RmViRUhkU1FhM2dMcmhjX1IyaGY1WXBHMEN0SHpUUG9mb0NCNlo4cXIxRzFteFlQNWxxalIzc3dTcUVDSXFpWktKQmoxYkpOeENoVGRWN2hOMDVhV2twUUpPXzVkN0pHWUJFZDdjaG1ZTzFWcjV2SjNxVGtrZ283bkJCRDJLbTJzclBkbms4MTctSkwxWWNTRGxDcjFhMzdXREhVdDM0X0swUjhYOHln?oc=5",
+        "published_at": "2026-12-01T21:04:54+00:00",
+        "primary_country": "Lithuania",
+        "event_subtype": "activity",
+        "hybrid_threat_score": 17,
         "reasons": [
-          "lifecycle_uncertain"
+          "geographic_scope_uncertain"
         ],
         "review_status": "pending",
         "index_eligible": true,
@@ -3125,10 +3322,10 @@
         "time_group": "current_14d"
       },
       {
-        "event_id": "305f6f90d60cbbf4",
-        "title": "Russia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn - CBC",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ha1lORlBiSTFnRHlWQ2VvMDRySVVaSmJJSnFBOWtIRU5nYkdfV2tRTGNCUDRCRElieVkwNjdpdUhESUN2TW85M3RDTFlvNDR3alVXVHRNa21wX3ItR3dpMVNuZzRrTFNXRjhQX0x3Rlc?oc=5",
-        "published_at": "2026-12-01T09:00:00+00:00",
+        "event_id": "6a0faaaa97e8dbb5",
+        "title": "Operation Proxy Break Exposes Russian Sabotage Network - Oj - Odessa Journal",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQakY3WHU1VUsxWmtELXBzSHluWWNoRnpCeDVrbklOSjZYSUtQWDJCRFBBX1FRN285cEhOU2NpeEk3TDRVRW82bVNDS1RaQkhmRHlqbmdabnpjSm9TcWEzTFJkaEFUTDZYTS1rakoxY1p0aFkwR0tjOVJXcFo2NlNPV2xJQUZLRU9kdHMxQ09INzUxN2dFZGc?oc=5",
+        "published_at": "2026-12-04T09:56:56+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -3142,27 +3339,10 @@
         "time_group": "current_14d"
       },
       {
-        "event_id": "7e25a022c2c4d816",
-        "title": "Russia in twisted plot to 'steal data from phones and blackmail victims into sabotage' - AOL.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjJWekdqazI3LWF2SmhTUTNwbzgyaG1GTEZtQkpUaDF1Mnp4OU1FX1ZrVGZXQk5vNWdtVXAwZ1RiUDNESGRERTVNbnBKZTZFZ3VNYkFSU2FaMzdkY2x5VDBXenh3TDNSLXVZekRtQmN0Q29tcnlqeUdmdWtJN3RYbExn?oc=5",
-        "published_at": "2026-12-03T12:57:49+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 6,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P1",
-        "priority_reason": "current_index_eligible_uncertain_event",
-        "time_group": "current_14d"
-      },
-      {
-        "event_id": "41e450fb0ccf9791",
-        "title": "Russian sabotage in Europe growing more capable even as more plots are foiled, IISS finds - The International Institute for Strategic Studies",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXBqTHo2VG5JalJidXlxUVN5S2hyRnNRMW1vTkJmeDdGOGkxZjJEMHlMeHBPa0V1TXZXeWFkVGNDZlVPT0tvdlZJOXY5SHV3X3g4WUpzZWhIdzhOWGt5VjFfZ2tHQTV5X1Bsak9VeEJmNzl5Y0xpbU5Tdzhpa05hSlByX2FJcTd4UTlvYzVhdW9PZzFKOS12VFlSaFRaMnZ2emVHTWFmRkFGNU1ubDBTUl9JT3YyX1hZOS0wYkplWVliZw?oc=5",
-        "published_at": "2026-11-26T13:52:41+00:00",
+        "event_id": "9575ebdc651c50ef",
+        "title": "Russia’s Unconventional War on Europe: Sabotage, Deterrence and Future Scenarios - The International Institute for Strategic Studies",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2dPdEtIRUVhSTJTblFnVHVGZEE1ZDU4SGhRa1p4UERzZVdLS180ZEh4RTBuOG1vbXhFWEtoSWUwbnpIVFo3cjJCYk9uZjc5bnoxZDZZNHJWN3NOWFF4ZVlQSXFuZ0RMMWxFUE4wN24yT0o1R0xxR1lRdzh5a25XaEpNaEdFVG5FMnI4Z3kzQUlYNFdId3JBam5NQ0JNUENGWkM0ZnFLWUtjVmFlS2FBbDE3R2hzeTF1bUlpVUw5bw?oc=5",
+        "published_at": "2026-11-26T08:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "assessment",
         "hybrid_threat_score": 0,
@@ -3176,10 +3356,27 @@
         "time_group": "current_14d"
       },
       {
-        "event_id": "607b62a7d5e72a40",
-        "title": "Germany confirms Russia was behind Starlink sabotage across Europe – Bild - RBC-Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzZCSG4zNVhrcnV6Vmh1S1pXcXF4VTJSTXNtMFhkNUs3SVdjckszcWRpSm4tMFQ5NVFqeF9Za3pxdTZGVW5QYWdrbzcyWWtobVhUUWM2Wm1rWF9SazkzSDlDYWhqUnVoUDVhTUpCdG5TQWI4dXd4c1FRVlN5c0d3ZFAzeC05RjIyQmRaZ0h3cHN4Wnhnenc?oc=5",
-        "published_at": "2026-11-30T16:35:00+00:00",
+        "event_id": "b2a25b98fa1f19dd",
+        "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace - France 24",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5",
+        "published_at": "2026-12-04T15:32:16+00:00",
+        "primary_country": "Poland",
+        "event_subtype": "assessment",
+        "hybrid_threat_score": 0,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P1",
+        "priority_reason": "current_index_eligible_uncertain_event",
+        "time_group": "current_14d"
+      },
+      {
+        "event_id": "c9315bfb98c4b36a",
+        "title": "German intelligence links Starlink sabotage attacks across Europe to Russia, media reports - The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUNMazVHMFBCcm4zWWVqY1BTbFBYYU44YWYtd1laV1FsR3JXamxiZ00yeGtuVUxMUm50eVpuVFY3YnBvbndvM00zYWwyV2daTjhqelRuNG9EMzFYcXNCY1lXRkNLMmticUg0YmZEcHhyWXdHeDY2UmpGRUV3ZUpfVDk3QjdwZGlIb3RwTTUwSTB0Z3JWSEhHRGFBMzBlX0owUkJkNDZJRTM3X2hERG9FS2FiekxYWXplNmc?oc=5",
+        "published_at": "2026-11-30T17:39:01+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -3195,23 +3392,6 @@
       }
     ],
     "historical_items": [
-      {
-        "event_id": "c55940485ced7922",
-        "title": "Russia-Aligned ELECTRUM Tied to December 2025 Cyber Attack on Polish Power Grid - The Hacker News",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVVqVnhDOXNEdnkwbGhscHdBUEtUQktpODFhOG8wQ1FQZ2Q4bzdEWDlZMDZvWjBjemZEdmRZYTN1QTk5TUc5MHU5Q0JwdVRETVNVTU9nVHVLOXlFZ2xWQ0RCREpVU3p6SHN2V2EzOTYzQU4yOGxiTW8yYTBPMXBvakNGMA?oc=5",
-        "published_at": "2026-01-28T08:00:00+00:00",
-        "primary_country": "Poland",
-        "event_subtype": "incident",
-        "hybrid_threat_score": 47,
-        "reasons": [
-          "lifecycle_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
       {
         "event_id": "279fa08b22d7578b",
         "title": "From Russia without love – notorious hacking group Killnet target private and state institutions in Estonia In biggest cyber attack since 2007 - National Security News",
@@ -3230,13 +3410,47 @@
         "time_group": "historical"
       },
       {
+        "event_id": "f80c8392576e45f5",
+        "title": "Russia ramps up GPS jamming with airliners at risk in European sabotage campaign - The i Paper",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE1CT0FqSjhYVTlZUVlSTTVzTnRMekNYeDNPclR3ZW5hOWdpVW1XUUtQei1YT000WjBnczVDdWx4bnRRMEd1UnZGNHBtQ1RVN0RlNjlKeTFZTEFBWWdNTjNKQ0FpcVVoMlNvcFlKSHNMUmpOZ21qS2ppdHlVNzRTaDA0dzFYQjVweFdIeldpZmZZWmFwc3diRGF3?oc=5",
+        "published_at": "2024-04-30T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "incident",
+        "hybrid_threat_score": 31,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
+        "event_id": "9ea7bab3572ca3a0",
+        "title": "PM Confirms Poland Stopped Major Cyberattack Targeting its Energy Grid in December 2025 - ASIS International",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS0EtMEthaVZJUVFOZWJZQ005R3NiU2JSc1k3S29aeWY2Q2o0ZF9Ha0tRZVZoSHFYQlU2TGVOdEE5SGpMRnE5eWY3RlRZaGVXMnM2M3JPME9QNEZPN3lDQVpBR3dpREJwWWhGVHNSRk1NTTdNaGlhNWN5dXVYbzA2T29xS3N6UzRzNVhjakhMVlZ5aVBEX0M5Z1BfTFEwVjF5eTBFWXo1Z2NvYUhhOHExM1ZRZUxXbXk4aW4wMDExVE5lSWJycm5CRXdRaERwWEI3QnZHemF3?oc=5",
+        "published_at": "2026-01-16T08:00:00+00:00",
+        "primary_country": "Poland",
+        "event_subtype": "incident",
+        "hybrid_threat_score": 27,
+        "reasons": [
+          "lifecycle_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
         "event_id": "8b24f28b70eafda0",
         "title": "Cyberattack on Latvian State Forests detected / Article - Latvian Public Media",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalp0aDhXcm85REdiZU05T09CU1YzVERmQUZtcWJkalFoQWZkbklMeldmTWNrWS0yYThka01IM3hfUTlwNUplZnJpdWFpZkdFMGdhLWh3Q3NBVjFRM0dPeThUOWkzR0o2QnZQazkxOWQ1MnpyUFl6VWlrbU5wMm5YNEZCUzhaakVZM2pTSDFyS21LcTFNSnBGSlpvbzRtbzN1OE5yY2tQaGFWUQ?oc=5",
         "published_at": "2026-06-25T10:19:04+00:00",
         "primary_country": "Latvia",
         "event_subtype": "incident",
-        "hybrid_threat_score": 28,
+        "hybrid_threat_score": 27,
         "reasons": [
           "index_exclusion_audit"
         ],
@@ -3315,6 +3529,23 @@
         "time_group": "historical"
       },
       {
+        "event_id": "6f803b47e55ef8e0",
+        "title": "Russia accused of GPS jamming after aircraft disrupted - DW.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUNlWlh5U3dqX3M2Si1rSG4teUJ6cnh2Rzh2d3hReEp3eWtlXzh5eUNyVjdJUnl5bkx2WG1LbTROWnZQMjk2NlVIZHhhTDJHcFZOZDVORXBJcTRoTDRDa0Q0dHFkZ054b2RZUXFNNTc2QUNNUDhyQmlKVnd5ZkRWRmpaZkU4U3dGcmdFU2J3VjDSAZABQVVfeXFMTXFybmZndVA3ZVU4cUg2dmw1TW1uZklUdFQ5RDNVbWdJdUN4RkJ3TnZTNjRKdEZQMTNZdy03clBwWXNMMTlKTWpUMWxza0pzLXBxZmxnTy1Qbm5TY21GWkVXYkpIelNJVEZEZHFuTjBpbmxjYzlSTl9XdlR0anF5UXBZT09ZQzUyRGg5OEZRaVYt?oc=5",
+        "published_at": "2024-04-30T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "incident",
+        "hybrid_threat_score": 20,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
         "event_id": "7807afd376f9e40c",
         "title": "New GPS Jamming Hotspot Seen at Third Russian Oil Export Port - Windward",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0pwYm04YlExdkt5MGZDZGkwb0dqM0ViRmRDaXgtVUt2RjRCTE5IRVVQaTlyZFB0ZkMzcUZBZTduM1FjNEVUY19JeXZwdkt0MlFkUndmRmJkMnl2aEktbEJVdTFQSGZ6X0lTUkdKUDRNSTRwRktxWVBCWmlCQVVxZ2RKMWNYUjI1bVlOSVNWZko?oc=5",
@@ -3383,30 +3614,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "0610723998b80c66",
-        "title": "As Baltics see spike in GPS jamming, NATO must respond - Breaking Defense",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQW50cFREcjJnckN6cVpNbmlXZlJyN3VnUjFpVkhibDNVcUo4YV8wZUUwaVQ3UWx5ZllqSlFsY2U4UHJlNlFrbFZCdFE5ajBzNnBJb09TbFNyM21SWG4wbjNLdlc5aXFFLWM2dGlrTUdwbzFqX2tEX01NZDl0NE85ekZHV0VqUThKUlM2RU40ZlFjUmN3?oc=5",
-        "published_at": "2024-01-31T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "incident",
-        "hybrid_threat_score": 17,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
         "event_id": "747e721249f91303",
         "title": "What can Europe do to better defend against GPS interference from Russia? - Euronews.com",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1FKaVZxX0dBc2dtZVpqUXNBSGFrMERvTWNUSUlVVXdyOVNDYW82XzhPa25SYTRyWFlSQXBEZGEweWRidFhwV1JvQnJJQzBSdVdJeXh0WHJ5a0h0cFJ0U05QQ2pYLXJEeUZGc0tOVFRnazZYdzVVY2ZZOGhqTjgwMl81R25ibEY1WHROZHJ1azhiMndUUUMwbzJCVDlidkRiQ3F0c2JXVndqS1It?oc=5",
         "published_at": "2025-09-02T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "incident",
-        "hybrid_threat_score": 17,
+        "hybrid_threat_score": 18,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -3434,23 +3648,6 @@
         "time_group": "historical"
       },
       {
-        "event_id": "3cfafa546994c97a",
-        "title": "NATO allies accuse Russia of deliberate drone incursion to test readiness - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlZqR1EyTmprb2loSVloMWFEZEwwWEVBM0xTLS1pY0VoY2hrOXlGMnVGZm4wS2xDcE1mdHRnSVJpaDVXYTNUQzNDX3dqUDFzSWk4SUxXMmhzN2NSa2hsLTBZLThPTmZkcDJXamYyeGp2UXRDQk95UUUxY0lrNTU4R1BGb0ZsZw?oc=5",
-        "published_at": "2025-09-11T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "activity",
-        "hybrid_threat_score": 13,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
         "event_id": "485ada1820599737",
         "title": "EXCLUSIVE: NATO allies foil Russian subsea cable sabotage plot - Reuters",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3Q2VEQ1enJFNFBHbkNBMXh5dDdIZng0MGdmb1NKY0FFWVN3Q2RqWnA1UWtjMjRXcEZ5UjRfRXZZRVpnOWNqamRtM0hUalFUZHppRHlqQlZ6b19pTHRNTjJ6NVlMeHdmbExSS2pjZUVRV1E1TWpBT19weWtYN3p1dzNTVjZzUjk2eEtNazFYd0xXS19VTnZIbkN1V2NNYlFva2c?oc=5",
@@ -3468,47 +3665,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "299e2d5993c22705",
-        "title": "Strangers on a Seabed: Sino-Russian Collaboration on Undersea Cable Sabotage Operations - The Jamestown Foundation",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5XRnJMaEhtWGJoZ3FvLXp1M2owZkVNc0FEQm1aQktFODNxd1hBVHYwTzdiV1gzYnFneUc1eDVlUGJMQ2hIR1g2VmhfSTFJMExoVU1xMUdNTmFfNmpOVS0ydG9hZ094Q2RsWTFsRV82MlJGZjJpWk1mSUtfa1FNY3daTUFoOGxNT0dscVdGdEphMkJpS0JQeUVBaGdkemZWYkdsVmRFNU9DTlQ5MGc?oc=5",
-        "published_at": "2025-02-14T08:00:00+00:00",
+        "event_id": "b51cbb2b5192b07f",
+        "title": "Map Shows How Russia Has Escalated Sabotage Attacks on NATO This Year - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGpCWklONUcxb2czeW55ZVctQ0kyRlhRcURPd2duaFpFcVFQejBYS0xEYlI1Sy1LRHZpSVRFTFBBNDVIRk9zSU80RUlaTmlpYzNySGRUeFRhazVTVWV5SWRsb1R0WEhfRGl2WTE0T3pQNTNZeWtocGNZNGEyTVBHbC1ranJkcElvMU90TlJNLTVkNVdvVWxpb2FyTDVWUHZBdHlXbVhB?oc=5",
+        "published_at": "2026-11-06T08:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 9,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "84e6c5c10f4b8d0f",
-        "title": "NATO moves to protect undersea pipelines, cables as concern mounts over Russian sabotage threat - PBS",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2FyQ2kwVFM0a1RkTHY1a2tOMGY1MzVzQTEtYzRYYi00T1B5eFpRWWx6a3RWTEoycUtGM3RrMTFydk9Ud25mQ0IxSXJHbV9tbEsxT0h2R1FqZDQ4Z0tIMzByTzN1eElPdkh3S1ZuLUhNNFREUG1XeFp2Q1ljT3JRZ1J4SWVISGJwYkdmNUZlUC1pQW81U2VHbXd3U0ZsRjNIeXZpTGJSQmhzSjA5NExlR0E4eVdHT2ZabDMtQmw5WVdoRllZVzFOQdIBzgFBVV95cUxNbWpLWGJzMUR3RHh1THdBc0I3c3FBNlRZX2ZMeXdYZTd6RmhXeUJ2M3dtcC1jNmVqTkhqVmtmY1ZOay1XdS1acTJjSXp2VmdKZE82WFlKTk5BNFpMZEE5RVFYVHBQR1daYThjYllsaXdKRDRSZUtCZkl1OVZMTGI4UHpMejJJRFI3ZnZJQk5qUTJHa3NGTGJvLUF4VXBMZ0lWSVFXcEp6cUs3SjFMUkd5a2RxdVRnbmNueWxPSDlkVlJrb2Z2M1JETlRMR2dvZw?oc=5",
-        "published_at": "2023-06-16T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 8,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "73f728489019dfcf",
-        "title": "Russia Targets NATO Skies With GPS Jamming and Signal Spoofing, ISW Warns - UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnQwck9jTW94bkVUQ1c0SDNldkF2cEN3V2tpLUJzNk04enFfWHVoZVN0SV9jdkZkcXhpV0NqSGNXemJYalRYcUtjTTFyQUI4SnlUSUxSVmsxNkcxcjgyQkUteWJoOG12QlFGMFlBWHBydzJhVU4wX0RkUHQ4OThVZUUxN0VQcXZjanJ1b3YzcEI0Sng3WTl1dVZBaDVBb0k5ZTRWUEJQOHhVb01LX1RGQk5MbDhqZEU?oc=5",
-        "published_at": "2025-08-24T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 8,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -3536,13 +3699,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "317e833b7e65bbf8",
-        "title": "How NATO Patrols the Sea for Suspected Russian Sabotage - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEpFTHhWS0s1N1BaZTJHMkFSQkxtOU1MeW1WTUNIYUZYVG95WnZSUkF2SmR2Qy1xY0J5TTY2UWRPczRNckhQUE84Tk5BMWkyWTNXX0JxbExjNlNXS21PMmZNUWNvQkNKVnBuU1RHY2p0MGZyVWZqNzhIb2lNWTUwZk1KdUo1Sjl1MlpJb3A1TjF5QQ?oc=5",
-        "published_at": "2025-03-30T07:00:00+00:00",
+        "event_id": "2fbe771266fee906",
+        "title": "Russia's FSB launches disinformation campaign using fake Volyn tragedy documents - Українська правда",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pbm4wOXBybnlRWTZqWUpXQlhwRTREUFFRblRVdEo4TUtjWDFrTzFfaHpEMXR5aE83R3N1Ykp6OGdGeGpEVEFab2tWU3VfYkxzbTFBb0VETXV4S0FjbVFfakxyME3SAXBBVV95cUxQN1dXTWx3VEpCNElRa010NzE2Mm1tVUR0SnhXdHR2SDVrRm9QaGRNVWs4b201ZFRMcDcwMzJlZ0pKakEyNVJnQW4yOTRRVXZvZUIwMFM4Sm5MS3U0a3RtTlN6amVsbmVOckdNdlBtQ092?oc=5",
+        "published_at": "2026-07-05T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 7,
+        "hybrid_threat_score": 8,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -3553,13 +3716,31 @@
         "time_group": "historical"
       },
       {
-        "event_id": "1340c9c99e6acf1f",
-        "title": "As NATO allies accuse Russia of hybrid warfare, U.S. joins war games in Sweden focused on disrupting sabotage - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDVod1VZZ19kbnFtS2VqS1d5dTVTLV9lSERxSXp5T2dvUTVUc2Nhd3VWWXc5ZEM0aUhUQ2tZcmRnWWRvT0VlMTVnOTlhV2xobndMWW9uOUV3SVNCaEtpdkRqSXpLbGwxYzVUNmxWYjJpb1FkbjN1dXcyOV91dnh5MzdiazJhRkZjLXdDd0dsaW1iRmpUaDlFeWRDbWRLRFd1eEI1WA?oc=5",
-        "published_at": "2025-11-11T08:00:00+00:00",
+        "event_id": "1fc5631759ae1cb6",
+        "title": "France to summon Russia's ambassador over \"sabotage and espionage in a dozen European countries\" - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamxQR1dCdVBib21aRTlQR3YtMURPemVIUTVaTWQyakU2T09UY2M2UzNkdzFXTnNkQUVNX2JDajRJeTQ3c0ZjRlN0anFNdGFFc1lzZVhQY0Y3SERjWi1oRXk2Zm4zN0xDdUVKVk5iazF3TGUybHFsYWxpZWVNb19wMjFBdHpuN3Rrc2dR?oc=5",
+        "published_at": "2026-07-13T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 7,
+        "hybrid_threat_score": 8,
+        "reasons": [
+          "geographic_scope_uncertain",
+          "index_exclusion_audit"
+        ],
+        "review_status": "pending",
+        "index_eligible": false,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
+        "event_id": "3591bcffac5007d6",
+        "title": "Inside the Cyber Sabotage Campaign Waged by Russian Supporters - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbk44b2VnOXppVnlPMG9TeERwRDZMUDNFV2pKVlE0OHViTFdKSVFjYUxkaVRYRS1rWmNZdFBGeUpCTGFRVEhJeFRvcm1uUVhTeVkyaFQtTTBjTWpfbWZaMEU1TkVaYzVqZUQyN1JfbllwRVRzVl9aRW5lb1M1Snc3c3V4R2Q2dnN3d3BpVEhpS1R4bFlUVEM5aEgtS3o0N2lIbmdXRHI4SmdGT2d4Q3l4WFdWTG9OOUdqRmJtWg?oc=5",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "indicator",
+        "hybrid_threat_score": 8,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -3570,27 +3751,10 @@
         "time_group": "historical"
       },
       {
-        "event_id": "b51cbb2b5192b07f",
-        "title": "Map Shows How Russia Has Escalated Sabotage Attacks on NATO This Year - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGpCWklONUcxb2czeW55ZVctQ0kyRlhRcURPd2duaFpFcVFQejBYS0xEYlI1Sy1LRHZpSVRFTFBBNDVIRk9zSU80RUlaTmlpYzNySGRUeFRhazVTVWV5SWRsb1R0WEhfRGl2WTE0T3pQNTNZeWtocGNZNGEyTVBHbC1ranJkcElvMU90TlJNLTVkNVdvVWxpb2FyTDVWUHZBdHlXbVhB?oc=5",
-        "published_at": "2026-11-06T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 7,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "5beeef9afbe22cff",
-        "title": "Europe’s new war with Russia: Deep sea sabotage - POLITICO.eu",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVppY1hqQUJrcHU3X21YTTVFWl96eC1pVkVJMTRYRVp4aFlsS3R5clRRMkVzR29jUS1PYlZsVmxIbVNlM0ZRMHBMYXYzTVBETm9wLUxVSDNzNXp2N0R0Y1VnWEVESzlUZ0l0T1JLS2U0c042bDJJVUxGMUNDcGp3SzZISjV4VC1HYTRES0wzMA?oc=5",
-        "published_at": "2025-04-07T07:00:00+00:00",
+        "event_id": "3774fcf9a42a06fb",
+        "title": "Three Cases of Cyber Attacks on the Security Service of Ukraine and NATO Allies, Likely by Russian State-Sponsored Gamaredon - EclecticIQ Blog",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbThXdVA1Y3ZWLTh5MkdWcV9EM2J2Tmpra1JMYk56cml1ek0teENVMGdEYUdLV29TUGRNWTdKUmlOUDJzX3o3eUN5eDBwZlhVRmR1M09MLWNGV3JTQ3dkQThBbzNKdXZ5dWR4UnVZcDEyc2ZJVTB4eXpCZ05iejJ0UkRnV1UyRWFDMG1PU1kwck1RcXQ1aUJnSWptcnNCOVZGTGp4Sk03SnZKT1dwLUtDYkJZVzFSQnljeDU0YWsxaEFCbnpuNGxxNHhCTHhCMlFLVTF5NmtQVDlXTE1XNzE5c0dfZEpuZw?oc=5",
+        "published_at": "2023-02-16T08:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -3621,27 +3785,10 @@
         "time_group": "historical"
       },
       {
-        "event_id": "1ba8d23405765db3",
-        "title": "Russia’s shadow war: How the Kremlin uses sabotage to wear down Europe - Atlantic Council",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWlOQ3dhMnJCOXhYWGFfWFVRRGtnNTZQMnN4RDdBd0VBb01wRmhva3pUbzRPWmRURlMyMXhjU241azdER0R5VUs5Tk9wcldvQmh0T2JGY3lpQzdiNXl6LS16ak9LSnlXaWFlUlZiZC1yUk1RR0xLR05NT0o1bS1uVktlSDVtOGhtdEo1UkVpMWpCMEVRSW1iVGxOYS1zVGRUVzNlbXBXWExYcDg4Tk5hMVgxWVpKYVFycFp3YlpzRV8?oc=5",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 6,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "7445398ed016e161",
-        "title": "Russia’s sabotage campaign is becoming bolder - The Economist",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0xQX1VIUWtoWTNFLUVpdU9ZcXgxM3J4aER0MDUyTUkxelJFc3R3LUt3ZmNMTUdiVTB0Zmp5U2NHejhhX1I1U2cwX3lQd19UYk9ZNlFBWFg4dWROUHdZYjVRcHZVWTY0OUUyMXBSWGtaY1NuRk9SQlVNZUtnVU5Md285dGZCVVdVb0pFeUg4WnE4UQ?oc=5",
-        "published_at": "2026-02-09T08:00:00+00:00",
+        "event_id": "b5151d41648449e8",
+        "title": "Putin’s invisible front: Drones, sabotage, and hybrid warfare test Europe - EL PAÍS English",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTFowd3FtZXA3UHA0MEY4akFyaXF6M0ZDMVVOR3lOS3lLbXYyZk4xOEg2TGtYbGJFazNjSzBBZXN0Z2RjODNQUS02dzRLUG9meWpOcGNtTDN6aVlpbkIzQVVuYzlFOVJBNkM0a29UY2xaRzE1ZGV6eGI1X0g5bmZaV2wyYU5wOXZJaW9NcmZqRlYxMmR3YVpXTTBxYk10cnJBMWdjU1ZXZTFsM3o3SkppcDBVUS1IWDR4a1gxNUoxNkwxSHla0gHYAUFVX3lxTE53NzF3QTVwQUhBLTFoYjBoNGpXZUZiUm5HbEpFVEZqQmdzdWtodWpxZkhRTGo1Y3FrcEJZTFJhTS1YWkY4S2lzcTI5bmFxcTRBd29MX09TUDljaHZacmNnV2E0Yng5RFcyekpzcG9xYWJtSkxJQlpfTExfckR5MVlvZWFOZWRicFlWREs2WjVWckpxU2xJSS1kRW5waHZISXVfcVV0bHdISk5JaWJzSXlBZWw1OXp0Y1Jfa2RRQ2libk5oRGtuZ3ZoMkV1Q25UY29nYnpTN0xnRQ?oc=5",
+        "published_at": "2026-06-05T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -3689,6 +3836,23 @@
         "time_group": "historical"
       },
       {
+        "event_id": "789d474800877011",
+        "title": "'No longer hybrid' — As Russian sabotage grows bolder, Europe lacks red lines - The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjRvT1FtLUw4aTV5M0NoTGNZNnRQTHdpRDJXcU56MUFhVzY2Mkh6MExIM05jV0U2enl4NDZtNFZWQV9wS1R3MEgwaU1WWkJST2x5NDNpYmNMb09yRjViX2k4TVFQcllOT2VmdEFPcVJXN0F1eFNLQ29tSGNsNWQzUVdzbEtTQUcySUZwR0pTYm0yUmVuV1hvN1NIcnRDRGNfSFgw?oc=5",
+        "published_at": "2026-09-25T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "indicator",
+        "hybrid_threat_score": 6,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
         "event_id": "1c266239121d2f9b",
         "title": "From sabotage to escalation: Russia’s hybrid threats ramp up across Europe - ACLED",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDM3YXctNEIwNEhPODJOanpjQ2szcUJjTDU3VUtBQ1dHcGpmYVk0a0xBWV9ndm1uV0pHeElieHVsWGxRYWFlclh3b0I2T1NFaUVXckRlTUlGd1pEWm5EMEl2aTltZGNkdlpibGdVVmFYc2lFTDlfYTdSWVdRYmhNR1JQOEFkeDNKN001MzRkd0c4V3Zu?oc=5",
@@ -3706,44 +3870,10 @@
         "time_group": "historical"
       },
       {
-        "event_id": "f139058f939ba582",
-        "title": "Russia’s alleged sabotage campaign in Europe raises fears of escalation - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjAwZ0FOM1JnQjNmcC1vV3BTbUtUSGdHUTNRN0lpNy1QNG9uZ2ItMHU4S1hCYjk1OHU2VGFkOUV3YnZsSkllM1lCNmFxdUdib2wyOU1oeUc1X204bkpFUFNRQzlFUG9Jd3RYeC10bkZzOGJ2ekFXWjJHZHJIUWxhbmR4eFltZ0xsUi1tQ1ZnRy1lUThtRjFvZGdoSHF0bXZIRDFFZ1A5TldBV0dpcGhvcVNn0gG3AUFVX3lxTFBjMUZ2NkZWQmhfLTFtdnVJVVJjZDlQb0FUSmxKazRUejlyX0d4VGladzdseWpQd0ZHNHBlSWZNNlY3Z0stLXB2SS1VekJ4TjFQS0IyNmpfV0l0NS1VLUZ2TlZJam9kNzJFNU4yVENOTkN6Q2txNV9sR01ITW5HTmJMc2dtT1hhc09lLUtiTlM3RDBXbF8zLUFscnIzNUgtbW1rMy02a3VhbWdVbmo5dUNyZm9YNmtTTQ?oc=5",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 6,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "4c7a863bbea88e45",
-        "title": "Why Russia Hasn't Launched Major Cyber Attacks Since the Invasion of Ukraine - Time Magazine",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EVWo0bk9GTmlURGF4dndrN1lDcFVoQkcwVmRvYlpPMXJaUjFHa2xGRDZaRlI0b1lucmFfVXJDRE1ULW4xb19yb3JpX05kOXQyOUFoUnFsanlycktjWmJETENZaWNMQ2phencyQVVKaVBxejNyYTd1Qg?oc=5",
-        "published_at": "2022-03-02T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 5,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "2885d7cd1a877f79",
-        "title": "Espionage campaign linked to Russian intelligence services - Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQW5CQ2VQRG5rajlyM1FpRHFkTW9rZTZQQzJ4Qkh1Z3RQTXNDZ2x0LXpJczJTblN2TU1ma0xCdVhyZV8tWHU2d3ZlYWg4cWE4TVROdV94NVg2NEp3b3Z5RFd4Vy1Nc1dwWVh4ejB5ZDJSZGVSbDAwQnpRTFpYUlltYmlwamowQ2QweWNSbGE5cWRIUU4tWWMxMw?oc=5",
-        "published_at": "2023-04-13T07:00:00+00:00",
+        "event_id": "d69ccc2a66026498",
+        "title": "'Disinformation campaign' — Baltics slams Russia's planned UN court case over Russian-speaking minorities - The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzljaEV5bjdfZS0tdS1IVTNIclNkU0RwdUhVRFZnd2RsTHEtWWxQME5idVVpNTZvc1BpZGRFTTZQZDg2dmxhTGFGOGhBRVE4WHYwOWtvd2FLTmswVDNXRXpZMVRJTW5IVWdKdHVESkRENTg1dHpSZHgtVWpja0RjWGRscHljeDFwSzByS1B2aS13bnlzQTUwc1NvSkRLVl95Uk84eFFmX3VncGdHTWl5bjBR?oc=5",
+        "published_at": "2026-05-26T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 5,
@@ -3774,15 +3904,15 @@
         "time_group": "historical"
       },
       {
-        "event_id": "5cd58ed302c2bfab",
-        "title": "Disinformation against Poland in 2020 – special services’ view - Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanlMeGk2MmJObXJtN0g3MFFKY3lRZ0RIVGhEQ3FQQXJqeXBDOVFTNi1xTHNJRnlOc1RxTG1fTmZEVGV5bW5OeF9yNUZLai1jd1FSWnRhQkRhYzVuSkpqaGN0amhNclQxTGtQRDJQUnpFZE9uQ05vaU5ZMmFtcXhPZmlwUktkcjFfN2h3UTJIRmJTOHhNdVV2d0dLTlA1NV9tdEE?oc=5",
-        "published_at": "2021-02-02T14:18:55+00:00",
-        "primary_country": "Poland",
+        "event_id": "2806ce4f7d84e523",
+        "title": "Europe strikes out against Russia’s Turla over espionage, ‘destructive attacks’ - CyberScoop",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wcGpPcEU3QWtLdHNOMlM4VlRDWkw0bGxLQy02RVk4Tkh4cXN5RFdkdmNlTUFKRVdJWXg4bkFkWFRCcTlycjZaY2lYeHhBeENzM0Z3alV2Xy1WZ01MRTcwSnhqS05RVENoNXFpaFh3QQ?oc=5",
+        "published_at": "2026-07-13T07:00:00+00:00",
+        "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 4,
+        "hybrid_threat_score": 5,
         "reasons": [
-          "lifecycle_uncertain"
+          "geographic_scope_uncertain"
         ],
         "review_status": "pending",
         "index_eligible": true,
@@ -3791,13 +3921,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "5c06385f0155c594",
-        "title": "Balticom's TV channels temporarily hacked by Russian propaganda / Article - LSM",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTC04QjNfQUp3dXdra2gtN3phQS1FYVkzdEF5eWhIZS11X0ZFV1ZIMGZNb19UdXZxQkFFaDhKTENCbVBjTUZENzFWWk02VXZZbWpDajNHQThTSDdjaC0wWjZ5ZGdUT1Z1SC15WXFCcnhkQ2dtR2g4OTB4dUtVcjNrRFNpaFJUa3VteVFzc211Z3RxQi00OTNWZHdVa2NQRzBuZVZCQmdxYjBDUnBjY1NmdVFZMmVoTUVqT3BDeVRzMjA?oc=5",
-        "published_at": "2024-05-09T07:00:00+00:00",
+        "event_id": "98e967030444165b",
+        "title": "Behind EU-UK Sanctions Against Russia Over Cyber Attacks - Cyber Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNczJxZmM3QTU3Y0M0VVBqT0Z1S1dzZ1BNUnVfNVZZRDB2V3g1RXR1UlJ1Mk1HWXRGQy1XNml3dGUtLS1qQk5zam1XbkZsVXY4cmlhOG9pSUJZOWQ1S3FnR3JBdkV4Z1NEZ2syY3JmNWV2aTUxMnNmQmNTREhYNTlDQjh0UDI4ZFB4Ty1aX09nal80bDA?oc=5",
+        "published_at": "2026-07-14T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 3,
+        "hybrid_threat_score": 5,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -3842,62 +3972,11 @@
         "time_group": "historical"
       },
       {
-        "event_id": "a81bc5218b8c74fe",
-        "title": "Wide Awake and Busy: The Baltics Prepare for Russian Hybrid Attacks - Center for European Policy Analysis (CEPA)",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFp0VVhZdTZtckVVRU94RElobEhIYzBRVkhkaWpLUEJ5U3RUVDVWQ09xRnVpYVZxUVc2RDQyZDlOOFpva0hnWFRlTllvTEdQOXVLUFZOZTI0UFFPV295T0J5eV9VRGgxeXl2T3E4Z0Q5WDhXY0ppb1BfZG5YeDVHQkVJNm1hanFabThpSjFsVEVyMW5PQVZv?oc=5",
-        "published_at": "2025-03-20T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "assessment",
-        "hybrid_threat_score": 0,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
         "event_id": "038cf54ebb3d8b1f",
         "title": "Russia’s Hybrid Warfare Tactics Target the Baltics - The Jamestown Foundation",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wcDY1T3hZVmczTzdQMEdHa0RSMHU0NldkdzJvTzFaaVY2em5VVl83ZktSTDV0ZnVfU0h5c3g3OGJxZGVvd0dmYUxoaDRjOTZYQmZoN3hoQ19KVkRaSXdLalNzbEh1N1hYS2dHcjFqbGRiRWkzN09BWFdlVzk?oc=5",
         "published_at": "2025-05-27T07:00:00+00:00",
         "primary_country": "Regional",
-        "event_subtype": "assessment",
-        "hybrid_threat_score": 0,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "fbd652c68c761206",
-        "title": "UK ‘woefully’ unprepared for Chinese and Russian undersea cable sabotage, says report - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaTE5SEdrY0ZYZS1XZlJyQ3l4RkUxRW5XOVA3SXpTR2RUOXdjSFNldXdJOVNJTUVjRVpPci1SZF9aSEtNQ0Nxc2RZeTJ1cU1uLUR3S0pFNUJ6ekhjbkxadzJReWF4UEFXVWNpTmd5R0tzWmYtWjJyVTh3SHM2ZEVyeFNuV0NxRndaakNuSUk1bm1nRDhjS3JxVU5meFhnRlkxVXJlcUlhNFNYUmVWUkd5a2h4eGhaUEVySjRLbXRRZVdyMENZ?oc=5",
-        "published_at": "2025-06-15T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "assessment",
-        "hybrid_threat_score": 0,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "da92d3704b1708ff",
-        "title": "Lithuania urges NATO to boost air defences after Russian drone incident - France 24",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHk5c2pZU3VqcTJBbzZ2aHVIQWhlbUhJMWlJXzlZRkRwV1NDeHBWUEE3d2tuaFZKeVAzRGNobkkxUzlnYkEyeklfbTlFUXlURmtlTUlheEt5TmhqVEp3UmFjWnNCUTdXRXdIQUZ4UTBId29NeVBpOXpDWVpiU3lwTmtveG0yRjdmY3BnQ2o3YWpBdWJadnd6cmFwNjE3OE01eXlkWDIyeGg2S1RKNFFvcnJWSVNpdw?oc=5",
-        "published_at": "2025-08-05T07:00:00+00:00",
-        "primary_country": "Lithuania",
         "event_subtype": "assessment",
         "hybrid_threat_score": 0,
         "reasons": [
@@ -3929,15 +4008,15 @@
     ],
     "items": [
       {
-        "event_id": "16c63019921893b7",
-        "title": "‘Closing the border does not eliminate the threat’: Estonia foils new sabotage attempt at drone plant - The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXllZUZEQ1hDaUFQbzhjbjlYR2lSNFAxNTZFRWlIYjJnU015YW5oTThxamwydlFXeE1GNjg0aGFkUTlhTXk5VF9POENNaTZSYU9fVWNsR2hsNjVONGJTNzM3dHVJRnpSNE9jZXpwSHp4RnI0RjI4VnJlS19Hc1d4VG5Bb1pOZ1VnWkg1RkRvVlhTRXpLM2l3MkhRYWtrT3BSWHNESmR5MlFIVGVLUlFsbnVyanU2RzZSTEdDTXEzejN5ay1x0gHAAUFVX3lxTE1RNDVGdWxWVGZRRFpoajF5NVdjYW0xQl9LNWJWVHhTLTU5SjBNejRaVGRDVk1XQjVIUUU0THZlVmJMTVpsLWNicUlMa0p6MzJlTHpyTnFoWFZtTVVMOXV3bUtQMUlpcUVpNjBZMllFNFdBc2p3a1ZOTFRzYXVwMTMzN1dCS2RZRE9nS2MxQjF6bjBEaHI3eWVkaU4zZG1oeWJLbWpnNVRyeW9kemlrRTIwdGpFZGY5aHlNQmNNQURfbw?oc=5",
-        "published_at": "2026-12-02T13:49:00+00:00",
-        "primary_country": "Estonia",
-        "event_subtype": "incident",
-        "hybrid_threat_score": 29,
+        "event_id": "497000763119be9e",
+        "title": "DW News. . German Defense Minister Boris Pistorius is visiting Lithuania ahead of Christmas to see how preparations are going on Germany’s first brigade to be permanently deployed abroad. As Russia’s threat to NATO’s eastern flank grows, the deployment sends a clear message to Moscow: Germany is serious about its new role in helping defend its NATO allies. #dwgermanpolitics - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3MxYWJ5d1prN1JsUDJadnR1eDI3T1ZySUt4d09DcG03bTgya2VPbkNHNkw0ZVd0ajl1RmViRUhkU1FhM2dMcmhjX1IyaGY1WXBHMEN0SHpUUG9mb0NCNlo4cXIxRzFteFlQNWxxalIzc3dTcUVDSXFpWktKQmoxYkpOeENoVGRWN2hOMDVhV2twUUpPXzVkN0pHWUJFZDdjaG1ZTzFWcjV2SjNxVGtrZ283bkJCRDJLbTJzclBkbms4MTctSkwxWWNTRGxDcjFhMzdXREhVdDM0X0swUjhYOHln?oc=5",
+        "published_at": "2026-12-01T21:04:54+00:00",
+        "primary_country": "Lithuania",
+        "event_subtype": "activity",
+        "hybrid_threat_score": 17,
         "reasons": [
-          "lifecycle_uncertain"
+          "geographic_scope_uncertain"
         ],
         "review_status": "pending",
         "index_eligible": true,
@@ -3980,10 +4059,10 @@
         "time_group": "current_14d"
       },
       {
-        "event_id": "305f6f90d60cbbf4",
-        "title": "Russia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn - CBC",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ha1lORlBiSTFnRHlWQ2VvMDRySVVaSmJJSnFBOWtIRU5nYkdfV2tRTGNCUDRCRElieVkwNjdpdUhESUN2TW85M3RDTFlvNDR3alVXVHRNa21wX3ItR3dpMVNuZzRrTFNXRjhQX0x3Rlc?oc=5",
-        "published_at": "2026-12-01T09:00:00+00:00",
+        "event_id": "6a0faaaa97e8dbb5",
+        "title": "Operation Proxy Break Exposes Russian Sabotage Network - Oj - Odessa Journal",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQakY3WHU1VUsxWmtELXBzSHluWWNoRnpCeDVrbklOSjZYSUtQWDJCRFBBX1FRN285cEhOU2NpeEk3TDRVRW82bVNDS1RaQkhmRHlqbmdabnpjSm9TcWEzTFJkaEFUTDZYTS1rakoxY1p0aFkwR0tjOVJXcFo2NlNPV2xJQUZLRU9kdHMxQ09INzUxN2dFZGc?oc=5",
+        "published_at": "2026-12-04T09:56:56+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -3997,27 +4076,10 @@
         "time_group": "current_14d"
       },
       {
-        "event_id": "7e25a022c2c4d816",
-        "title": "Russia in twisted plot to 'steal data from phones and blackmail victims into sabotage' - AOL.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjJWekdqazI3LWF2SmhTUTNwbzgyaG1GTEZtQkpUaDF1Mnp4OU1FX1ZrVGZXQk5vNWdtVXAwZ1RiUDNESGRERTVNbnBKZTZFZ3VNYkFSU2FaMzdkY2x5VDBXenh3TDNSLXVZekRtQmN0Q29tcnlqeUdmdWtJN3RYbExn?oc=5",
-        "published_at": "2026-12-03T12:57:49+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 6,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P1",
-        "priority_reason": "current_index_eligible_uncertain_event",
-        "time_group": "current_14d"
-      },
-      {
-        "event_id": "41e450fb0ccf9791",
-        "title": "Russian sabotage in Europe growing more capable even as more plots are foiled, IISS finds - The International Institute for Strategic Studies",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXBqTHo2VG5JalJidXlxUVN5S2hyRnNRMW1vTkJmeDdGOGkxZjJEMHlMeHBPa0V1TXZXeWFkVGNDZlVPT0tvdlZJOXY5SHV3X3g4WUpzZWhIdzhOWGt5VjFfZ2tHQTV5X1Bsak9VeEJmNzl5Y0xpbU5Tdzhpa05hSlByX2FJcTd4UTlvYzVhdW9PZzFKOS12VFlSaFRaMnZ2emVHTWFmRkFGNU1ubDBTUl9JT3YyX1hZOS0wYkplWVliZw?oc=5",
-        "published_at": "2026-11-26T13:52:41+00:00",
+        "event_id": "9575ebdc651c50ef",
+        "title": "Russia’s Unconventional War on Europe: Sabotage, Deterrence and Future Scenarios - The International Institute for Strategic Studies",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2dPdEtIRUVhSTJTblFnVHVGZEE1ZDU4SGhRa1p4UERzZVdLS180ZEh4RTBuOG1vbXhFWEtoSWUwbnpIVFo3cjJCYk9uZjc5bnoxZDZZNHJWN3NOWFF4ZVlQSXFuZ0RMMWxFUE4wN24yT0o1R0xxR1lRdzh5a25XaEpNaEdFVG5FMnI4Z3kzQUlYNFdId3JBam5NQ0JNUENGWkM0ZnFLWUtjVmFlS2FBbDE3R2hzeTF1bUlpVUw5bw?oc=5",
+        "published_at": "2026-11-26T08:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "assessment",
         "hybrid_threat_score": 0,
@@ -4031,10 +4093,27 @@
         "time_group": "current_14d"
       },
       {
-        "event_id": "607b62a7d5e72a40",
-        "title": "Germany confirms Russia was behind Starlink sabotage across Europe – Bild - RBC-Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzZCSG4zNVhrcnV6Vmh1S1pXcXF4VTJSTXNtMFhkNUs3SVdjckszcWRpSm4tMFQ5NVFqeF9Za3pxdTZGVW5QYWdrbzcyWWtobVhUUWM2Wm1rWF9SazkzSDlDYWhqUnVoUDVhTUpCdG5TQWI4dXd4c1FRVlN5c0d3ZFAzeC05RjIyQmRaZ0h3cHN4Wnhnenc?oc=5",
-        "published_at": "2026-11-30T16:35:00+00:00",
+        "event_id": "b2a25b98fa1f19dd",
+        "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace - France 24",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5",
+        "published_at": "2026-12-04T15:32:16+00:00",
+        "primary_country": "Poland",
+        "event_subtype": "assessment",
+        "hybrid_threat_score": 0,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P1",
+        "priority_reason": "current_index_eligible_uncertain_event",
+        "time_group": "current_14d"
+      },
+      {
+        "event_id": "c9315bfb98c4b36a",
+        "title": "German intelligence links Starlink sabotage attacks across Europe to Russia, media reports - The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUNMazVHMFBCcm4zWWVqY1BTbFBYYU44YWYtd1laV1FsR3JXamxiZ00yeGtuVUxMUm50eVpuVFY3YnBvbndvM00zYWwyV2daTjhqelRuNG9EMzFYcXNCY1lXRkNLMmticUg0YmZEcHhyWXdHeDY2UmpGRUV3ZUpfVDk3QjdwZGlIb3RwTTUwSTB0Z3JWSEhHRGFBMzBlX0owUkJkNDZJRTM3X2hERG9FS2FiekxYWXplNmc?oc=5",
+        "published_at": "2026-11-30T17:39:01+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -4047,23 +4126,6 @@
         "priority": "P2",
         "priority_reason": "current_exclusion_audit",
         "time_group": "current_14d"
-      },
-      {
-        "event_id": "c55940485ced7922",
-        "title": "Russia-Aligned ELECTRUM Tied to December 2025 Cyber Attack on Polish Power Grid - The Hacker News",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVVqVnhDOXNEdnkwbGhscHdBUEtUQktpODFhOG8wQ1FQZ2Q4bzdEWDlZMDZvWjBjemZEdmRZYTN1QTk5TUc5MHU5Q0JwdVRETVNVTU9nVHVLOXlFZ2xWQ0RCREpVU3p6SHN2V2EzOTYzQU4yOGxiTW8yYTBPMXBvakNGMA?oc=5",
-        "published_at": "2026-01-28T08:00:00+00:00",
-        "primary_country": "Poland",
-        "event_subtype": "incident",
-        "hybrid_threat_score": 47,
-        "reasons": [
-          "lifecycle_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
       },
       {
         "event_id": "279fa08b22d7578b",
@@ -4083,13 +4145,47 @@
         "time_group": "historical"
       },
       {
+        "event_id": "f80c8392576e45f5",
+        "title": "Russia ramps up GPS jamming with airliners at risk in European sabotage campaign - The i Paper",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE1CT0FqSjhYVTlZUVlSTTVzTnRMekNYeDNPclR3ZW5hOWdpVW1XUUtQei1YT000WjBnczVDdWx4bnRRMEd1UnZGNHBtQ1RVN0RlNjlKeTFZTEFBWWdNTjNKQ0FpcVVoMlNvcFlKSHNMUmpOZ21qS2ppdHlVNzRTaDA0dzFYQjVweFdIeldpZmZZWmFwc3diRGF3?oc=5",
+        "published_at": "2024-04-30T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "incident",
+        "hybrid_threat_score": 31,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
+        "event_id": "9ea7bab3572ca3a0",
+        "title": "PM Confirms Poland Stopped Major Cyberattack Targeting its Energy Grid in December 2025 - ASIS International",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS0EtMEthaVZJUVFOZWJZQ005R3NiU2JSc1k3S29aeWY2Q2o0ZF9Ha0tRZVZoSHFYQlU2TGVOdEE5SGpMRnE5eWY3RlRZaGVXMnM2M3JPME9QNEZPN3lDQVpBR3dpREJwWWhGVHNSRk1NTTdNaGlhNWN5dXVYbzA2T29xS3N6UzRzNVhjakhMVlZ5aVBEX0M5Z1BfTFEwVjF5eTBFWXo1Z2NvYUhhOHExM1ZRZUxXbXk4aW4wMDExVE5lSWJycm5CRXdRaERwWEI3QnZHemF3?oc=5",
+        "published_at": "2026-01-16T08:00:00+00:00",
+        "primary_country": "Poland",
+        "event_subtype": "incident",
+        "hybrid_threat_score": 27,
+        "reasons": [
+          "lifecycle_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
         "event_id": "8b24f28b70eafda0",
         "title": "Cyberattack on Latvian State Forests detected / Article - Latvian Public Media",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalp0aDhXcm85REdiZU05T09CU1YzVERmQUZtcWJkalFoQWZkbklMeldmTWNrWS0yYThka01IM3hfUTlwNUplZnJpdWFpZkdFMGdhLWh3Q3NBVjFRM0dPeThUOWkzR0o2QnZQazkxOWQ1MnpyUFl6VWlrbU5wMm5YNEZCUzhaakVZM2pTSDFyS21LcTFNSnBGSlpvbzRtbzN1OE5yY2tQaGFWUQ?oc=5",
         "published_at": "2026-06-25T10:19:04+00:00",
         "primary_country": "Latvia",
         "event_subtype": "incident",
-        "hybrid_threat_score": 28,
+        "hybrid_threat_score": 27,
         "reasons": [
           "index_exclusion_audit"
         ],
@@ -4168,6 +4264,23 @@
         "time_group": "historical"
       },
       {
+        "event_id": "6f803b47e55ef8e0",
+        "title": "Russia accused of GPS jamming after aircraft disrupted - DW.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUNlWlh5U3dqX3M2Si1rSG4teUJ6cnh2Rzh2d3hReEp3eWtlXzh5eUNyVjdJUnl5bkx2WG1LbTROWnZQMjk2NlVIZHhhTDJHcFZOZDVORXBJcTRoTDRDa0Q0dHFkZ054b2RZUXFNNTc2QUNNUDhyQmlKVnd5ZkRWRmpaZkU4U3dGcmdFU2J3VjDSAZABQVVfeXFMTXFybmZndVA3ZVU4cUg2dmw1TW1uZklUdFQ5RDNVbWdJdUN4RkJ3TnZTNjRKdEZQMTNZdy03clBwWXNMMTlKTWpUMWxza0pzLXBxZmxnTy1Qbm5TY21GWkVXYkpIelNJVEZEZHFuTjBpbmxjYzlSTl9XdlR0anF5UXBZT09ZQzUyRGg5OEZRaVYt?oc=5",
+        "published_at": "2024-04-30T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "incident",
+        "hybrid_threat_score": 20,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
         "event_id": "7807afd376f9e40c",
         "title": "New GPS Jamming Hotspot Seen at Third Russian Oil Export Port - Windward",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0pwYm04YlExdkt5MGZDZGkwb0dqM0ViRmRDaXgtVUt2RjRCTE5IRVVQaTlyZFB0ZkMzcUZBZTduM1FjNEVUY19JeXZwdkt0MlFkUndmRmJkMnl2aEktbEJVdTFQSGZ6X0lTUkdKUDRNSTRwRktxWVBCWmlCQVVxZ2RKMWNYUjI1bVlOSVNWZko?oc=5",
@@ -4236,30 +4349,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "0610723998b80c66",
-        "title": "As Baltics see spike in GPS jamming, NATO must respond - Breaking Defense",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQW50cFREcjJnckN6cVpNbmlXZlJyN3VnUjFpVkhibDNVcUo4YV8wZUUwaVQ3UWx5ZllqSlFsY2U4UHJlNlFrbFZCdFE5ajBzNnBJb09TbFNyM21SWG4wbjNLdlc5aXFFLWM2dGlrTUdwbzFqX2tEX01NZDl0NE85ekZHV0VqUThKUlM2RU40ZlFjUmN3?oc=5",
-        "published_at": "2024-01-31T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "incident",
-        "hybrid_threat_score": 17,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
         "event_id": "747e721249f91303",
         "title": "What can Europe do to better defend against GPS interference from Russia? - Euronews.com",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1FKaVZxX0dBc2dtZVpqUXNBSGFrMERvTWNUSUlVVXdyOVNDYW82XzhPa25SYTRyWFlSQXBEZGEweWRidFhwV1JvQnJJQzBSdVdJeXh0WHJ5a0h0cFJ0U05QQ2pYLXJEeUZGc0tOVFRnazZYdzVVY2ZZOGhqTjgwMl81R25ibEY1WHROZHJ1azhiMndUUUMwbzJCVDlidkRiQ3F0c2JXVndqS1It?oc=5",
         "published_at": "2025-09-02T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "incident",
-        "hybrid_threat_score": 17,
+        "hybrid_threat_score": 18,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -4287,23 +4383,6 @@
         "time_group": "historical"
       },
       {
-        "event_id": "3cfafa546994c97a",
-        "title": "NATO allies accuse Russia of deliberate drone incursion to test readiness - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlZqR1EyTmprb2loSVloMWFEZEwwWEVBM0xTLS1pY0VoY2hrOXlGMnVGZm4wS2xDcE1mdHRnSVJpaDVXYTNUQzNDX3dqUDFzSWk4SUxXMmhzN2NSa2hsLTBZLThPTmZkcDJXamYyeGp2UXRDQk95UUUxY0lrNTU4R1BGb0ZsZw?oc=5",
-        "published_at": "2025-09-11T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "activity",
-        "hybrid_threat_score": 13,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
         "event_id": "485ada1820599737",
         "title": "EXCLUSIVE: NATO allies foil Russian subsea cable sabotage plot - Reuters",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3Q2VEQ1enJFNFBHbkNBMXh5dDdIZng0MGdmb1NKY0FFWVN3Q2RqWnA1UWtjMjRXcEZ5UjRfRXZZRVpnOWNqamRtM0hUalFUZHppRHlqQlZ6b19pTHRNTjJ6NVlMeHdmbExSS2pjZUVRV1E1TWpBT19weWtYN3p1dzNTVjZzUjk2eEtNazFYd0xXS19VTnZIbkN1V2NNYlFva2c?oc=5",
@@ -4321,47 +4400,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "299e2d5993c22705",
-        "title": "Strangers on a Seabed: Sino-Russian Collaboration on Undersea Cable Sabotage Operations - The Jamestown Foundation",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdG5XRnJMaEhtWGJoZ3FvLXp1M2owZkVNc0FEQm1aQktFODNxd1hBVHYwTzdiV1gzYnFneUc1eDVlUGJMQ2hIR1g2VmhfSTFJMExoVU1xMUdNTmFfNmpOVS0ydG9hZ094Q2RsWTFsRV82MlJGZjJpWk1mSUtfa1FNY3daTUFoOGxNT0dscVdGdEphMkJpS0JQeUVBaGdkemZWYkdsVmRFNU9DTlQ5MGc?oc=5",
-        "published_at": "2025-02-14T08:00:00+00:00",
+        "event_id": "b51cbb2b5192b07f",
+        "title": "Map Shows How Russia Has Escalated Sabotage Attacks on NATO This Year - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGpCWklONUcxb2czeW55ZVctQ0kyRlhRcURPd2duaFpFcVFQejBYS0xEYlI1Sy1LRHZpSVRFTFBBNDVIRk9zSU80RUlaTmlpYzNySGRUeFRhazVTVWV5SWRsb1R0WEhfRGl2WTE0T3pQNTNZeWtocGNZNGEyTVBHbC1ranJkcElvMU90TlJNLTVkNVdvVWxpb2FyTDVWUHZBdHlXbVhB?oc=5",
+        "published_at": "2026-11-06T08:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 9,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "84e6c5c10f4b8d0f",
-        "title": "NATO moves to protect undersea pipelines, cables as concern mounts over Russian sabotage threat - PBS",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2FyQ2kwVFM0a1RkTHY1a2tOMGY1MzVzQTEtYzRYYi00T1B5eFpRWWx6a3RWTEoycUtGM3RrMTFydk9Ud25mQ0IxSXJHbV9tbEsxT0h2R1FqZDQ4Z0tIMzByTzN1eElPdkh3S1ZuLUhNNFREUG1XeFp2Q1ljT3JRZ1J4SWVISGJwYkdmNUZlUC1pQW81U2VHbXd3U0ZsRjNIeXZpTGJSQmhzSjA5NExlR0E4eVdHT2ZabDMtQmw5WVdoRllZVzFOQdIBzgFBVV95cUxNbWpLWGJzMUR3RHh1THdBc0I3c3FBNlRZX2ZMeXdYZTd6RmhXeUJ2M3dtcC1jNmVqTkhqVmtmY1ZOay1XdS1acTJjSXp2VmdKZE82WFlKTk5BNFpMZEE5RVFYVHBQR1daYThjYllsaXdKRDRSZUtCZkl1OVZMTGI4UHpMejJJRFI3ZnZJQk5qUTJHa3NGTGJvLUF4VXBMZ0lWSVFXcEp6cUs3SjFMUkd5a2RxdVRnbmNueWxPSDlkVlJrb2Z2M1JETlRMR2dvZw?oc=5",
-        "published_at": "2023-06-16T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 8,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "73f728489019dfcf",
-        "title": "Russia Targets NATO Skies With GPS Jamming and Signal Spoofing, ISW Warns - UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnQwck9jTW94bkVUQ1c0SDNldkF2cEN3V2tpLUJzNk04enFfWHVoZVN0SV9jdkZkcXhpV0NqSGNXemJYalRYcUtjTTFyQUI4SnlUSUxSVmsxNkcxcjgyQkUteWJoOG12QlFGMFlBWHBydzJhVU4wX0RkUHQ4OThVZUUxN0VQcXZjanJ1b3YzcEI0Sng3WTl1dVZBaDVBb0k5ZTRWUEJQOHhVb01LX1RGQk5MbDhqZEU?oc=5",
-        "published_at": "2025-08-24T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 8,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -4389,13 +4434,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "317e833b7e65bbf8",
-        "title": "How NATO Patrols the Sea for Suspected Russian Sabotage - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEpFTHhWS0s1N1BaZTJHMkFSQkxtOU1MeW1WTUNIYUZYVG95WnZSUkF2SmR2Qy1xY0J5TTY2UWRPczRNckhQUE84Tk5BMWkyWTNXX0JxbExjNlNXS21PMmZNUWNvQkNKVnBuU1RHY2p0MGZyVWZqNzhIb2lNWTUwZk1KdUo1Sjl1MlpJb3A1TjF5QQ?oc=5",
-        "published_at": "2025-03-30T07:00:00+00:00",
+        "event_id": "2fbe771266fee906",
+        "title": "Russia's FSB launches disinformation campaign using fake Volyn tragedy documents - Українська правда",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pbm4wOXBybnlRWTZqWUpXQlhwRTREUFFRblRVdEo4TUtjWDFrTzFfaHpEMXR5aE83R3N1Ykp6OGdGeGpEVEFab2tWU3VfYkxzbTFBb0VETXV4S0FjbVFfakxyME3SAXBBVV95cUxQN1dXTWx3VEpCNElRa010NzE2Mm1tVUR0SnhXdHR2SDVrRm9QaGRNVWs4b201ZFRMcDcwMzJlZ0pKakEyNVJnQW4yOTRRVXZvZUIwMFM4Sm5MS3U0a3RtTlN6amVsbmVOckdNdlBtQ092?oc=5",
+        "published_at": "2026-07-05T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 7,
+        "hybrid_threat_score": 8,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -4406,13 +4451,31 @@
         "time_group": "historical"
       },
       {
-        "event_id": "1340c9c99e6acf1f",
-        "title": "As NATO allies accuse Russia of hybrid warfare, U.S. joins war games in Sweden focused on disrupting sabotage - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDVod1VZZ19kbnFtS2VqS1d5dTVTLV9lSERxSXp5T2dvUTVUc2Nhd3VWWXc5ZEM0aUhUQ2tZcmRnWWRvT0VlMTVnOTlhV2xobndMWW9uOUV3SVNCaEtpdkRqSXpLbGwxYzVUNmxWYjJpb1FkbjN1dXcyOV91dnh5MzdiazJhRkZjLXdDd0dsaW1iRmpUaDlFeWRDbWRLRFd1eEI1WA?oc=5",
-        "published_at": "2025-11-11T08:00:00+00:00",
+        "event_id": "1fc5631759ae1cb6",
+        "title": "France to summon Russia's ambassador over \"sabotage and espionage in a dozen European countries\" - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamxQR1dCdVBib21aRTlQR3YtMURPemVIUTVaTWQyakU2T09UY2M2UzNkdzFXTnNkQUVNX2JDajRJeTQ3c0ZjRlN0anFNdGFFc1lzZVhQY0Y3SERjWi1oRXk2Zm4zN0xDdUVKVk5iazF3TGUybHFsYWxpZWVNb19wMjFBdHpuN3Rrc2dR?oc=5",
+        "published_at": "2026-07-13T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 7,
+        "hybrid_threat_score": 8,
+        "reasons": [
+          "geographic_scope_uncertain",
+          "index_exclusion_audit"
+        ],
+        "review_status": "pending",
+        "index_eligible": false,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
+        "event_id": "3591bcffac5007d6",
+        "title": "Inside the Cyber Sabotage Campaign Waged by Russian Supporters - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbk44b2VnOXppVnlPMG9TeERwRDZMUDNFV2pKVlE0OHViTFdKSVFjYUxkaVRYRS1rWmNZdFBGeUpCTGFRVEhJeFRvcm1uUVhTeVkyaFQtTTBjTWpfbWZaMEU1TkVaYzVqZUQyN1JfbllwRVRzVl9aRW5lb1M1Snc3c3V4R2Q2dnN3d3BpVEhpS1R4bFlUVEM5aEgtS3o0N2lIbmdXRHI4SmdGT2d4Q3l4WFdWTG9OOUdqRmJtWg?oc=5",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "indicator",
+        "hybrid_threat_score": 8,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -4423,27 +4486,10 @@
         "time_group": "historical"
       },
       {
-        "event_id": "b51cbb2b5192b07f",
-        "title": "Map Shows How Russia Has Escalated Sabotage Attacks on NATO This Year - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGpCWklONUcxb2czeW55ZVctQ0kyRlhRcURPd2duaFpFcVFQejBYS0xEYlI1Sy1LRHZpSVRFTFBBNDVIRk9zSU80RUlaTmlpYzNySGRUeFRhazVTVWV5SWRsb1R0WEhfRGl2WTE0T3pQNTNZeWtocGNZNGEyTVBHbC1ranJkcElvMU90TlJNLTVkNVdvVWxpb2FyTDVWUHZBdHlXbVhB?oc=5",
-        "published_at": "2026-11-06T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 7,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "5beeef9afbe22cff",
-        "title": "Europe’s new war with Russia: Deep sea sabotage - POLITICO.eu",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVppY1hqQUJrcHU3X21YTTVFWl96eC1pVkVJMTRYRVp4aFlsS3R5clRRMkVzR29jUS1PYlZsVmxIbVNlM0ZRMHBMYXYzTVBETm9wLUxVSDNzNXp2N0R0Y1VnWEVESzlUZ0l0T1JLS2U0c042bDJJVUxGMUNDcGp3SzZISjV4VC1HYTRES0wzMA?oc=5",
-        "published_at": "2025-04-07T07:00:00+00:00",
+        "event_id": "3774fcf9a42a06fb",
+        "title": "Three Cases of Cyber Attacks on the Security Service of Ukraine and NATO Allies, Likely by Russian State-Sponsored Gamaredon - EclecticIQ Blog",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbThXdVA1Y3ZWLTh5MkdWcV9EM2J2Tmpra1JMYk56cml1ek0teENVMGdEYUdLV29TUGRNWTdKUmlOUDJzX3o3eUN5eDBwZlhVRmR1M09MLWNGV3JTQ3dkQThBbzNKdXZ5dWR4UnVZcDEyc2ZJVTB4eXpCZ05iejJ0UkRnV1UyRWFDMG1PU1kwck1RcXQ1aUJnSWptcnNCOVZGTGp4Sk03SnZKT1dwLUtDYkJZVzFSQnljeDU0YWsxaEFCbnpuNGxxNHhCTHhCMlFLVTF5NmtQVDlXTE1XNzE5c0dfZEpuZw?oc=5",
+        "published_at": "2023-02-16T08:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -4474,27 +4520,10 @@
         "time_group": "historical"
       },
       {
-        "event_id": "1ba8d23405765db3",
-        "title": "Russia’s shadow war: How the Kremlin uses sabotage to wear down Europe - Atlantic Council",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWlOQ3dhMnJCOXhYWGFfWFVRRGtnNTZQMnN4RDdBd0VBb01wRmhva3pUbzRPWmRURlMyMXhjU241azdER0R5VUs5Tk9wcldvQmh0T2JGY3lpQzdiNXl6LS16ak9LSnlXaWFlUlZiZC1yUk1RR0xLR05NT0o1bS1uVktlSDVtOGhtdEo1UkVpMWpCMEVRSW1iVGxOYS1zVGRUVzNlbXBXWExYcDg4Tk5hMVgxWVpKYVFycFp3YlpzRV8?oc=5",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 6,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "7445398ed016e161",
-        "title": "Russia’s sabotage campaign is becoming bolder - The Economist",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0xQX1VIUWtoWTNFLUVpdU9ZcXgxM3J4aER0MDUyTUkxelJFc3R3LUt3ZmNMTUdiVTB0Zmp5U2NHejhhX1I1U2cwX3lQd19UYk9ZNlFBWFg4dWROUHdZYjVRcHZVWTY0OUUyMXBSWGtaY1NuRk9SQlVNZUtnVU5Md285dGZCVVdVb0pFeUg4WnE4UQ?oc=5",
-        "published_at": "2026-02-09T08:00:00+00:00",
+        "event_id": "b5151d41648449e8",
+        "title": "Putin’s invisible front: Drones, sabotage, and hybrid warfare test Europe - EL PAÍS English",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTFowd3FtZXA3UHA0MEY4akFyaXF6M0ZDMVVOR3lOS3lLbXYyZk4xOEg2TGtYbGJFazNjSzBBZXN0Z2RjODNQUS02dzRLUG9meWpOcGNtTDN6aVlpbkIzQVVuYzlFOVJBNkM0a29UY2xaRzE1ZGV6eGI1X0g5bmZaV2wyYU5wOXZJaW9NcmZqRlYxMmR3YVpXTTBxYk10cnJBMWdjU1ZXZTFsM3o3SkppcDBVUS1IWDR4a1gxNUoxNkwxSHla0gHYAUFVX3lxTE53NzF3QTVwQUhBLTFoYjBoNGpXZUZiUm5HbEpFVEZqQmdzdWtodWpxZkhRTGo1Y3FrcEJZTFJhTS1YWkY4S2lzcTI5bmFxcTRBd29MX09TUDljaHZacmNnV2E0Yng5RFcyekpzcG9xYWJtSkxJQlpfTExfckR5MVlvZWFOZWRicFlWREs2WjVWckpxU2xJSS1kRW5waHZISXVfcVV0bHdISk5JaWJzSXlBZWw1OXp0Y1Jfa2RRQ2libk5oRGtuZ3ZoMkV1Q25UY29nYnpTN0xnRQ?oc=5",
+        "published_at": "2026-06-05T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 6,
@@ -4542,6 +4571,23 @@
         "time_group": "historical"
       },
       {
+        "event_id": "789d474800877011",
+        "title": "'No longer hybrid' — As Russian sabotage grows bolder, Europe lacks red lines - The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjRvT1FtLUw4aTV5M0NoTGNZNnRQTHdpRDJXcU56MUFhVzY2Mkh6MExIM05jV0U2enl4NDZtNFZWQV9wS1R3MEgwaU1WWkJST2x5NDNpYmNMb09yRjViX2k4TVFQcllOT2VmdEFPcVJXN0F1eFNLQ29tSGNsNWQzUVdzbEtTQUcySUZwR0pTYm0yUmVuV1hvN1NIcnRDRGNfSFgw?oc=5",
+        "published_at": "2026-09-25T07:00:00+00:00",
+        "primary_country": "Regional",
+        "event_subtype": "indicator",
+        "hybrid_threat_score": 6,
+        "reasons": [
+          "geographic_scope_uncertain"
+        ],
+        "review_status": "pending",
+        "index_eligible": true,
+        "priority": "P3",
+        "priority_reason": "historical_or_undated_review",
+        "time_group": "historical"
+      },
+      {
         "event_id": "1c266239121d2f9b",
         "title": "From sabotage to escalation: Russia’s hybrid threats ramp up across Europe - ACLED",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDM3YXctNEIwNEhPODJOanpjQ2szcUJjTDU3VUtBQ1dHcGpmYVk0a0xBWV9ndm1uV0pHeElieHVsWGxRYWFlclh3b0I2T1NFaUVXckRlTUlGd1pEWm5EMEl2aTltZGNkdlpibGdVVmFYc2lFTDlfYTdSWVdRYmhNR1JQOEFkeDNKN001MzRkd0c4V3Zu?oc=5",
@@ -4559,44 +4605,10 @@
         "time_group": "historical"
       },
       {
-        "event_id": "f139058f939ba582",
-        "title": "Russia’s alleged sabotage campaign in Europe raises fears of escalation - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjAwZ0FOM1JnQjNmcC1vV3BTbUtUSGdHUTNRN0lpNy1QNG9uZ2ItMHU4S1hCYjk1OHU2VGFkOUV3YnZsSkllM1lCNmFxdUdib2wyOU1oeUc1X204bkpFUFNRQzlFUG9Jd3RYeC10bkZzOGJ2ekFXWjJHZHJIUWxhbmR4eFltZ0xsUi1tQ1ZnRy1lUThtRjFvZGdoSHF0bXZIRDFFZ1A5TldBV0dpcGhvcVNn0gG3AUFVX3lxTFBjMUZ2NkZWQmhfLTFtdnVJVVJjZDlQb0FUSmxKazRUejlyX0d4VGladzdseWpQd0ZHNHBlSWZNNlY3Z0stLXB2SS1VekJ4TjFQS0IyNmpfV0l0NS1VLUZ2TlZJam9kNzJFNU4yVENOTkN6Q2txNV9sR01ITW5HTmJMc2dtT1hhc09lLUtiTlM3RDBXbF8zLUFscnIzNUgtbW1rMy02a3VhbWdVbmo5dUNyZm9YNmtTTQ?oc=5",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 6,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "4c7a863bbea88e45",
-        "title": "Why Russia Hasn't Launched Major Cyber Attacks Since the Invasion of Ukraine - Time Magazine",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EVWo0bk9GTmlURGF4dndrN1lDcFVoQkcwVmRvYlpPMXJaUjFHa2xGRDZaRlI0b1lucmFfVXJDRE1ULW4xb19yb3JpX05kOXQyOUFoUnFsanlycktjWmJETENZaWNMQ2phencyQVVKaVBxejNyYTd1Qg?oc=5",
-        "published_at": "2022-03-02T08:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "indicator",
-        "hybrid_threat_score": 5,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "2885d7cd1a877f79",
-        "title": "Espionage campaign linked to Russian intelligence services - Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQW5CQ2VQRG5rajlyM1FpRHFkTW9rZTZQQzJ4Qkh1Z3RQTXNDZ2x0LXpJczJTblN2TU1ma0xCdVhyZV8tWHU2d3ZlYWg4cWE4TVROdV94NVg2NEp3b3Z5RFd4Vy1Nc1dwWVh4ejB5ZDJSZGVSbDAwQnpRTFpYUlltYmlwamowQ2QweWNSbGE5cWRIUU4tWWMxMw?oc=5",
-        "published_at": "2023-04-13T07:00:00+00:00",
+        "event_id": "d69ccc2a66026498",
+        "title": "'Disinformation campaign' — Baltics slams Russia's planned UN court case over Russian-speaking minorities - The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzljaEV5bjdfZS0tdS1IVTNIclNkU0RwdUhVRFZnd2RsTHEtWWxQME5idVVpNTZvc1BpZGRFTTZQZDg2dmxhTGFGOGhBRVE4WHYwOWtvd2FLTmswVDNXRXpZMVRJTW5IVWdKdHVESkRENTg1dHpSZHgtVWpja0RjWGRscHljeDFwSzByS1B2aS13bnlzQTUwc1NvSkRLVl95Uk84eFFmX3VncGdHTWl5bjBR?oc=5",
+        "published_at": "2026-05-26T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
         "hybrid_threat_score": 5,
@@ -4627,15 +4639,15 @@
         "time_group": "historical"
       },
       {
-        "event_id": "5cd58ed302c2bfab",
-        "title": "Disinformation against Poland in 2020 – special services’ view - Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanlMeGk2MmJObXJtN0g3MFFKY3lRZ0RIVGhEQ3FQQXJqeXBDOVFTNi1xTHNJRnlOc1RxTG1fTmZEVGV5bW5OeF9yNUZLai1jd1FSWnRhQkRhYzVuSkpqaGN0amhNclQxTGtQRDJQUnpFZE9uQ05vaU5ZMmFtcXhPZmlwUktkcjFfN2h3UTJIRmJTOHhNdVV2d0dLTlA1NV9tdEE?oc=5",
-        "published_at": "2021-02-02T14:18:55+00:00",
-        "primary_country": "Poland",
+        "event_id": "2806ce4f7d84e523",
+        "title": "Europe strikes out against Russia’s Turla over espionage, ‘destructive attacks’ - CyberScoop",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wcGpPcEU3QWtLdHNOMlM4VlRDWkw0bGxLQy02RVk4Tkh4cXN5RFdkdmNlTUFKRVdJWXg4bkFkWFRCcTlycjZaY2lYeHhBeENzM0Z3alV2Xy1WZ01MRTcwSnhqS05RVENoNXFpaFh3QQ?oc=5",
+        "published_at": "2026-07-13T07:00:00+00:00",
+        "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 4,
+        "hybrid_threat_score": 5,
         "reasons": [
-          "lifecycle_uncertain"
+          "geographic_scope_uncertain"
         ],
         "review_status": "pending",
         "index_eligible": true,
@@ -4644,13 +4656,13 @@
         "time_group": "historical"
       },
       {
-        "event_id": "5c06385f0155c594",
-        "title": "Balticom's TV channels temporarily hacked by Russian propaganda / Article - LSM",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTC04QjNfQUp3dXdra2gtN3phQS1FYVkzdEF5eWhIZS11X0ZFV1ZIMGZNb19UdXZxQkFFaDhKTENCbVBjTUZENzFWWk02VXZZbWpDajNHQThTSDdjaC0wWjZ5ZGdUT1Z1SC15WXFCcnhkQ2dtR2g4OTB4dUtVcjNrRFNpaFJUa3VteVFzc211Z3RxQi00OTNWZHdVa2NQRzBuZVZCQmdxYjBDUnBjY1NmdVFZMmVoTUVqT3BDeVRzMjA?oc=5",
-        "published_at": "2024-05-09T07:00:00+00:00",
+        "event_id": "98e967030444165b",
+        "title": "Behind EU-UK Sanctions Against Russia Over Cyber Attacks - Cyber Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNczJxZmM3QTU3Y0M0VVBqT0Z1S1dzZ1BNUnVfNVZZRDB2V3g1RXR1UlJ1Mk1HWXRGQy1XNml3dGUtLS1qQk5zam1XbkZsVXY4cmlhOG9pSUJZOWQ1S3FnR3JBdkV4Z1NEZ2syY3JmNWV2aTUxMnNmQmNTREhYNTlDQjh0UDI4ZFB4Ty1aX09nal80bDA?oc=5",
+        "published_at": "2026-07-14T07:00:00+00:00",
         "primary_country": "Regional",
         "event_subtype": "indicator",
-        "hybrid_threat_score": 3,
+        "hybrid_threat_score": 5,
         "reasons": [
           "geographic_scope_uncertain"
         ],
@@ -4695,62 +4707,11 @@
         "time_group": "historical"
       },
       {
-        "event_id": "a81bc5218b8c74fe",
-        "title": "Wide Awake and Busy: The Baltics Prepare for Russian Hybrid Attacks - Center for European Policy Analysis (CEPA)",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFp0VVhZdTZtckVVRU94RElobEhIYzBRVkhkaWpLUEJ5U3RUVDVWQ09xRnVpYVZxUVc2RDQyZDlOOFpva0hnWFRlTllvTEdQOXVLUFZOZTI0UFFPV295T0J5eV9VRGgxeXl2T3E4Z0Q5WDhXY0ppb1BfZG5YeDVHQkVJNm1hanFabThpSjFsVEVyMW5PQVZv?oc=5",
-        "published_at": "2025-03-20T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "assessment",
-        "hybrid_threat_score": 0,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
         "event_id": "038cf54ebb3d8b1f",
         "title": "Russia’s Hybrid Warfare Tactics Target the Baltics - The Jamestown Foundation",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wcDY1T3hZVmczTzdQMEdHa0RSMHU0NldkdzJvTzFaaVY2em5VVl83ZktSTDV0ZnVfU0h5c3g3OGJxZGVvd0dmYUxoaDRjOTZYQmZoN3hoQ19KVkRaSXdLalNzbEh1N1hYS2dHcjFqbGRiRWkzN09BWFdlVzk?oc=5",
         "published_at": "2025-05-27T07:00:00+00:00",
         "primary_country": "Regional",
-        "event_subtype": "assessment",
-        "hybrid_threat_score": 0,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "fbd652c68c761206",
-        "title": "UK ‘woefully’ unprepared for Chinese and Russian undersea cable sabotage, says report - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaTE5SEdrY0ZYZS1XZlJyQ3l4RkUxRW5XOVA3SXpTR2RUOXdjSFNldXdJOVNJTUVjRVpPci1SZF9aSEtNQ0Nxc2RZeTJ1cU1uLUR3S0pFNUJ6ekhjbkxadzJReWF4UEFXVWNpTmd5R0tzWmYtWjJyVTh3SHM2ZEVyeFNuV0NxRndaakNuSUk1bm1nRDhjS3JxVU5meFhnRlkxVXJlcUlhNFNYUmVWUkd5a2h4eGhaUEVySjRLbXRRZVdyMENZ?oc=5",
-        "published_at": "2025-06-15T07:00:00+00:00",
-        "primary_country": "Regional",
-        "event_subtype": "assessment",
-        "hybrid_threat_score": 0,
-        "reasons": [
-          "geographic_scope_uncertain"
-        ],
-        "review_status": "pending",
-        "index_eligible": true,
-        "priority": "P3",
-        "priority_reason": "historical_or_undated_review",
-        "time_group": "historical"
-      },
-      {
-        "event_id": "da92d3704b1708ff",
-        "title": "Lithuania urges NATO to boost air defences after Russian drone incident - France 24",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHk5c2pZU3VqcTJBbzZ2aHVIQWhlbUhJMWlJXzlZRkRwV1NDeHBWUEE3d2tuaFZKeVAzRGNobkkxUzlnYkEyeklfbTlFUXlURmtlTUlheEt5TmhqVEp3UmFjWnNCUTdXRXdIQUZ4UTBId29NeVBpOXpDWVpiU3lwTmtveG0yRjdmY3BnQ2o3YWpBdWJadnd6cmFwNjE3OE01eXlkWDIyeGg2S1RKNFFvcnJWSVNpdw?oc=5",
-        "published_at": "2025-08-05T07:00:00+00:00",
-        "primary_country": "Lithuania",
         "event_subtype": "assessment",
         "hybrid_threat_score": 0,
         "reasons": [
@@ -4780,18 +4741,18 @@
         "time_group": "historical"
       }
     ],
-    "reference_date": "2026-12-04",
-    "window_start_date": "2026-11-21",
+    "reference_date": "2026-12-05",
+    "window_start_date": "2026-11-22",
     "window_days": 14,
     "note": "Advisory review queue. P1=current eligible uncertainty, P2=current exclusion audit, P3=historical or undated. No event or index eligibility is changed; pending is not persisted."
   },
   "data_quality": {
-    "raw_item_count": 411,
-    "filtered_item_count": 214,
-    "clustered_event_count": 174,
-    "merged_item_count": 40,
-    "filter_reduction_percent": 47.93,
-    "cluster_reduction_percent": 18.69
+    "raw_item_count": 457,
+    "filtered_item_count": 232,
+    "clustered_event_count": 188,
+    "merged_item_count": 44,
+    "filter_reduction_percent": 49.23,
+    "cluster_reduction_percent": 18.97
   },
   "methodology": {
     "model": "Event-based rule-driven OSINT threat intelligence model.",
