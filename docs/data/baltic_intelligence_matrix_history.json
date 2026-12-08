@@ -2,23 +2,23 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Intelligence Matrix History",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-07T17:14:09.803425+00:00",
+  "generated_at": "2026-12-08T16:53:51.749240+00:00",
   "history_version": "baltic_intelligence_matrix_history_v1_1_backfill_safe",
-  "record_count": 119,
+  "record_count": 120,
   "first_snapshot_date": "2026-08-01",
-  "last_snapshot_date": "2026-12-07",
+  "last_snapshot_date": "2026-12-08",
   "last_update": {
     "mode": "daily_snapshot",
     "action": "inserted",
-    "updated_at": "2026-12-07T17:14:09.803425+00:00",
+    "updated_at": "2026-12-08T16:53:51.749240+00:00",
     "processed_records": 1,
     "inserted_count": 1,
     "replaced_count": 0,
     "inserted_dates": [
-      "2026-12-07"
+      "2026-12-08"
     ],
     "replaced_dates": [],
-    "source_snapshot_generated_at": "2026-12-07T17:14:09.757315+00:00",
+    "source_snapshot_generated_at": "2026-12-08T16:53:51.682869+00:00",
     "source_snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
     "source_score_engine_version": "threat_score_v3_2_current_historical_split"
   },
@@ -30210,6 +30210,255 @@
             "Google News - NATO Eastern Flank Baltic Poland"
           ],
           "related_item_count": 1
+        }
+      ]
+    },
+    {
+      "project": "baltic-hybrid-monitor",
+      "title": "Baltic Hybrid Threat Daily Snapshot",
+      "region": "Baltic states and Poland",
+      "generated_at": "2026-12-08T16:53:51.682869+00:00",
+      "snapshot_date": "2026-12-08",
+      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
+      "score_engine_version": "threat_score_v3_2_current_historical_split",
+      "source_generated_at": "2026-12-08T16:53:51.357538+00:00",
+      "method": {
+        "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
+        "time_basis": "UTC calendar day",
+        "rolling_window_used": false,
+        "rolling_window_days": 0,
+        "threat_index_method": "Operational Index = average of top 5 incident/activity scores. Early Warning Index = average of top 8 indicator scores. Daily Threat Index = 80% operational + 20% early warning when operational events exist; otherwise the early-warning index is used. Lifecycle v4 index-ineligible events are excluded from index calculations.",
+        "assessment_handling": "Assessment events remain visible in counts and event lists but do not contribute to operational or early-warning indices.",
+        "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
+      },
+      "overall_summary": {
+        "event_count": 2,
+        "incident_count": 1,
+        "activity_count": 0,
+        "indicator_count": 0,
+        "assessment_count": 1,
+        "score_total": 52,
+        "average_score": 52.0,
+        "highest_score": 52,
+        "operational_index": 52.0,
+        "early_warning_index": 0.0,
+        "threat_index": 41.6,
+        "overall_level": "elevated"
+      },
+      "country_summary": {
+        "Poland": {
+          "country": "Poland",
+          "event_count": 2,
+          "incident_count": 1,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 1,
+          "score_total": 52,
+          "average_score": 52.0,
+          "highest_score": 52,
+          "operational_index": 52.0,
+          "early_warning_index": 0.0,
+          "threat_index": 41.6,
+          "overall_level": "elevated",
+          "categories": {
+            "sabotage": 1,
+            "espionage": 1
+          },
+          "actors": {
+            "Russia": 1,
+            "NATO": 1
+          }
+        }
+      },
+      "category_summary": {
+        "espionage": {
+          "event_count": 1,
+          "score_total": 52,
+          "average_score": 52.0,
+          "highest_score": 52
+        },
+        "sabotage": {
+          "event_count": 1,
+          "score_total": 52,
+          "average_score": 52.0,
+          "highest_score": 52
+        }
+      },
+      "actor_summary": {
+        "NATO": {
+          "event_count": 1,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "Russia": {
+          "event_count": 1,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "subtype_summary": {
+        "incident": {
+          "event_count": 1,
+          "score_total": 52,
+          "average_score": 52.0,
+          "highest_score": 52
+        },
+        "activity": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "indicator": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "assessment": {
+          "event_count": 1,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "scope_summary": {
+        "direct": {
+          "event_count": 2,
+          "score_total": 52,
+          "average_score": 26.0,
+          "highest_score": 52
+        }
+      },
+      "hotspot": {
+        "location": "Poland",
+        "score": 52,
+        "event_count": 2
+      },
+      "key_driver": "sabotage",
+      "dominant_actor": "Russia",
+      "top_events": [
+        {
+          "event_id": "6e6983e314ad4fe7",
+          "title": "Planned Sabotage Acts: 19-Year-Old Ukrainian Detained and Deported from Poland - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRk11SEtQX3k2Y2owaEtvNm5uSEFFRGlVcWJhU0FEOXpsUFVJYWlLQ0JobHo2YXFkdnBwMGxmZW5fQ3VzbHRvR3ZUTi1zV0lzZlotcGRxV1RjRnFMbGpXU1hJVEpRWVJVNU1qMVRGOVJjcUQwbHZYOHphWGxRVzlDWg?oc=5",
+          "published_at": "2026-12-08T08:38:16+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "sabotage",
+            "espionage"
+          ],
+          "actors": [],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 51,
+          "hybrid_threat_score": 52,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic sabotage Russia",
+            "Polish Radio English"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "a1394fd34bca4336",
+          "title": "NATO Leaves Countering Russian Hybrid Threats to Poland and the Baltic States - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhkVy0wc1ZnekhRYm5YeXNUS0FzX1RQNWxJLU9SUE1sSHhuZDQwN3JXeV9tcHFBQWk4UDFrS3BXcTg2b1N3QzlVMnY5cG1uclR2Ni0zUDYtd0UwRWsxRWdWT0pxWU5KN2lCMHBtX0JsSXVzLTR3STdaNzlTNHY1RjNkcFlLREU5cXhxcTdJQnF5Rkk3OEE?oc=5",
+          "published_at": "2026-12-08T14:03:40+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "background",
+          "event_subtype": "assessment",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 48,
+          "hybrid_threat_score": 0,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - NATO Baltic hybrid threat"
+          ],
+          "related_item_count": 1
+        }
+      ],
+      "events": [
+        {
+          "event_id": "a1394fd34bca4336",
+          "title": "NATO Leaves Countering Russian Hybrid Threats to Poland and the Baltic States - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhkVy0wc1ZnekhRYm5YeXNUS0FzX1RQNWxJLU9SUE1sSHhuZDQwN3JXeV9tcHFBQWk4UDFrS3BXcTg2b1N3QzlVMnY5cG1uclR2Ni0zUDYtd0UwRWsxRWdWT0pxWU5KN2lCMHBtX0JsSXVzLTR3STdaNzlTNHY1RjNkcFlLREU5cXhxcTdJQnF5Rkk3OEE?oc=5",
+          "published_at": "2026-12-08T14:03:40+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "background",
+          "event_subtype": "assessment",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 48,
+          "hybrid_threat_score": 0,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - NATO Baltic hybrid threat"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "6e6983e314ad4fe7",
+          "title": "Planned Sabotage Acts: 19-Year-Old Ukrainian Detained and Deported from Poland - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRk11SEtQX3k2Y2owaEtvNm5uSEFFRGlVcWJhU0FEOXpsUFVJYWlLQ0JobHo2YXFkdnBwMGxmZW5fQ3VzbHRvR3ZUTi1zV0lzZlotcGRxV1RjRnFMbGpXU1hJVEpRWVJVNU1qMVRGOVJjcUQwbHZYOHphWGxRVzlDWg?oc=5",
+          "published_at": "2026-12-08T08:38:16+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "sabotage",
+            "espionage"
+          ],
+          "actors": [],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 51,
+          "hybrid_threat_score": 52,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic sabotage Russia",
+            "Polish Radio English"
+          ],
+          "related_item_count": 2
         }
       ]
     }
