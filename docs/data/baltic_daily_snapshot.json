@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-08T16:53:51.682869+00:00",
-  "snapshot_date": "2026-12-08",
+  "generated_at": "2026-12-09T19:06:38.425327+00:00",
+  "snapshot_date": "2026-12-09",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2026-12-08T16:53:51.357538+00:00",
+  "source_generated_at": "2026-12-09T19:06:37.975882+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -17,78 +17,137 @@
     "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
   },
   "overall_summary": {
-    "event_count": 2,
+    "event_count": 5,
     "incident_count": 1,
     "activity_count": 0,
-    "indicator_count": 0,
-    "assessment_count": 1,
-    "score_total": 52,
-    "average_score": 52.0,
-    "highest_score": 52,
-    "operational_index": 52.0,
-    "early_warning_index": 0.0,
-    "threat_index": 41.6,
-    "overall_level": "elevated"
+    "indicator_count": 2,
+    "assessment_count": 2,
+    "score_total": 38,
+    "average_score": 12.67,
+    "highest_score": 18,
+    "operational_index": 18.0,
+    "early_warning_index": 10.0,
+    "threat_index": 16.4,
+    "overall_level": "low"
   },
   "country_summary": {
+    "Estonia": {
+      "country": "Estonia",
+      "event_count": 1,
+      "incident_count": 0,
+      "activity_count": 0,
+      "indicator_count": 1,
+      "assessment_count": 0,
+      "score_total": 8,
+      "average_score": 8.0,
+      "highest_score": 8,
+      "operational_index": 0.0,
+      "early_warning_index": 8.0,
+      "threat_index": 8.0,
+      "overall_level": "low",
+      "categories": {},
+      "actors": {
+        "Russia": 1,
+        "NATO": 1
+      }
+    },
+    "Latvia": {
+      "country": "Latvia",
+      "event_count": 1,
+      "incident_count": 0,
+      "activity_count": 0,
+      "indicator_count": 0,
+      "assessment_count": 1,
+      "score_total": 0,
+      "average_score": 0.0,
+      "highest_score": 0,
+      "operational_index": 0.0,
+      "early_warning_index": 0.0,
+      "threat_index": 0.0,
+      "overall_level": "low",
+      "categories": {},
+      "actors": {
+        "Russia": 1
+      }
+    },
     "Poland": {
       "country": "Poland",
+      "event_count": 1,
+      "incident_count": 0,
+      "activity_count": 0,
+      "indicator_count": 1,
+      "assessment_count": 0,
+      "score_total": 12,
+      "average_score": 12.0,
+      "highest_score": 12,
+      "operational_index": 0.0,
+      "early_warning_index": 12.0,
+      "threat_index": 12.0,
+      "overall_level": "low",
+      "categories": {
+        "sabotage": 1
+      },
+      "actors": {
+        "Russia": 1
+      }
+    },
+    "Regional": {
+      "country": "Regional",
       "event_count": 2,
       "incident_count": 1,
       "activity_count": 0,
       "indicator_count": 0,
       "assessment_count": 1,
-      "score_total": 52,
-      "average_score": 52.0,
-      "highest_score": 52,
-      "operational_index": 52.0,
+      "score_total": 18,
+      "average_score": 18.0,
+      "highest_score": 18,
+      "operational_index": 18.0,
       "early_warning_index": 0.0,
-      "threat_index": 41.6,
-      "overall_level": "elevated",
+      "threat_index": 14.4,
+      "overall_level": "low",
       "categories": {
-        "sabotage": 1,
-        "espionage": 1
+        "military_provocation": 1
       },
       "actors": {
-        "Russia": 1,
-        "NATO": 1
+        "Russia": 2,
+        "NATO": 2
       }
     }
   },
   "category_summary": {
-    "espionage": {
+    "military_provocation": {
       "event_count": 1,
-      "score_total": 52,
-      "average_score": 52.0,
-      "highest_score": 52
+      "score_total": 18,
+      "average_score": 18.0,
+      "highest_score": 18
     },
     "sabotage": {
       "event_count": 1,
-      "score_total": 52,
-      "average_score": 52.0,
-      "highest_score": 52
+      "score_total": 12,
+      "average_score": 12.0,
+      "highest_score": 12
     }
   },
   "actor_summary": {
-    "NATO": {
-      "event_count": 1,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
-    },
     "Russia": {
-      "event_count": 1,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 5,
+      "score_total": 38,
+      "average_score": 7.6,
+      "highest_score": 18
+    },
+    "NATO": {
+      "event_count": 3,
+      "score_total": 26,
+      "average_score": 8.67,
+      "highest_score": 18
     }
   },
   "subtype_summary": {
     "incident": {
       "event_count": 1,
-      "score_total": 52,
-      "average_score": 52.0,
-      "highest_score": 52
+      "score_total": 18,
+      "average_score": 18.0,
+      "highest_score": 18
     },
     "activity": {
       "event_count": 0,
@@ -97,13 +156,13 @@
       "highest_score": 0
     },
     "indicator": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 2,
+      "score_total": 20,
+      "average_score": 10.0,
+      "highest_score": 12
     },
     "assessment": {
-      "event_count": 1,
+      "event_count": 2,
       "score_total": 0,
       "average_score": 0.0,
       "highest_score": 0
@@ -111,63 +170,160 @@
   },
   "scope_summary": {
     "direct": {
-      "event_count": 2,
-      "score_total": 52,
-      "average_score": 26.0,
-      "highest_score": 52
+      "event_count": 3,
+      "score_total": 20,
+      "average_score": 6.67,
+      "highest_score": 12
+    },
+    "external_context": {
+      "event_count": 1,
+      "score_total": 18,
+      "average_score": 18.0,
+      "highest_score": 18
+    },
+    "regional_direct": {
+      "event_count": 1,
+      "score_total": 0,
+      "average_score": 0.0,
+      "highest_score": 0
     }
   },
   "hotspot": {
-    "location": "Poland",
-    "score": 52,
+    "location": "Regional",
+    "score": 18,
     "event_count": 2
   },
-  "key_driver": "sabotage",
+  "key_driver": "military_provocation",
   "dominant_actor": "Russia",
   "top_events": [
     {
-      "event_id": "6e6983e314ad4fe7",
-      "title": "Planned Sabotage Acts: 19-Year-Old Ukrainian Detained and Deported from Poland - Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRk11SEtQX3k2Y2owaEtvNm5uSEFFRGlVcWJhU0FEOXpsUFVJYWlLQ0JobHo2YXFkdnBwMGxmZW5fQ3VzbHRvR3ZUTi1zV0lzZlotcGRxV1RjRnFMbGpXU1hJVEpRWVJVNU1qMVRGOVJjcUQwbHZYOHphWGxRVzlDWg?oc=5",
-      "published_at": "2026-12-08T08:38:16+00:00",
+      "event_id": "d674a36489a28031",
+      "title": "NATO Fighter Jets Scrambled As Russia Launches Fresh Ukraine Attack - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjNYUEIwOGJMeVBwLWRqZFNJNGZWTkNDb3FKaDBDMVI3bTJjR0F3X2lXaTk4ZU54UEk2YnZvaWExVU52eDNfTGNOakVZYzgxaFZ4a0F1OWpsRFhaU1Z5bUtZYVV3U0tILTM4SHRKOTUwSHIwaUhoNmNLRXpoS0VSUE5BemdSaUk0bFBN?oc=5",
+      "published_at": "2026-12-09T11:12:00+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "military_provocation"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 18,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "1d1931147cc5a790",
+      "title": "Poland charges two Turkish nationals with Starlink sabotage on behalf of Russian intelligence - Hromadske",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkpKalRJYjRqczB6eFVwMTUwcnBYNGJFWlRTUXE0LXdyY3FwN2EwdHhaUkdXQkdLTERBZklLZlQtc1g1Y3JRRmM3ajVreGYwTTlFc1RoNHp1R2h5R2RROEFiZE95XzdhbWFXa2NaM2ZOQXBCZlJGRi0ycnFEVm42bVhiU2RtV0pnc0lCbFdNcEYzRFlaNmRSaXRDYWxuSWNkTEVvaVIyWXZSenJQRkRVTHR4YzJBdC1wbHdINHNqTFJ6VmgzamROb1Nn0gHPAUFVX3lxTFBPUDRBVXlOWHV6ekdlQkdOWlh4STg4YmRIcTdXY2xROGt5ay1rbFVIM0NpNE5HdVoycmZIRGpHTkU4YlhoWFBpdnhKbmxEZ184NXJFMHZkSFFRWU9FQXJiYjhVSFJ5c0JSVFZBQUZydjM4NXAwRGpsRy1BVnNBa2s3RV9zZWZRcm9TdEFuREE1b3N4VEJUQWlsSUYzQUdSSGotTzZkNUUtWHZ4VEdHV0tlak1WdWRaSTRueFY0b1lxc2VvbTBVbFl5NE9mZmtnQQ?oc=5",
+      "published_at": "2026-12-09T09:34:00+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
       ],
       "categories": [
-        "sabotage",
-        "espionage"
+        "sabotage"
       ],
-      "actors": [],
+      "actors": [
+        "Russia"
+      ],
       "locations": [],
-      "event_type": "operational",
-      "event_subtype": "incident",
+      "event_type": "warning",
+      "event_subtype": "indicator",
       "analysis_layer": null,
       "geographic_scope": "direct",
-      "source_count": 2,
-      "confidence": "medium",
-      "confidence_score": 51,
-      "hybrid_threat_score": 52,
-      "hybrid_threat_level": "elevated",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Polish Radio English"
+        "Google News - Baltic sabotage Russia"
       ],
-      "related_item_count": 2
+      "related_item_count": 1
     },
     {
-      "event_id": "a1394fd34bca4336",
-      "title": "NATO Leaves Countering Russian Hybrid Threats to Poland and the Baltic States - Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhkVy0wc1ZnekhRYm5YeXNUS0FzX1RQNWxJLU9SUE1sSHhuZDQwN3JXeV9tcHFBQWk4UDFrS3BXcTg2b1N3QzlVMnY5cG1uclR2Ni0zUDYtd0UwRWsxRWdWT0pxWU5KN2lCMHBtX0JsSXVzLTR3STdaNzlTNHY1RjNkcFlLREU5cXhxcTdJQnF5Rkk3OEE?oc=5",
-      "published_at": "2026-12-08T14:03:40+00:00",
-      "primary_country": "Poland",
+      "event_id": "534e170d9dfeb7f4",
+      "title": "Europe could withstand Russian air attacks on scale seen in Ukraine for only one week, Estonian defense minister warns - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenhWUW1PaVRxclV0YmJSR0NBTUFmMzlkVUxac0FjelRtNTMwYTBmVzZoOHFmdGVZMXUzY2RPbXk0VEw2cGVCOGNZX1N6dTdvMHlfSHJPOVdKYlhSbFhGZTMtaGt3NzJONVlhWWUzZDhaTEJYTlJmb1ZzNWhSUWxZa2c5cTJEb3BuUC02eTFVaWczOERVMmt4MUdVbGQ3NkJFb1Y2VDdhQ1IxeC1VbC16b0VwNUg5bUswQnVmQXhMeEF4angyN1hCVDViM0M3QmpFb29tWm1sMnp0OElZcGU0?oc=5",
+      "published_at": "2026-12-09T05:21:28+00:00",
+      "primary_country": "Estonia",
       "countries": [
-        "Poland"
+        "Estonia"
       ],
       "categories": [],
       "actors": [
         "Russia",
         "NATO"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 8,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "fe4a252e76d364dc",
+      "title": "Residents of NATO's eastern flank are getting used to the threat from Russia - LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEtuUF80NjRaaG9LTFRwd29QR3dwUFhMMUtEWVUyS1BKMHVPcEFMOE5ONFZvbkJsXzZjMU1jcWdzR1BVcWQtWkd6aHVLanVwMkdBemFURFNFbExxZ21peWZPaHdkZnBfZjFRdy1kdjIxNWNkaGJvS0ZBM0E2MmJUOUtsZHVXQ3oxRUlEaWZfeGZMd0Q4ZEIxUXQ4ZXBvYWstVXNVbkttSVF3MEVyMjRJYzE5c9IBuAFBVV95cUxPWXgzcHZVZEpmX2MwcDhrNUpkaU1SZTVXU21XUUVCbENLM09zcmJ6U0FUa0FPWk9nSll1SEpxUkZ1SEEzeFdsWlcyUlB0RFhBMngwcVNiNzgzbXo5dU9Dc3R1QUd2M3NzOUR6WlFMWHFndWRob3JLVHBLQUJaTWZiZ214cTQxOXI5bkJzTUkybTlUcnVCRVpHRkxRR3ZQQnVhdV9Kblk1bE16UndHVW9USGF2R1dXTXJK?oc=5",
+      "published_at": "2026-12-09T15:36:05+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "analysis_layer": null,
+      "geographic_scope": "regional_direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 56,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland",
+        "Google News - Suwalki Gap Russia Belarus"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "3e33b17b67347f8d",
+      "title": "\"We are not panicking\" – Latvia's Defence Minister assesses the threat posed by Russia - Baltic News Network",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUpzMDBDUk9KWUJYOG1RT202OEpQUmplSlVNd1JSOWZjamFQYmhWMDE0c2h0ZjZhM3BLLTJoTGJIWFdEVUQ5SHJFc1ZhQU1kTGJhcDFXQmRwUkd4WUZoNmtwajBTRkFCMDg5b0VNaWlHTTBqRFYwb3VNUnlvR2c4MEsyRHgzREFBY3luZHBTbm5MWFNKMzFnQWhRODZ1eXpYZk5fQjhMVHU0N1Z6N1ZEZ0FyNUJ1eVNYSFE?oc=5",
+      "published_at": "2026-12-09T10:25:46+00:00",
+      "primary_country": "Latvia",
+      "countries": [
+        "Latvia"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
       ],
       "locations": [],
       "event_type": "background",
@@ -180,25 +336,81 @@
       "hybrid_threat_score": 0,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - NATO Baltic hybrid threat"
+        "Google News - CERT Latvia cyber threat"
       ],
       "related_item_count": 1
     }
   ],
   "events": [
     {
-      "event_id": "a1394fd34bca4336",
-      "title": "NATO Leaves Countering Russian Hybrid Threats to Poland and the Baltic States - Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhkVy0wc1ZnekhRYm5YeXNUS0FzX1RQNWxJLU9SUE1sSHhuZDQwN3JXeV9tcHFBQWk4UDFrS3BXcTg2b1N3QzlVMnY5cG1uclR2Ni0zUDYtd0UwRWsxRWdWT0pxWU5KN2lCMHBtX0JsSXVzLTR3STdaNzlTNHY1RjNkcFlLREU5cXhxcTdJQnF5Rkk3OEE?oc=5",
-      "published_at": "2026-12-08T14:03:40+00:00",
-      "primary_country": "Poland",
-      "countries": [
-        "Poland"
-      ],
+      "event_id": "fe4a252e76d364dc",
+      "title": "Residents of NATO's eastern flank are getting used to the threat from Russia - LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEtuUF80NjRaaG9LTFRwd29QR3dwUFhMMUtEWVUyS1BKMHVPcEFMOE5ONFZvbkJsXzZjMU1jcWdzR1BVcWQtWkd6aHVLanVwMkdBemFURFNFbExxZ21peWZPaHdkZnBfZjFRdy1kdjIxNWNkaGJvS0ZBM0E2MmJUOUtsZHVXQ3oxRUlEaWZfeGZMd0Q4ZEIxUXQ4ZXBvYWstVXNVbkttSVF3MEVyMjRJYzE5c9IBuAFBVV95cUxPWXgzcHZVZEpmX2MwcDhrNUpkaU1SZTVXU21XUUVCbENLM09zcmJ6U0FUa0FPWk9nSll1SEpxUkZ1SEEzeFdsWlcyUlB0RFhBMngwcVNiNzgzbXo5dU9Dc3R1QUd2M3NzOUR6WlFMWHFndWRob3JLVHBLQUJaTWZiZ214cTQxOXI5bkJzTUkybTlUcnVCRVpHRkxRR3ZQQnVhdV9Kblk1bE16UndHVW9USGF2R1dXTXJK?oc=5",
+      "published_at": "2026-12-09T15:36:05+00:00",
+      "primary_country": "Regional",
+      "countries": [],
       "categories": [],
       "actors": [
         "Russia",
         "NATO"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "analysis_layer": null,
+      "geographic_scope": "regional_direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 56,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland",
+        "Google News - Suwalki Gap Russia Belarus"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "d674a36489a28031",
+      "title": "NATO Fighter Jets Scrambled As Russia Launches Fresh Ukraine Attack - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjNYUEIwOGJMeVBwLWRqZFNJNGZWTkNDb3FKaDBDMVI3bTJjR0F3X2lXaTk4ZU54UEk2YnZvaWExVU52eDNfTGNOakVZYzgxaFZ4a0F1OWpsRFhaU1Z5bUtZYVV3U0tILTM4SHRKOTUwSHIwaUhoNmNLRXpoS0VSUE5BemdSaUk0bFBN?oc=5",
+      "published_at": "2026-12-09T11:12:00+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "military_provocation"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 18,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "3e33b17b67347f8d",
+      "title": "\"We are not panicking\" – Latvia's Defence Minister assesses the threat posed by Russia - Baltic News Network",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUpzMDBDUk9KWUJYOG1RT202OEpQUmplSlVNd1JSOWZjamFQYmhWMDE0c2h0ZjZhM3BLLTJoTGJIWFdEVUQ5SHJFc1ZhQU1kTGJhcDFXQmRwUkd4WUZoNmtwajBTRkFCMDg5b0VNaWlHTTBqRFYwb3VNUnlvR2c4MEsyRHgzREFBY3luZHBTbm5MWFNKMzFnQWhRODZ1eXpYZk5fQjhMVHU0N1Z6N1ZEZ0FyNUJ1eVNYSFE?oc=5",
+      "published_at": "2026-12-09T10:25:46+00:00",
+      "primary_country": "Latvia",
+      "countries": [
+        "Latvia"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
       ],
       "locations": [],
       "event_type": "background",
@@ -211,37 +423,66 @@
       "hybrid_threat_score": 0,
       "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - NATO Baltic hybrid threat"
+        "Google News - CERT Latvia cyber threat"
       ],
       "related_item_count": 1
     },
     {
-      "event_id": "6e6983e314ad4fe7",
-      "title": "Planned Sabotage Acts: 19-Year-Old Ukrainian Detained and Deported from Poland - Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRk11SEtQX3k2Y2owaEtvNm5uSEFFRGlVcWJhU0FEOXpsUFVJYWlLQ0JobHo2YXFkdnBwMGxmZW5fQ3VzbHRvR3ZUTi1zV0lzZlotcGRxV1RjRnFMbGpXU1hJVEpRWVJVNU1qMVRGOVJjcUQwbHZYOHphWGxRVzlDWg?oc=5",
-      "published_at": "2026-12-08T08:38:16+00:00",
+      "event_id": "1d1931147cc5a790",
+      "title": "Poland charges two Turkish nationals with Starlink sabotage on behalf of Russian intelligence - Hromadske",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkpKalRJYjRqczB6eFVwMTUwcnBYNGJFWlRTUXE0LXdyY3FwN2EwdHhaUkdXQkdLTERBZklLZlQtc1g1Y3JRRmM3ajVreGYwTTlFc1RoNHp1R2h5R2RROEFiZE95XzdhbWFXa2NaM2ZOQXBCZlJGRi0ycnFEVm42bVhiU2RtV0pnc0lCbFdNcEYzRFlaNmRSaXRDYWxuSWNkTEVvaVIyWXZSenJQRkRVTHR4YzJBdC1wbHdINHNqTFJ6VmgzamROb1Nn0gHPAUFVX3lxTFBPUDRBVXlOWHV6ekdlQkdOWlh4STg4YmRIcTdXY2xROGt5ay1rbFVIM0NpNE5HdVoycmZIRGpHTkU4YlhoWFBpdnhKbmxEZ184NXJFMHZkSFFRWU9FQXJiYjhVSFJ5c0JSVFZBQUZydjM4NXAwRGpsRy1BVnNBa2s3RV9zZWZRcm9TdEFuREE1b3N4VEJUQWlsSUYzQUdSSGotTzZkNUUtWHZ4VEdHV0tlak1WdWRaSTRueFY0b1lxc2VvbTBVbFl5NE9mZmtnQQ?oc=5",
+      "published_at": "2026-12-09T09:34:00+00:00",
       "primary_country": "Poland",
       "countries": [
         "Poland"
       ],
       "categories": [
-        "sabotage",
-        "espionage"
+        "sabotage"
       ],
-      "actors": [],
+      "actors": [
+        "Russia"
+      ],
       "locations": [],
-      "event_type": "operational",
-      "event_subtype": "incident",
+      "event_type": "warning",
+      "event_subtype": "indicator",
       "analysis_layer": null,
       "geographic_scope": "direct",
-      "source_count": 2,
-      "confidence": "medium",
-      "confidence_score": 51,
-      "hybrid_threat_score": 52,
-      "hybrid_threat_level": "elevated",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
       "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Polish Radio English"
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "534e170d9dfeb7f4",
+      "title": "Europe could withstand Russian air attacks on scale seen in Ukraine for only one week, Estonian defense minister warns - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenhWUW1PaVRxclV0YmJSR0NBTUFmMzlkVUxac0FjelRtNTMwYTBmVzZoOHFmdGVZMXUzY2RPbXk0VEw2cGVCOGNZX1N6dTdvMHlfSHJPOVdKYlhSbFhGZTMtaGt3NzJONVlhWWUzZDhaTEJYTlJmb1ZzNWhSUWxZa2c5cTJEb3BuUC02eTFVaWczOERVMmt4MUdVbGQ3NkJFb1Y2VDdhQ1IxeC1VbC16b0VwNUg5bUswQnVmQXhMeEF4angyN1hCVDViM0M3QmpFb29tWm1sMnp0OElZcGU0?oc=5",
+      "published_at": "2026-12-09T05:21:28+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 8,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
       ],
       "related_item_count": 2
     }
