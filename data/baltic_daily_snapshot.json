@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-10T21:00:40.788320+00:00",
-  "snapshot_date": "2026-12-10",
+  "generated_at": "2026-12-11T22:11:10.113357+00:00",
+  "snapshot_date": "2026-12-11",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2026-12-10T21:00:40.438139+00:00",
+  "source_generated_at": "2026-12-11T22:11:09.860354+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -17,28 +17,71 @@
     "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
   },
   "overall_summary": {
-    "event_count": 0,
-    "incident_count": 0,
+    "event_count": 1,
+    "incident_count": 1,
     "activity_count": 0,
     "indicator_count": 0,
     "assessment_count": 0,
-    "score_total": 0,
-    "average_score": 0.0,
-    "highest_score": 0,
-    "operational_index": 0.0,
+    "score_total": 45,
+    "average_score": 45.0,
+    "highest_score": 45,
+    "operational_index": 45.0,
     "early_warning_index": 0.0,
-    "threat_index": 0.0,
-    "overall_level": "low"
+    "threat_index": 36.0,
+    "overall_level": "guarded"
   },
-  "country_summary": {},
-  "category_summary": {},
-  "actor_summary": {},
+  "country_summary": {
+    "Estonia": {
+      "country": "Estonia",
+      "event_count": 1,
+      "incident_count": 1,
+      "activity_count": 0,
+      "indicator_count": 0,
+      "assessment_count": 0,
+      "score_total": 45,
+      "average_score": 45.0,
+      "highest_score": 45,
+      "operational_index": 45.0,
+      "early_warning_index": 0.0,
+      "threat_index": 36.0,
+      "overall_level": "guarded",
+      "categories": {
+        "espionage": 1
+      },
+      "actors": {
+        "Russia": 1,
+        "FSB": 1
+      }
+    }
+  },
+  "category_summary": {
+    "espionage": {
+      "event_count": 1,
+      "score_total": 45,
+      "average_score": 45.0,
+      "highest_score": 45
+    }
+  },
+  "actor_summary": {
+    "FSB": {
+      "event_count": 1,
+      "score_total": 45,
+      "average_score": 45.0,
+      "highest_score": 45
+    },
+    "Russia": {
+      "event_count": 1,
+      "score_total": 45,
+      "average_score": 45.0,
+      "highest_score": 45
+    }
+  },
   "subtype_summary": {
     "incident": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 1,
+      "score_total": 45,
+      "average_score": 45.0,
+      "highest_score": 45
     },
     "activity": {
       "event_count": 0,
@@ -59,14 +102,85 @@
       "highest_score": 0
     }
   },
-  "scope_summary": {},
-  "hotspot": {
-    "location": null,
-    "score": 0,
-    "event_count": 0
+  "scope_summary": {
+    "direct": {
+      "event_count": 1,
+      "score_total": 45,
+      "average_score": 45.0,
+      "highest_score": 45
+    }
   },
-  "key_driver": null,
-  "dominant_actor": null,
-  "top_events": [],
-  "events": []
+  "hotspot": {
+    "location": "Estonia",
+    "score": 45,
+    "event_count": 1
+  },
+  "key_driver": "espionage",
+  "dominant_actor": "Russia",
+  "top_events": [
+    {
+      "event_id": "c53623dc1536be94",
+      "title": "Estonian court sentences FSB collaborator to 8 years in prison",
+      "url": "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison",
+      "published_at": "2026-12-11T09:04:00+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "FSB"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 45,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "ERR News Estonia"
+      ],
+      "related_item_count": 1
+    }
+  ],
+  "events": [
+    {
+      "event_id": "c53623dc1536be94",
+      "title": "Estonian court sentences FSB collaborator to 8 years in prison",
+      "url": "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison",
+      "published_at": "2026-12-11T09:04:00+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "FSB"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 45,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "ERR News Estonia"
+      ],
+      "related_item_count": 1
+    }
+  ]
 }
