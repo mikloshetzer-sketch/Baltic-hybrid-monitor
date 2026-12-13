@@ -2,8 +2,8 @@
   "project": "baltic-hybrid-monitor",
   "region": "Baltic states and Poland",
   "created_at": "2026-08-28T08:05:16.786041+00:00",
-  "updated_at": "2026-12-12T20:53:20.989884+00:00",
-  "record_count": 133,
+  "updated_at": "2026-12-13T20:03:54.414697+00:00",
+  "record_count": 134,
   "method": {
     "description": "Historical Baltic hybrid-threat backfill using the unified daily and rolling threat schema.",
     "warning": "Historical records are reconstructed from currently available scored items using published_at dates. The backfill is not a complete historical archive if older source items are no longer available.",
@@ -76542,6 +76542,518 @@
             "analytical_layer": "operational",
             "confidence": "low",
             "hybrid_threat_score": 18,
+            "hybrid_threat_level": "low"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T20:03:54.414561+00:00",
+      "input_generated_at": "2026-12-13T20:03:53.970494+00:00",
+      "daily_activity": {
+        "description": "Calculated only from events published on this calendar day.",
+        "overall": {
+          "event_count": 1,
+          "incident_count": 0,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 1,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0,
+          "overall_level": "low"
+        },
+        "countries": {
+          "Estonia": {
+            "country": "Estonia",
+            "event_count": 1,
+            "score_total": 0,
+            "average_score": 0.0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Latvia": {
+            "country": "Latvia",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Lithuania": {
+            "country": "Lithuania",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Poland": {
+            "country": "Poland",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Regional": {
+            "country": "Regional",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          }
+        },
+        "categories": {},
+        "layers": {
+          "information": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "early_warning": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "operational": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "assessment": {
+            "event_count": 1,
+            "score_total": 0,
+            "average_score": 0.0,
+            "highest_score": 0,
+            "level": "low"
+          }
+        },
+        "hotspot": {
+          "location": "Estonia",
+          "score": 0,
+          "event_count": 1
+        },
+        "key_driver": null,
+        "trend": "decreasing",
+        "top_items": [
+          {
+            "id": null,
+            "title": "How is Estonia preparing for war with Russia – and how serious is the threat? - The Independent",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWhfYTBOMmhJLTdQMnVxQ3FUY1VqWWtGYXpaMDFyX3RxNDIycXFHZGlBZEMteV94UEJVb1pqQk1SVFUzQll1U0FuazltazhJQWdOYWZpc2ZlaV9pc1lMUkcya2dIRE8tdmdzbDhwUmUxdlFta2tjLVlyQTZDS0tCcnRuSXQwNGp4NUFnZG11aXNNdVQ0SGdVRWhFb1loSUNfSXc?oc=5",
+            "published_at": "2026-12-13T13:35:00+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia"
+            ],
+            "categories": [],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "assessment",
+            "analytical_layer": "assessment",
+            "confidence": "low",
+            "hybrid_threat_score": 0,
+            "hybrid_threat_level": "low"
+          }
+        ]
+      },
+      "rolling_threat": {
+        "description": "Rolling threat environment ending on this calendar day.",
+        "window": {
+          "days": 14,
+          "start_date": "2026-11-30",
+          "end_date": "2026-12-13"
+        },
+        "overall": {
+          "event_count": 25,
+          "incident_count": 8,
+          "activity_count": 0,
+          "indicator_count": 13,
+          "assessment_count": 4,
+          "score_total": 464,
+          "average_score": 18.56,
+          "highest_score": 65,
+          "overall_level": "low"
+        },
+        "countries": {
+          "Estonia": {
+            "country": "Estonia",
+            "event_count": 14,
+            "score_total": 325,
+            "average_score": 23.21,
+            "highest_score": 65,
+            "level": "guarded",
+            "categories": {
+              "gps_interference": 1,
+              "espionage": 1,
+              "sabotage": 10
+            }
+          },
+          "Latvia": {
+            "country": "Latvia",
+            "event_count": 1,
+            "score_total": 27,
+            "average_score": 27.0,
+            "highest_score": 27,
+            "level": "guarded",
+            "categories": {
+              "cyber": 1
+            }
+          },
+          "Lithuania": {
+            "country": "Lithuania",
+            "event_count": 2,
+            "score_total": 65,
+            "average_score": 32.5,
+            "highest_score": 65,
+            "level": "guarded",
+            "categories": {
+              "gps_interference": 1
+            }
+          },
+          "Poland": {
+            "country": "Poland",
+            "event_count": 6,
+            "score_total": 74,
+            "average_score": 12.33,
+            "highest_score": 42,
+            "level": "low",
+            "categories": {
+              "sabotage": 2,
+              "disinformation": 1
+            }
+          },
+          "Regional": {
+            "country": "Regional",
+            "event_count": 4,
+            "score_total": 38,
+            "average_score": 9.5,
+            "highest_score": 19,
+            "level": "low",
+            "categories": {
+              "sabotage": 2
+            }
+          }
+        },
+        "categories": {
+          "sabotage": {
+            "category": "sabotage",
+            "event_count": 14,
+            "score_total": 293,
+            "average_score": 20.93,
+            "highest_score": 43
+          },
+          "gps_interference": {
+            "category": "gps_interference",
+            "event_count": 1,
+            "score_total": 65,
+            "average_score": 65.0,
+            "highest_score": 65
+          },
+          "espionage": {
+            "category": "espionage",
+            "event_count": 1,
+            "score_total": 45,
+            "average_score": 45.0,
+            "highest_score": 45
+          },
+          "cyber": {
+            "category": "cyber",
+            "event_count": 1,
+            "score_total": 27,
+            "average_score": 27.0,
+            "highest_score": 27
+          },
+          "disinformation": {
+            "category": "disinformation",
+            "event_count": 1,
+            "score_total": 12,
+            "average_score": 12.0,
+            "highest_score": 12
+          }
+        },
+        "layers": {
+          "information": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "early_warning": {
+            "event_count": 13,
+            "score_total": 143,
+            "average_score": 11.0,
+            "highest_score": 13,
+            "level": "low"
+          },
+          "operational": {
+            "event_count": 8,
+            "score_total": 321,
+            "average_score": 40.12,
+            "highest_score": 65,
+            "level": "elevated"
+          },
+          "assessment": {
+            "event_count": 4,
+            "score_total": 0,
+            "average_score": 0.0,
+            "highest_score": 0,
+            "level": "low"
+          }
+        },
+        "hotspot": {
+          "location": "Baltic Sea",
+          "score": 77,
+          "event_count": 2
+        },
+        "top_items": [
+          {
+            "id": null,
+            "title": "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked—and Take War Into Russia - UNITED24 Media",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHh4WXpzb3lsVEFGUlNXX3RSMjhCMF9oWFBkN0NlWHYtdlFELTc5MXhMZ1VXQ2pIcHBhdkd0QTNoSlMxbnRnWWVsQkgwSlMybjI3UXEtQm5fU01Gb2VYazJCdk9DT3VHMHMzR0FrczNpNXBJSTRVLVJUbFJaRjNZcUtrbGR3VXJHRUw0elFYT0V2V21ZbVdJTXBMdGlRX3A1Vm9BLWYtT0JZVjZiMXo1akl0R3FxckFpcGloVmp3aEcyREcxMGxrSV9BV1BnWHFXV29CVHNrRQ?oc=5",
+            "published_at": "2026-12-04T09:00:46+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia",
+              "Lithuania"
+            ],
+            "categories": [
+              "gps_interference"
+            ],
+            "actors": [
+              "Russia",
+              "NATO"
+            ],
+            "locations": [
+              "Baltic Sea"
+            ],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 65,
+            "hybrid_threat_level": "high"
+          },
+          {
+            "id": null,
+            "title": "Estonian court sentences FSB collaborator to 8 years in prison",
+            "url": "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison",
+            "published_at": "2026-12-11T09:04:00+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia"
+            ],
+            "categories": [
+              "espionage"
+            ],
+            "actors": [
+              "Russia",
+              "FSB"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 45,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Estonia closes land borders with Russia after sabotage attack - ABC News & Headlines – Australian Broadcasting Corporation",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejdrWW1FTUUtb0pvZ2NzeGQzWWhOWmFEZlpiMUF2TDFjV2hha3hLQlFxaWw1ZDNTSjdHOVlWTWxCVWp0aUdKeGJ3TjYxS1FTTFZJNWhiVGFib3BFdnFmdHJ0YzRMa0h5dnFCSTdXVXB4XzkwclhseklmRUltT1BDMDhUaTQtRndYNGg1WmNHTQ?oc=5",
+            "published_at": "2026-11-30T08:00:00+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 43,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Two charged with Russia-ordered sabotage at Starlink station in Poland - TVP World",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUpnRENRakxvTmdrOTZOdWVubEhWUjZ5dmR5V0dnM0I5TW1nWnBPVXZsSHhIdVBsa1haQ19YRnVrSER4anN6RHAtT04zWEgycE02b09DeHRyOHRXV2k2SkptZVdqUFVNWHR5TmFMMnhKXzZkQkcwd1Y1YlFCT2pRa29PZ2cyWTNoN1Z6NUtockc0YWN6YmZuLW5acVhkZTNtR3hwTzRYRTBHanIzb1l0Y2R3MWcwQ19sc0lOXw?oc=5",
+            "published_at": "2026-12-08T19:32:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 42,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
+            "published_at": "2026-12-01T08:00:00+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 41,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "How Estonia responded to a Russian sabotage attempt and why its decision is revolutionary - Європейська правда",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KeGQ4dkp4SXU3Z1BnbzdjdTZsQ3JWbEJrZm45WkFCTFNfM3VuSm1XUXRiZWh0TjluN2txX253NWJtaGotUnlsT2hnSlAtWExaZGgxMWpxOW5vMXhPbjhMTXBTbjlrVTlOT3dGZjZRNS0?oc=5",
+            "published_at": "2026-12-11T06:30:55+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 39,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Cyberattack on Latvian State Forests detected / Article - Latvian Public Media",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalp0aDhXcm85REdiZU05T09CU1YzVERmQUZtcWJkalFoQWZkbklMeldmTWNrWS0yYThka01IM3hfUTlwNUplZnJpdWFpZkdFMGdhLWh3Q3NBVjFRM0dPeThUOWkzR0o2QnZQazkxOWQ1MnpyUFl6VWlrbU5wMm5YNEZCUzhaakVZM2pTSDFyS21LcTFNSnBGSlpvbzRtbzN1OE5yY2tQaGFWUQ?oc=5",
+            "published_at": "2026-12-10T03:59:29+00:00",
+            "source_name": null,
+            "primary_country": "Latvia",
+            "countries": [
+              "Latvia"
+            ],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 27,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Russia suspected of sabotage in European arms industry: German expert lists 13 incidents, including Serbia explosion - Nacionale",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFJESFBNdHFmZWluamJtTE5DM1MzTGRjbG1BNDc3WDVNSXdicWFzZXBtQThiNUlDd1Nqd2w3OXlnRUZqblIyTUxaRkN1Y2pEdi1lWE05MEhna1pYdkJYNmozREtPekt3b2dlQ3N0b3RfMUFMbTZKSnZTYUhoS0FzcEtFMUtkcHIxNkRhUTFTRUlYVzIzcng2dXpRUm1ObTZkeFBnWW93?oc=5",
+            "published_at": "2026-12-12T13:13:52+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 19,
+            "hybrid_threat_level": "low"
+          },
+          {
+            "id": null,
+            "title": "Russia’s Sabotage Campaign Is Becoming More Dangerous and Could Cost Lives, Estonia Warns - UNITED24 Media",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWm5Pb043dkdGTHBmSnRHRHlBRGdkNEtPRzhjWU1oV21LSTA0Wmlpa0NfZVFOanNLR05kTjBaOGxRVFJUR2JIOUNMc2EtdFo4a2VLcEdXZnVNelFuUDR0UVdQTWRZREtURWV5a2JpTGo1dy1RZ3E5MmJBR3pqb3hxZXI0N1pSbzF0SEhRaXNlZEJsLWY1ZUVxaGp1SDBNa181QWhNeHZ3WWhqWUtaLVctOVl3bVVPRnBwSkI1MEREcEFPNTA?oc=5",
+            "published_at": "2026-12-12T11:24:39+00:00",
+            "source_name": null,
+            "primary_country": "Estonia",
+            "countries": [
+              "Estonia"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "indicator",
+            "analytical_layer": "early_warning",
+            "confidence": "low",
+            "hybrid_threat_score": 13,
+            "hybrid_threat_level": "low"
+          },
+          {
+            "id": null,
+            "title": "NATO Leaves Countering Russian Hybrid Threats to Poland and the Baltic States - Мілітарний",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhkVy0wc1ZnekhRYm5YeXNUS0FzX1RQNWxJLU9SUE1sSHhuZDQwN3JXeV9tcHFBQWk4UDFrS3BXcTg2b1N3QzlVMnY5cG1uclR2Ni0zUDYtd0UwRWsxRWdWT0pxWU5KN2lCMHBtX0JsSXVzLTR3STdaNzlTNHY1RjNkcFlLREU5cXhxcTdJQnF5Rkk3OEE?oc=5",
+            "published_at": "2026-12-08T14:03:40+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "disinformation"
+            ],
+            "actors": [
+              "Russia",
+              "NATO"
+            ],
+            "locations": [],
+            "event_subtype": "indicator",
+            "analytical_layer": "early_warning",
+            "confidence": "medium",
+            "hybrid_threat_score": 12,
             "hybrid_threat_level": "low"
           }
         ]
