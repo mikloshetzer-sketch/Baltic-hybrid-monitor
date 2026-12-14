@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-13T20:03:54.223686+00:00",
-  "snapshot_date": "2026-12-13",
+  "generated_at": "2026-12-14T22:56:21.694641+00:00",
+  "snapshot_date": "2026-12-14",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2026-12-13T20:03:53.970494+00:00",
+  "source_generated_at": "2026-12-14T22:56:21.338340+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -17,22 +17,44 @@
     "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
   },
   "overall_summary": {
-    "event_count": 1,
-    "incident_count": 0,
+    "event_count": 7,
+    "incident_count": 4,
     "activity_count": 0,
-    "indicator_count": 0,
+    "indicator_count": 2,
     "assessment_count": 1,
-    "score_total": 0,
-    "average_score": 0.0,
-    "highest_score": 0,
-    "operational_index": 0.0,
-    "early_warning_index": 0.0,
-    "threat_index": 0.0,
-    "overall_level": "low"
+    "score_total": 152,
+    "average_score": 25.33,
+    "highest_score": 56,
+    "operational_index": 35.5,
+    "early_warning_index": 5.0,
+    "threat_index": 29.4,
+    "overall_level": "guarded"
   },
   "country_summary": {
     "Estonia": {
       "country": "Estonia",
+      "event_count": 1,
+      "incident_count": 1,
+      "activity_count": 0,
+      "indicator_count": 0,
+      "assessment_count": 0,
+      "score_total": 56,
+      "average_score": 56.0,
+      "highest_score": 56,
+      "operational_index": 56.0,
+      "early_warning_index": 0.0,
+      "threat_index": 44.8,
+      "overall_level": "elevated",
+      "categories": {
+        "cyber": 1,
+        "sabotage": 1
+      },
+      "actors": {
+        "Russia": 1
+      }
+    },
+    "Poland": {
+      "country": "Poland",
       "event_count": 1,
       "incident_count": 0,
       "activity_count": 0,
@@ -49,23 +71,93 @@
       "actors": {
         "Russia": 1
       }
+    },
+    "Regional": {
+      "country": "Regional",
+      "event_count": 5,
+      "incident_count": 3,
+      "activity_count": 0,
+      "indicator_count": 2,
+      "assessment_count": 0,
+      "score_total": 96,
+      "average_score": 19.2,
+      "highest_score": 47,
+      "operational_index": 28.67,
+      "early_warning_index": 5.0,
+      "threat_index": 23.94,
+      "overall_level": "guarded",
+      "categories": {
+        "cyber": 3,
+        "espionage": 1,
+        "sabotage": 1,
+        "disinformation": 1
+      },
+      "actors": {
+        "Russia": 5,
+        "FSB": 1,
+        "NATO": 1,
+        "EU": 1
+      }
     }
   },
-  "category_summary": {},
+  "category_summary": {
+    "cyber": {
+      "event_count": 4,
+      "score_total": 142,
+      "average_score": 35.5,
+      "highest_score": 56
+    },
+    "sabotage": {
+      "event_count": 2,
+      "score_total": 63,
+      "average_score": 31.5,
+      "highest_score": 56
+    },
+    "espionage": {
+      "event_count": 1,
+      "score_total": 47,
+      "average_score": 47.0,
+      "highest_score": 47
+    },
+    "disinformation": {
+      "event_count": 1,
+      "score_total": 3,
+      "average_score": 3.0,
+      "highest_score": 3
+    }
+  },
   "actor_summary": {
     "Russia": {
+      "event_count": 7,
+      "score_total": 152,
+      "average_score": 21.71,
+      "highest_score": 56
+    },
+    "FSB": {
       "event_count": 1,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "score_total": 47,
+      "average_score": 47.0,
+      "highest_score": 47
+    },
+    "NATO": {
+      "event_count": 1,
+      "score_total": 7,
+      "average_score": 7.0,
+      "highest_score": 7
+    },
+    "EU": {
+      "event_count": 1,
+      "score_total": 3,
+      "average_score": 3.0,
+      "highest_score": 3
     }
   },
   "subtype_summary": {
     "incident": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 4,
+      "score_total": 142,
+      "average_score": 35.5,
+      "highest_score": 56
     },
     "activity": {
       "event_count": 0,
@@ -74,10 +166,10 @@
       "highest_score": 0
     },
     "indicator": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 2,
+      "score_total": 10,
+      "average_score": 5.0,
+      "highest_score": 7
     },
     "assessment": {
       "event_count": 1,
@@ -88,58 +180,213 @@
   },
   "scope_summary": {
     "direct": {
-      "event_count": 1,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 2,
+      "score_total": 56,
+      "average_score": 28.0,
+      "highest_score": 56
+    },
+    "external_context": {
+      "event_count": 5,
+      "score_total": 96,
+      "average_score": 19.2,
+      "highest_score": 47
     }
   },
   "hotspot": {
-    "location": "Estonia",
-    "score": 0,
-    "event_count": 1
+    "location": "Regional",
+    "score": 96,
+    "event_count": 5
   },
-  "key_driver": null,
+  "key_driver": "cyber",
   "dominant_actor": "Russia",
   "top_events": [
     {
-      "event_id": "41d9a7e5f06ce3cf",
-      "title": "How is Estonia preparing for war with Russia – and how serious is the threat? - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWhfYTBOMmhJLTdQMnVxQ3FUY1VqWWtGYXpaMDFyX3RxNDIycXFHZGlBZEMteV94UEJVb1pqQk1SVFUzQll1U0FuazltazhJQWdOYWZpc2ZlaV9pc1lMUkcya2dIRE8tdmdzbDhwUmUxdlFta2tjLVlyQTZDS0tCcnRuSXQwNGp4NUFnZG11aXNNdVQ0SGdVRWhFb1loSUNfSXc?oc=5",
-      "published_at": "2026-12-13T13:35:00+00:00",
+      "event_id": "27cd4d41697242f6",
+      "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0t0azN0bmJPclM3bk9JVnFYblAzOVU3bWlQUjRFTnUxUWpFUUFkcEpDaEkxNVRGQzg0NUE3alJVSXdRMjctOV9jaFFnQi1pckdWSGQ4T09sY0pGdnpPanFFcXdWYTRPYVJKT01jVGZEQUJaMVpZSy03bWJyZDMxZEZEdTEyWHBZSnk1WkM5cGJBNkE?oc=5",
+      "published_at": "2026-12-14T09:46:07+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
       ],
-      "categories": [],
+      "categories": [
+        "cyber",
+        "sabotage"
+      ],
       "actors": [
         "Russia"
       ],
       "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
+      "event_type": "operational",
+      "event_subtype": "incident",
       "analysis_layer": null,
       "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "low",
+      "confidence_score": 46,
+      "hybrid_threat_score": 56,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic cyber attack Russia",
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "9b30919aec15bc1f",
+      "title": "UK blames Russia for cyberattack on energy sector - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnLVJWU3hDc3hUcnpHWDVzNWpHVjduUTIxMXVSX01LMHFsV3Q4aFFQazQ3NEZ3cm9oVm1MNmd6QmVBUnpMVUtmXzdUbkNFbmp2U0F3?oc=5",
+      "published_at": "2026-12-14T14:27:52+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber",
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "FSB"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 4,
+      "confidence": "high",
+      "confidence_score": 72,
+      "hybrid_threat_score": 47,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia",
+        "Google News - CERT Polska Russia cyber",
+        "Google News - Baltic cyber attack Russia",
+        "Google News - NATO Baltic hybrid threat"
+      ],
+      "related_item_count": 7
+    },
+    {
+      "event_id": "d5130959f1c78ee7",
+      "title": "Russia launched cyber attack on UK power generator, Burnham reveals - Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52d09xZklUbUw4eXhCQ2cyZlAxNzVWdDRiQVoydmtid2dzVFAxXzk0T1ZzQ2RCUE03WVo3NS1XU1VoSTE2cC1rQUJkVmNEMHBZWW9rQldhcC1XS2ZucHp4cVVVOERJSTRCLXpHSGI5S3FfWGlqWENhSURmYUo?oc=5",
+      "published_at": "2026-12-14T07:03:51+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 48,
-      "hybrid_threat_score": 0,
+      "hybrid_threat_score": 20,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - CERT Polska Russia cyber"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "c10247057042611d",
+      "title": "Public punishments and covert tactics: How Burnham could respond to Russian cyber attack - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUFUVl9jdzJlaW1RNmh6YWNDcjJwVHktWVlkckhiWHVGNW9SU05EcEZGZ0czTjlaTThBZVhrb1g1VWtycHd4REs5MmdxUHJiS1lCN1JFNDFGelJaMDcwZmNhQmZsS0RVXzNHOG5xdTdoNmdrWmI4cUx2bDdZUm1RTWdLcWc5LTRTSS1DeDJaZ0ZpNzd5TTZIel85V0U3aHpyVzhtNWlSMXpTY0NGTm9kUkFkNnZ6UkdtM1JDYVVsSWE?oc=5",
+      "published_at": "2026-12-14T07:05:09+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 19,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic cyber attack Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "ba967a2a250eda72",
+      "title": "NATO countries blame Russia for sabotage, cyberattacks, drones - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlpuVkxYMEExS09kbFV4dXNFZS1zUTAtWldTV3ZnSXlRRHVvWkY4eU5WcEV2SWt4TkN6b2dFM3ZWTjlwTGtnOUVYallhd0FRVTdUa0tyekVhVElDdFRBWW1takZXcFJpQnZIOUdYSGRpV1EzNWEyTl9iQjZfR2taWTctb0liOU5NcmlleE8tWGduR0xoSnpCMWF3?oc=5",
+      "published_at": "2026-12-14T20:01:19+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 7,
       "hybrid_threat_level": "low",
       "source_names": [
         "Google News - NATO Baltic hybrid threat"
       ],
       "related_item_count": 1
-    }
-  ],
-  "events": [
+    },
     {
-      "event_id": "41d9a7e5f06ce3cf",
-      "title": "How is Estonia preparing for war with Russia – and how serious is the threat? - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWhfYTBOMmhJLTdQMnVxQ3FUY1VqWWtGYXpaMDFyX3RxNDIycXFHZGlBZEMteV94UEJVb1pqQk1SVFUzQll1U0FuazltazhJQWdOYWZpc2ZlaV9pc1lMUkcya2dIRE8tdmdzbDhwUmUxdlFta2tjLVlyQTZDS0tCcnRuSXQwNGp4NUFnZG11aXNNdVQ0SGdVRWhFb1loSUNfSXc?oc=5",
-      "published_at": "2026-12-13T13:35:00+00:00",
-      "primary_country": "Estonia",
+      "event_id": "77dc90ffb6a52f44",
+      "title": "Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference (FIMI) - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS3FMX3VSWkRjMlBTX25UcV8yRXhYeVlkTVhFbndpYWo3bWJFQTZ0ZlNSeFFmUzJDZFlOdk5fTHRWYWxwQU1xS1kyS1RwNmY5amh1N1VabTdqMVFqR25ZVXdyQkxRUk1iamhiUUE0a2pXODlldVV2TXpURjR6MDJ0VVlGdUhna2FZa1ZGV3hORWZ6SlB3b1JqdkRCQm96dDNLRlc2UFhDQjRhVWhSRmZtMVdyUVk2Z2lJM00yZGctTWF6c1RSVWpaZlNmUnd2RC13MC1lUXhuejd3Mk9iOWRsN0xBZ2luZ3gya04tRXNJTDFfVS1CZmliOXUzXzdjMUlVRkx0YVpiLWZNa3RtWlM4UmFwcUx4YmM?oc=5",
+      "published_at": "2026-12-14T10:43:06+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "disinformation"
+      ],
+      "actors": [
+        "Russia",
+        "EU"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 3,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Baltic hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "60db473019205f39",
+      "title": "EU condemns Russia's 'campaign of hybrid activity,' cites assassination attempt in Poland - www.polskieradio.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeE1jWndreDBaeUFVY2tDM3o3aXUzeGEtc3BPbkpaa1FLYUhVUmFYVWlmcmpGcGwxSlpBVFNVaFNfdi14eG5vRkdPUl9fZHhfdUJ0ellVNmRKV20yS2o3UnF4UjlscTkxalliWkhzS1M4VnhTRVNqdEsyX3dPYUpxRWxFQzJIX3JqNzZtQ1g4TW02T3NmbXY4b250akh5V3ZvWWhzNzRGSXlCYS1NSkY4a2RUZVNiWkh5Mjc4YUVDdlRfUmxsc21kcVlFWWlzMEZXa3Ezdw?oc=5",
+      "published_at": "2026-12-14T14:15:00+00:00",
+      "primary_country": "Poland",
       "countries": [
-        "Estonia"
+        "Poland"
       ],
       "categories": [],
       "actors": [
@@ -150,13 +397,224 @@
       "event_subtype": "assessment",
       "analysis_layer": null,
       "geographic_scope": "direct",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 48,
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 51,
       "hybrid_threat_score": 0,
       "hybrid_threat_level": "low",
       "source_names": [
+        "Google News - Baltic Russia hybrid threat",
+        "Polish Radio English"
+      ],
+      "related_item_count": 2
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ba967a2a250eda72",
+      "title": "NATO countries blame Russia for sabotage, cyberattacks, drones - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlpuVkxYMEExS09kbFV4dXNFZS1zUTAtWldTV3ZnSXlRRHVvWkY4eU5WcEV2SWt4TkN6b2dFM3ZWTjlwTGtnOUVYallhd0FRVTdUa0tyekVhVElDdFRBWW1takZXcFJpQnZIOUdYSGRpV1EzNWEyTl9iQjZfR2taWTctb0liOU5NcmlleE8tWGduR0xoSnpCMWF3?oc=5",
+      "published_at": "2026-12-14T20:01:19+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 7,
+      "hybrid_threat_level": "low",
+      "source_names": [
         "Google News - NATO Baltic hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "9b30919aec15bc1f",
+      "title": "UK blames Russia for cyberattack on energy sector - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnLVJWU3hDc3hUcnpHWDVzNWpHVjduUTIxMXVSX01LMHFsV3Q4aFFQazQ3NEZ3cm9oVm1MNmd6QmVBUnpMVUtmXzdUbkNFbmp2U0F3?oc=5",
+      "published_at": "2026-12-14T14:27:52+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber",
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "FSB"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 4,
+      "confidence": "high",
+      "confidence_score": 72,
+      "hybrid_threat_score": 47,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia",
+        "Google News - CERT Polska Russia cyber",
+        "Google News - Baltic cyber attack Russia",
+        "Google News - NATO Baltic hybrid threat"
+      ],
+      "related_item_count": 7
+    },
+    {
+      "event_id": "60db473019205f39",
+      "title": "EU condemns Russia's 'campaign of hybrid activity,' cites assassination attempt in Poland - www.polskieradio.pl",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeE1jWndreDBaeUFVY2tDM3o3aXUzeGEtc3BPbkpaa1FLYUhVUmFYVWlmcmpGcGwxSlpBVFNVaFNfdi14eG5vRkdPUl9fZHhfdUJ0ellVNmRKV20yS2o3UnF4UjlscTkxalliWkhzS1M4VnhTRVNqdEsyX3dPYUpxRWxFQzJIX3JqNzZtQ1g4TW02T3NmbXY4b250akh5V3ZvWWhzNzRGSXlCYS1NSkY4a2RUZVNiWkh5Mjc4YUVDdlRfUmxsc21kcVlFWWlzMEZXa3Ezdw?oc=5",
+      "published_at": "2026-12-14T14:15:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 51,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat",
+        "Polish Radio English"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "77dc90ffb6a52f44",
+      "title": "Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference (FIMI) - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS3FMX3VSWkRjMlBTX25UcV8yRXhYeVlkTVhFbndpYWo3bWJFQTZ0ZlNSeFFmUzJDZFlOdk5fTHRWYWxwQU1xS1kyS1RwNmY5amh1N1VabTdqMVFqR25ZVXdyQkxRUk1iamhiUUE0a2pXODlldVV2TXpURjR6MDJ0VVlGdUhna2FZa1ZGV3hORWZ6SlB3b1JqdkRCQm96dDNLRlc2UFhDQjRhVWhSRmZtMVdyUVk2Z2lJM00yZGctTWF6c1RSVWpaZlNmUnd2RC13MC1lUXhuejd3Mk9iOWRsN0xBZ2luZ3gya04tRXNJTDFfVS1CZmliOXUzXzdjMUlVRkx0YVpiLWZNa3RtWlM4UmFwcUx4YmM?oc=5",
+      "published_at": "2026-12-14T10:43:06+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "disinformation"
+      ],
+      "actors": [
+        "Russia",
+        "EU"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 3,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - NATO Baltic hybrid threat"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "27cd4d41697242f6",
+      "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0t0azN0bmJPclM3bk9JVnFYblAzOVU3bWlQUjRFTnUxUWpFUUFkcEpDaEkxNVRGQzg0NUE3alJVSXdRMjctOV9jaFFnQi1pckdWSGQ4T09sY0pGdnpPanFFcXdWYTRPYVJKT01jVGZEQUJaMVpZSy03bWJyZDMxZEZEdTEyWHBZSnk1WkM5cGJBNkE?oc=5",
+      "published_at": "2026-12-14T09:46:07+00:00",
+      "primary_country": "Estonia",
+      "countries": [
+        "Estonia"
+      ],
+      "categories": [
+        "cyber",
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "low",
+      "confidence_score": 46,
+      "hybrid_threat_score": 56,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic cyber attack Russia",
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "c10247057042611d",
+      "title": "Public punishments and covert tactics: How Burnham could respond to Russian cyber attack - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUFUVl9jdzJlaW1RNmh6YWNDcjJwVHktWVlkckhiWHVGNW9SU05EcEZGZ0czTjlaTThBZVhrb1g1VWtycHd4REs5MmdxUHJiS1lCN1JFNDFGelJaMDcwZmNhQmZsS0RVXzNHOG5xdTdoNmdrWmI4cUx2bDdZUm1RTWdLcWc5LTRTSS1DeDJaZ0ZpNzd5TTZIel85V0U3aHpyVzhtNWlSMXpTY0NGTm9kUkFkNnZ6UkdtM1JDYVVsSWE?oc=5",
+      "published_at": "2026-12-14T07:05:09+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 19,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic cyber attack Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "d5130959f1c78ee7",
+      "title": "Russia launched cyber attack on UK power generator, Burnham reveals - Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52d09xZklUbUw4eXhCQ2cyZlAxNzVWdDRiQVoydmtid2dzVFAxXzk0T1ZzQ2RCUE03WVo3NS1XU1VoSTE2cC1rQUJkVmNEMHBZWW9rQldhcC1XS2ZucHp4cVVVOERJSTRCLXpHSGI5S3FfWGlqWENhSURmYUo?oc=5",
+      "published_at": "2026-12-14T07:03:51+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 20,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - CERT Polska Russia cyber"
       ],
       "related_item_count": 1
     }
