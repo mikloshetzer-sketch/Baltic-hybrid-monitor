@@ -2,7 +2,7 @@
   "project": "baltic-hybrid-monitor",
   "region": "Baltic states and Poland",
   "created_at": "2026-08-28T08:05:16.786041+00:00",
-  "updated_at": "2026-12-16T01:22:10.957165+00:00",
+  "updated_at": "2026-12-16T16:06:43.831824+00:00",
   "record_count": 136,
   "method": {
     "description": "Historical Baltic hybrid-threat backfill using the unified daily and rolling threat schema.",
@@ -77740,19 +77740,19 @@
     },
     {
       "date": "2026-12-16",
-      "generated_at": "2026-12-16T01:22:10.956957+00:00",
-      "input_generated_at": "2026-12-16T01:22:10.274389+00:00",
+      "generated_at": "2026-12-16T16:06:43.831582+00:00",
+      "input_generated_at": "2026-12-16T16:06:43.022148+00:00",
       "daily_activity": {
         "description": "Calculated only from events published on this calendar day.",
         "overall": {
-          "event_count": 0,
+          "event_count": 3,
           "incident_count": 0,
           "activity_count": 0,
-          "indicator_count": 0,
-          "assessment_count": 0,
-          "score_total": 0,
-          "average_score": 0,
-          "highest_score": 0,
+          "indicator_count": 1,
+          "assessment_count": 2,
+          "score_total": 9,
+          "average_score": 3.0,
+          "highest_score": 9,
           "overall_level": "low"
         },
         "countries": {
@@ -77767,21 +77767,23 @@
           },
           "Latvia": {
             "country": "Latvia",
-            "event_count": 0,
+            "event_count": 2,
             "score_total": 0,
-            "average_score": 0,
+            "average_score": 0.0,
             "highest_score": 0,
             "level": "low",
             "categories": {}
           },
           "Lithuania": {
             "country": "Lithuania",
-            "event_count": 0,
-            "score_total": 0,
-            "average_score": 0,
-            "highest_score": 0,
+            "event_count": 1,
+            "score_total": 9,
+            "average_score": 9.0,
+            "highest_score": 9,
             "level": "low",
-            "categories": {}
+            "categories": {
+              "sabotage": 1
+            }
           },
           "Poland": {
             "country": "Poland",
@@ -77802,7 +77804,15 @@
             "categories": {}
           }
         },
-        "categories": {},
+        "categories": {
+          "sabotage": {
+            "category": "sabotage",
+            "event_count": 1,
+            "score_total": 9,
+            "average_score": 9.0,
+            "highest_score": 9
+          }
+        },
         "layers": {
           "information": {
             "event_count": 0,
@@ -77812,10 +77822,10 @@
             "level": "low"
           },
           "early_warning": {
-            "event_count": 0,
-            "score_total": 0,
-            "average_score": 0,
-            "highest_score": 0,
+            "event_count": 1,
+            "score_total": 9,
+            "average_score": 9.0,
+            "highest_score": 9,
             "level": "low"
           },
           "operational": {
@@ -77826,21 +77836,85 @@
             "level": "low"
           },
           "assessment": {
-            "event_count": 0,
+            "event_count": 2,
             "score_total": 0,
-            "average_score": 0,
+            "average_score": 0.0,
             "highest_score": 0,
             "level": "low"
           }
         },
         "hotspot": {
-          "location": null,
-          "score": 0,
-          "event_count": 0
+          "location": "Lithuania",
+          "score": 9,
+          "event_count": 1
         },
-        "key_driver": null,
+        "key_driver": "sabotage",
         "trend": "stable",
-        "top_items": []
+        "top_items": [
+          {
+            "id": null,
+            "title": "Lithuaniaâs security chief warns of growing recruitment for sabotage through Telegram",
+            "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+            "published_at": "2026-12-16T15:24:00+00:00",
+            "source_name": null,
+            "primary_country": "Lithuania",
+            "countries": [
+              "Lithuania"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "indicator",
+            "analytical_layer": "early_warning",
+            "confidence": "low",
+            "hybrid_threat_score": 9,
+            "hybrid_threat_level": "low"
+          },
+          {
+            "id": null,
+            "title": "Latvian security service sees more and larger Russian hybrid attacks in 2027 - Internazionale",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWm0xM1NRYzlmdk1zbDc0MENGbXZXTzFLRUhsbWJFMC1nLUM5T1V0VE1NdVNvVHVqVjhYSTJKaERfaWJpQldMalpvRV9xdWdYdzZEZTgtWVo3ZzM5NnJ3TDE4d210UFQxbHczRXd0REZvdS1QWldkWERPUnVVLThGTXM2Zm96bDBELTNyZmpXc21uMWQzOVN4ajh4YUdZRHA3WDlYSXhlc0lVcEhkMklwVjQ4dmJJeVRna0dwdzdoR2FjeTlVUVpoR1hoaXdKWGFEclQ1bjF1WQ?oc=5",
+            "published_at": "2026-12-16T12:13:33+00:00",
+            "source_name": null,
+            "primary_country": "Latvia",
+            "countries": [
+              "Latvia"
+            ],
+            "categories": [],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "assessment",
+            "analytical_layer": "assessment",
+            "confidence": "medium",
+            "hybrid_threat_score": 0,
+            "hybrid_threat_level": "low"
+          },
+          {
+            "id": null,
+            "title": "Low-grade Russian spy gets eight year sentence",
+            "url": "https://eng.lsm.lv/article/society/crime/16.12.2026-low-grade-russian-spy-gets-eight-year-sentence.a676448/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+            "published_at": "2026-12-16T12:25:09+00:00",
+            "source_name": null,
+            "primary_country": "Latvia",
+            "countries": [
+              "Latvia"
+            ],
+            "categories": [],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "assessment",
+            "analytical_layer": "assessment",
+            "confidence": "low",
+            "hybrid_threat_score": 0,
+            "hybrid_threat_level": "low"
+          }
+        ]
       },
       "rolling_threat": {
         "description": "Rolling threat environment ending on this calendar day.",
@@ -77850,13 +77924,13 @@
           "end_date": "2026-12-16"
         },
         "overall": {
-          "event_count": 23,
-          "incident_count": 10,
+          "event_count": 26,
+          "incident_count": 11,
           "activity_count": 0,
           "indicator_count": 9,
-          "assessment_count": 4,
-          "score_total": 341,
-          "average_score": 14.83,
+          "assessment_count": 6,
+          "score_total": 351,
+          "average_score": 13.5,
           "highest_score": 40,
           "overall_level": "low"
         },
@@ -77864,57 +77938,58 @@
           "Estonia": {
             "country": "Estonia",
             "event_count": 6,
-            "score_total": 118,
-            "average_score": 19.67,
+            "score_total": 112,
+            "average_score": 18.67,
             "highest_score": 40,
             "level": "low",
             "categories": {
               "migration_pressure": 1,
-              "sabotage": 3,
-              "espionage": 1
+              "sabotage": 3
             }
           },
           "Latvia": {
             "country": "Latvia",
-            "event_count": 1,
+            "event_count": 3,
             "score_total": 40,
-            "average_score": 40.0,
+            "average_score": 13.33,
             "highest_score": 40,
-            "level": "elevated",
+            "level": "low",
             "categories": {
               "migration_pressure": 1
             }
           },
           "Lithuania": {
             "country": "Lithuania",
-            "event_count": 0,
-            "score_total": 0,
-            "average_score": 0,
-            "highest_score": 0,
+            "event_count": 1,
+            "score_total": 9,
+            "average_score": 9.0,
+            "highest_score": 9,
             "level": "low",
-            "categories": {}
+            "categories": {
+              "sabotage": 1
+            }
           },
           "Poland": {
             "country": "Poland",
-            "event_count": 6,
-            "score_total": 35,
-            "average_score": 5.83,
-            "highest_score": 12,
+            "event_count": 5,
+            "score_total": 23,
+            "average_score": 4.6,
+            "highest_score": 8,
             "level": "low",
             "categories": {
-              "disinformation": 2,
-              "sabotage": 1
+              "sabotage": 1,
+              "disinformation": 1
             }
           },
           "Regional": {
             "country": "Regional",
-            "event_count": 11,
-            "score_total": 188,
-            "average_score": 17.09,
+            "event_count": 12,
+            "score_total": 207,
+            "average_score": 17.25,
             "highest_score": 32,
             "level": "low",
             "categories": {
-              "cyber": 9,
+              "cyber": 10,
               "espionage": 2,
               "critical_infrastructure": 1,
               "sabotage": 1
@@ -77924,23 +77999,23 @@
         "categories": {
           "cyber": {
             "category": "cyber",
-            "event_count": 9,
-            "score_total": 181,
-            "average_score": 20.11,
+            "event_count": 10,
+            "score_total": 200,
+            "average_score": 20.0,
             "highest_score": 32
           },
           "sabotage": {
             "category": "sabotage",
-            "event_count": 5,
-            "score_total": 86,
-            "average_score": 17.2,
+            "event_count": 6,
+            "score_total": 89,
+            "average_score": 14.83,
             "highest_score": 39
           },
           "espionage": {
             "category": "espionage",
-            "event_count": 3,
-            "score_total": 63,
-            "average_score": 21.0,
+            "event_count": 2,
+            "score_total": 44,
+            "average_score": 22.0,
             "highest_score": 32
           },
           "migration_pressure": {
@@ -77950,19 +78025,19 @@
             "average_score": 40.0,
             "highest_score": 40
           },
-          "disinformation": {
-            "category": "disinformation",
-            "event_count": 2,
-            "score_total": 19,
-            "average_score": 9.5,
-            "highest_score": 12
-          },
           "critical_infrastructure": {
             "category": "critical_infrastructure",
             "event_count": 1,
             "score_total": 12,
             "average_score": 12.0,
             "highest_score": 12
+          },
+          "disinformation": {
+            "category": "disinformation",
+            "event_count": 1,
+            "score_total": 7,
+            "average_score": 7.0,
+            "highest_score": 7
           }
         },
         "layers": {
@@ -77975,20 +78050,20 @@
           },
           "early_warning": {
             "event_count": 9,
-            "score_total": 93,
-            "average_score": 10.33,
-            "highest_score": 19,
+            "score_total": 84,
+            "average_score": 9.33,
+            "highest_score": 13,
             "level": "low"
           },
           "operational": {
-            "event_count": 10,
-            "score_total": 248,
-            "average_score": 24.8,
+            "event_count": 11,
+            "score_total": 267,
+            "average_score": 24.27,
             "highest_score": 40,
             "level": "guarded"
           },
           "assessment": {
-            "event_count": 4,
+            "event_count": 6,
             "score_total": 0,
             "average_score": 0.0,
             "highest_score": 0,
@@ -78159,25 +78234,21 @@
           },
           {
             "id": null,
-            "title": "Estonia closes its border with Russia over alleged sabotage - Modern Ghana",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ranRSa080cHRwNEZXZENETjEzOWdPdVdZSHZCQUw1dXplT0J3QVU1Y1FlRFpHRjZ6dWdUYlBiMDU3RURlWlB1NWdxMmNzNDl0amljb2JQcWJTenU4MDNCZS1iUzhDZ9IBXEFVX3lxTE4wRjc2Q1Q5T3Y1VW1ERGUyNkxOSTdHaU45Wkk0X1B6enRROHhERWR6aXZ5VjZOeXJlRURDd0ExeVduVUhhMS1pMnZlMkY5S3dxQUdtNklneFl5aHhx?oc=5",
-            "published_at": "2026-12-14T16:51:00+00:00",
+            "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says - CBC",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTzVJWWthMTVjQjNXSmdFMmc2MVFxNF9BSEtiQ01iem9pRVNVVDZhZFkzanBtV0RKdXpsamRMZzdMaFhZeWhtMGR3MmNLX0kxLW1jMkprYVFzcVlZa3lFbFpndE8tSlZLSXVsSTNQbXB3NVJiRlllYVdyaXpjWVJ0UlVaOA?oc=5",
+            "published_at": "2026-12-14T18:38:52+00:00",
             "source_name": null,
-            "primary_country": "Estonia",
-            "countries": [
-              "Estonia"
-            ],
+            "primary_country": "Regional",
+            "countries": [],
             "categories": [
-              "sabotage",
-              "espionage"
+              "cyber"
             ],
             "actors": [
-              "Russia",
-              "GRU"
+              "Russia"
             ],
             "locations": [],
-            "event_subtype": "indicator",
-            "analytical_layer": "early_warning",
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
             "confidence": "low",
             "hybrid_threat_score": 19,
             "hybrid_threat_level": "low"
