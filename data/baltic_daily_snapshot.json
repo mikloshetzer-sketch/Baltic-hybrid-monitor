@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-16T16:06:43.555356+00:00",
-  "snapshot_date": "2026-12-16",
+  "generated_at": "2026-12-17T11:47:05.055779+00:00",
+  "snapshot_date": "2026-12-17",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2026-12-16T16:06:43.022148+00:00",
+  "source_generated_at": "2026-12-17T11:47:04.746171+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -18,80 +18,84 @@
   },
   "overall_summary": {
     "event_count": 3,
-    "incident_count": 0,
+    "incident_count": 2,
     "activity_count": 0,
     "indicator_count": 1,
-    "assessment_count": 2,
-    "score_total": 9,
-    "average_score": 9.0,
-    "highest_score": 9,
-    "operational_index": 0.0,
-    "early_warning_index": 9.0,
-    "threat_index": 9.0,
+    "assessment_count": 0,
+    "score_total": 37,
+    "average_score": 12.33,
+    "highest_score": 17,
+    "operational_index": 15.0,
+    "early_warning_index": 7.0,
+    "threat_index": 13.4,
     "overall_level": "low"
   },
   "country_summary": {
-    "Latvia": {
-      "country": "Latvia",
-      "event_count": 2,
-      "incident_count": 0,
-      "activity_count": 0,
-      "indicator_count": 0,
-      "assessment_count": 2,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0,
-      "operational_index": 0.0,
-      "early_warning_index": 0.0,
-      "threat_index": 0.0,
-      "overall_level": "low",
-      "categories": {},
-      "actors": {
-        "Russia": 2
-      }
-    },
-    "Lithuania": {
-      "country": "Lithuania",
-      "event_count": 1,
-      "incident_count": 0,
+    "Regional": {
+      "country": "Regional",
+      "event_count": 3,
+      "incident_count": 2,
       "activity_count": 0,
       "indicator_count": 1,
       "assessment_count": 0,
-      "score_total": 9,
-      "average_score": 9.0,
-      "highest_score": 9,
-      "operational_index": 0.0,
-      "early_warning_index": 9.0,
-      "threat_index": 9.0,
+      "score_total": 37,
+      "average_score": 12.33,
+      "highest_score": 17,
+      "operational_index": 15.0,
+      "early_warning_index": 7.0,
+      "threat_index": 13.4,
       "overall_level": "low",
       "categories": {
+        "espionage": 1,
+        "cyber": 1,
         "sabotage": 1
       },
-      "actors": {}
+      "actors": {
+        "Russia": 2,
+        "NATO": 1
+      }
     }
   },
   "category_summary": {
+    "espionage": {
+      "event_count": 1,
+      "score_total": 17,
+      "average_score": 17.0,
+      "highest_score": 17
+    },
+    "cyber": {
+      "event_count": 1,
+      "score_total": 13,
+      "average_score": 13.0,
+      "highest_score": 13
+    },
     "sabotage": {
       "event_count": 1,
-      "score_total": 9,
-      "average_score": 9.0,
-      "highest_score": 9
+      "score_total": 7,
+      "average_score": 7.0,
+      "highest_score": 7
     }
   },
   "actor_summary": {
     "Russia": {
       "event_count": 2,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "score_total": 24,
+      "average_score": 12.0,
+      "highest_score": 17
+    },
+    "NATO": {
+      "event_count": 1,
+      "score_total": 7,
+      "average_score": 7.0,
+      "highest_score": 7
     }
   },
   "subtype_summary": {
     "incident": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 2,
+      "score_total": 30,
+      "average_score": 15.0,
+      "highest_score": 17
     },
     "activity": {
       "event_count": 0,
@@ -101,204 +105,200 @@
     },
     "indicator": {
       "event_count": 1,
-      "score_total": 9,
-      "average_score": 9.0,
-      "highest_score": 9
+      "score_total": 7,
+      "average_score": 7.0,
+      "highest_score": 7
     },
     "assessment": {
-      "event_count": 2,
+      "event_count": 0,
       "score_total": 0,
       "average_score": 0.0,
       "highest_score": 0
     }
   },
   "scope_summary": {
-    "direct": {
+    "external_context": {
       "event_count": 3,
-      "score_total": 9,
-      "average_score": 3.0,
-      "highest_score": 9
+      "score_total": 37,
+      "average_score": 12.33,
+      "highest_score": 17
     }
   },
   "hotspot": {
-    "location": "Lithuania",
-    "score": 9,
-    "event_count": 1
+    "location": "Regional",
+    "score": 37,
+    "event_count": 3
   },
-  "key_driver": "sabotage",
+  "key_driver": "espionage",
   "dominant_actor": "Russia",
   "top_events": [
     {
-      "event_id": "3f26c8c65ae1e12e",
-      "title": "Lithuaniaâs security chief warns of growing recruitment for sabotage through Telegram",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-      "published_at": "2026-12-16T15:24:00+00:00",
-      "primary_country": "Lithuania",
-      "countries": [
-        "Lithuania"
-      ],
+      "event_id": "1487c7ae495413a5",
+      "title": "Former MP Ādamsons' espionage verdict comes into force",
+      "url": "https://eng.lsm.lv/article/society/crime/17.12.2026-former-mp-adamsons-espionage-verdict-comes-into-force.a676593/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "published_at": "2026-12-17T08:53:00+00:00",
+      "primary_country": "Regional",
+      "countries": [],
       "categories": [
-        "sabotage"
+        "espionage"
       ],
-      "actors": [],
+      "actors": [
+        "Russia"
+      ],
       "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
+      "event_type": "operational",
+      "event_subtype": "incident",
       "analysis_layer": null,
-      "geographic_scope": "direct",
+      "geographic_scope": "external_context",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 9,
+      "hybrid_threat_score": 17,
       "hybrid_threat_level": "low",
       "source_names": [
-        "LRT English Lithuania"
+        "LSM English Latvia"
       ],
       "related_item_count": 1
     },
     {
-      "event_id": "1034d75534014895",
-      "title": "Latvian security service sees more and larger Russian hybrid attacks in 2027 - Internazionale",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWm0xM1NRYzlmdk1zbDc0MENGbXZXTzFLRUhsbWJFMC1nLUM5T1V0VE1NdVNvVHVqVjhYSTJKaERfaWJpQldMalpvRV9xdWdYdzZEZTgtWVo3ZzM5NnJ3TDE4d210UFQxbHczRXd0REZvdS1QWldkWERPUnVVLThGTXM2Zm96bDBELTNyZmpXc21uMWQzOVN4ajh4YUdZRHA3WDlYSXhlc0lVcEhkMklwVjQ4dmJJeVRna0dwdzdoR2FjeTlVUVpoR1hoaXdKWGFEclQ1bjF1WQ?oc=5",
-      "published_at": "2026-12-16T12:13:33+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Latvia"
+      "event_id": "8523b4d4aa6a4d97",
+      "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder' - CBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lSmp2TmY0V3IwYjJQZURjeFNuZXlyV0s4Wk45ZVo4elJKTmV0R3lxS1FsNGtYdXZTMzc1aDhKb1lfaTdwNzh1eERNc1Y0cGhDVHZWZXlYVFRrekk1SnhQYkJXWlVrMXhveHBITzA4bjE0U2IzOU1sOEN5U0Q0QQ?oc=5",
+      "published_at": "2026-12-17T11:03:32+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber"
       ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
+      "actors": [],
       "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
+      "event_type": "operational",
+      "event_subtype": "incident",
       "analysis_layer": null,
-      "geographic_scope": "direct",
-      "source_count": 2,
-      "confidence": "medium",
-      "confidence_score": 61,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - CERT Latvia cyber threat",
-        "LSM English Latvia"
-      ],
-      "related_item_count": 2
-    },
-    {
-      "event_id": "798b0e5d7981c1ff",
-      "title": "Low-grade Russian spy gets eight year sentence",
-      "url": "https://eng.lsm.lv/article/society/crime/16.12.2026-low-grade-russian-spy-gets-eight-year-sentence.a676448/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "published_at": "2026-12-16T12:25:09+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Latvia"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "analysis_layer": null,
-      "geographic_scope": "direct",
+      "geographic_scope": "external_context",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 0,
+      "hybrid_threat_score": 13,
       "hybrid_threat_level": "low",
       "source_names": [
-        "LSM English Latvia"
+        "Google News - Baltic cyber attack Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "4c4607ea9ea1eb9d",
+      "title": "UK Spies Warn of More Russia Sabotage in 2027 but Doubt NATO War - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3JiRUJlVVF6cjhYeEF5bVRMMElDNjNOYkJaaEhIYTUtdGR6SWpPTXJJS2VHT2Noei1Td3htTHdCQkhVbHBhTzVKTnhoX2tHT1BJZmcwVmdVVUE0b1RGY3RxNDhDRUEwU1h2NjRmR3FPUlhQWGlMNXBYcjRibWZfdzVVY0JzWi1pb2JndDRLVVpEUQ?oc=5",
+      "published_at": "2026-12-17T02:53:59+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 7,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
       ],
       "related_item_count": 1
     }
   ],
   "events": [
     {
-      "event_id": "3f26c8c65ae1e12e",
-      "title": "Lithuaniaâs security chief warns of growing recruitment for sabotage through Telegram",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
-      "published_at": "2026-12-16T15:24:00+00:00",
-      "primary_country": "Lithuania",
-      "countries": [
-        "Lithuania"
+      "event_id": "8523b4d4aa6a4d97",
+      "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder' - CBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lSmp2TmY0V3IwYjJQZURjeFNuZXlyV0s4Wk45ZVo4elJKTmV0R3lxS1FsNGtYdXZTMzc1aDhKb1lfaTdwNzh1eERNc1Y0cGhDVHZWZXlYVFRrekk1SnhQYkJXWlVrMXhveHBITzA4bjE0U2IzOU1sOEN5U0Q0QQ?oc=5",
+      "published_at": "2026-12-17T11:03:32+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "cyber"
       ],
+      "actors": [],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 13,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic cyber attack Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "1487c7ae495413a5",
+      "title": "Former MP Ādamsons' espionage verdict comes into force",
+      "url": "https://eng.lsm.lv/article/society/crime/17.12.2026-former-mp-adamsons-espionage-verdict-comes-into-force.a676593/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "published_at": "2026-12-17T08:53:00+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 17,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "LSM English Latvia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "4c4607ea9ea1eb9d",
+      "title": "UK Spies Warn of More Russia Sabotage in 2027 but Doubt NATO War - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3JiRUJlVVF6cjhYeEF5bVRMMElDNjNOYkJaaEhIYTUtdGR6SWpPTXJJS2VHT2Noei1Td3htTHdCQkhVbHBhTzVKTnhoX2tHT1BJZmcwVmdVVUE0b1RGY3RxNDhDRUEwU1h2NjRmR3FPUlhQWGlMNXBYcjRibWZfdzVVY0JzWi1pb2JndDRLVVpEUQ?oc=5",
+      "published_at": "2026-12-17T02:53:59+00:00",
+      "primary_country": "Regional",
+      "countries": [],
       "categories": [
         "sabotage"
       ],
-      "actors": [],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
       "locations": [],
       "event_type": "warning",
       "event_subtype": "indicator",
       "analysis_layer": null,
-      "geographic_scope": "direct",
+      "geographic_scope": "external_context",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 9,
+      "hybrid_threat_score": 7,
       "hybrid_threat_level": "low",
       "source_names": [
-        "LRT English Lithuania"
+        "Google News - Baltic sabotage Russia"
       ],
       "related_item_count": 1
-    },
-    {
-      "event_id": "798b0e5d7981c1ff",
-      "title": "Low-grade Russian spy gets eight year sentence",
-      "url": "https://eng.lsm.lv/article/society/crime/16.12.2026-low-grade-russian-spy-gets-eight-year-sentence.a676448/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "published_at": "2026-12-16T12:25:09+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Latvia"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "analysis_layer": null,
-      "geographic_scope": "direct",
-      "source_count": 1,
-      "confidence": "low",
-      "confidence_score": 38,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "LSM English Latvia"
-      ],
-      "related_item_count": 1
-    },
-    {
-      "event_id": "1034d75534014895",
-      "title": "Latvian security service sees more and larger Russian hybrid attacks in 2027 - Internazionale",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWm0xM1NRYzlmdk1zbDc0MENGbXZXTzFLRUhsbWJFMC1nLUM5T1V0VE1NdVNvVHVqVjhYSTJKaERfaWJpQldMalpvRV9xdWdYdzZEZTgtWVo3ZzM5NnJ3TDE4d210UFQxbHczRXd0REZvdS1QWldkWERPUnVVLThGTXM2Zm96bDBELTNyZmpXc21uMWQzOVN4ajh4YUdZRHA3WDlYSXhlc0lVcEhkMklwVjQ4dmJJeVRna0dwdzdoR2FjeTlVUVpoR1hoaXdKWGFEclQ1bjF1WQ?oc=5",
-      "published_at": "2026-12-16T12:13:33+00:00",
-      "primary_country": "Latvia",
-      "countries": [
-        "Latvia"
-      ],
-      "categories": [],
-      "actors": [
-        "Russia"
-      ],
-      "locations": [],
-      "event_type": "background",
-      "event_subtype": "assessment",
-      "analysis_layer": null,
-      "geographic_scope": "direct",
-      "source_count": 2,
-      "confidence": "medium",
-      "confidence_score": 61,
-      "hybrid_threat_score": 0,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - CERT Latvia cyber threat",
-        "LSM English Latvia"
-      ],
-      "related_item_count": 2
     }
   ]
 }
