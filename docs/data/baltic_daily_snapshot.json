@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-20T10:56:36.864630+00:00",
-  "snapshot_date": "2026-12-20",
+  "generated_at": "2026-12-21T13:14:07.576291+00:00",
+  "snapshot_date": "2026-12-21",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2026-12-20T10:56:36.504949+00:00",
+  "source_generated_at": "2026-12-21T13:14:07.238594+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -17,28 +17,115 @@
     "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
   },
   "overall_summary": {
-    "event_count": 0,
-    "incident_count": 0,
+    "event_count": 9,
+    "incident_count": 4,
     "activity_count": 0,
-    "indicator_count": 0,
+    "indicator_count": 5,
     "assessment_count": 0,
-    "score_total": 0,
-    "average_score": 0.0,
-    "highest_score": 0,
-    "operational_index": 0.0,
-    "early_warning_index": 0.0,
-    "threat_index": 0.0,
-    "overall_level": "low"
+    "score_total": 208,
+    "average_score": 23.11,
+    "highest_score": 54,
+    "operational_index": 37.25,
+    "early_warning_index": 11.8,
+    "threat_index": 32.16,
+    "overall_level": "guarded"
   },
-  "country_summary": {},
-  "category_summary": {},
-  "actor_summary": {},
+  "country_summary": {
+    "Poland": {
+      "country": "Poland",
+      "event_count": 6,
+      "incident_count": 3,
+      "activity_count": 0,
+      "indicator_count": 3,
+      "assessment_count": 0,
+      "score_total": 169,
+      "average_score": 28.17,
+      "highest_score": 54,
+      "operational_index": 43.33,
+      "early_warning_index": 13.0,
+      "threat_index": 37.26,
+      "overall_level": "guarded",
+      "categories": {
+        "sabotage": 5,
+        "espionage": 1
+      },
+      "actors": {
+        "Russia": 5,
+        "GRU": 1,
+        "FSB": 1
+      }
+    },
+    "Regional": {
+      "country": "Regional",
+      "event_count": 3,
+      "incident_count": 1,
+      "activity_count": 0,
+      "indicator_count": 2,
+      "assessment_count": 0,
+      "score_total": 39,
+      "average_score": 13.0,
+      "highest_score": 19,
+      "operational_index": 19.0,
+      "early_warning_index": 10.0,
+      "threat_index": 17.2,
+      "overall_level": "low",
+      "categories": {
+        "sabotage": 2,
+        "espionage": 1
+      },
+      "actors": {
+        "Russia": 2,
+        "NATO": 1,
+        "GRU": 1
+      }
+    }
+  },
+  "category_summary": {
+    "sabotage": {
+      "event_count": 7,
+      "score_total": 187,
+      "average_score": 26.71,
+      "highest_score": 54
+    },
+    "espionage": {
+      "event_count": 2,
+      "score_total": 21,
+      "average_score": 10.5,
+      "highest_score": 13
+    }
+  },
+  "actor_summary": {
+    "Russia": {
+      "event_count": 7,
+      "score_total": 159,
+      "average_score": 22.71,
+      "highest_score": 54
+    },
+    "GRU": {
+      "event_count": 2,
+      "score_total": 22,
+      "average_score": 11.0,
+      "highest_score": 14
+    },
+    "FSB": {
+      "event_count": 1,
+      "score_total": 13,
+      "average_score": 13.0,
+      "highest_score": 13
+    },
+    "NATO": {
+      "event_count": 1,
+      "score_total": 8,
+      "average_score": 8.0,
+      "highest_score": 8
+    }
+  },
   "subtype_summary": {
     "incident": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 4,
+      "score_total": 149,
+      "average_score": 37.25,
+      "highest_score": 54
     },
     "activity": {
       "event_count": 0,
@@ -47,10 +134,10 @@
       "highest_score": 0
     },
     "indicator": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 5,
+      "score_total": 59,
+      "average_score": 11.8,
+      "highest_score": 14
     },
     "assessment": {
       "event_count": 0,
@@ -59,14 +146,571 @@
       "highest_score": 0
     }
   },
-  "scope_summary": {},
-  "hotspot": {
-    "location": null,
-    "score": 0,
-    "event_count": 0
+  "scope_summary": {
+    "direct": {
+      "event_count": 7,
+      "score_total": 181,
+      "average_score": 25.86,
+      "highest_score": 54
+    },
+    "external_context": {
+      "event_count": 2,
+      "score_total": 27,
+      "average_score": 13.5,
+      "highest_score": 19
+    }
   },
-  "key_driver": null,
-  "dominant_actor": null,
-  "top_events": [],
-  "events": []
+  "hotspot": {
+    "location": "Poland",
+    "score": 132,
+    "event_count": 5
+  },
+  "key_driver": "sabotage",
+  "dominant_actor": "Russia",
+  "top_events": [
+    {
+      "event_id": "b338e78ab7347f46",
+      "title": "Poland foils Russian-ordered arson plot, uncovers sabotage network targeting aid to Ukraine - Hromadske",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGI5bkJocTRQcjJIOUNpVDlHY3pNLTlhUXJhdTdaUWRIdUZUTWgxOUs2VkV4bFdLRlM3VVlSY1BKY05Bd1lfbllUOGxiNjN4d2RpSW1nQnJ3TzhSYmk3aTNoQm9pLVNmVmhlWDZxbTlxdnBYU3k4VURqYWpNU1NPeWFvWTV5Y2FCbTMtNmJkZktuaFgwdTQ5ZGx3NXRKNzRpU3BRdlU1OTRURDRrNWFRNDRQOWlLbVFBOC1OdHRicEFqclhpS0HSAcsBQVVfeXFMT1d4UmtGUkd4OWtGczZET3Y4QUFBd2lsQWlIbGRrc3FRY0RtalRWdGRTRGVESENBaUJjUzVHZHM3aXA2Q0xhQ1ZyVkw3Zjl5Wkc0VW1iUmZvYTVkLWxnaWJnVnNzRWhQTV9uTjF6Z3BlRDhVQ2FiY1ZicW04dmxLVHFpQ19OendjYUkzNEMwcUU1ak1DTUw5VWtVNzd6X0dMc1pqWVZNd2k1U3Zlbkc4OU5TRklPNjBmOTZtdWNaaWJ4VjEtSGVUaE1FS0k?oc=5",
+      "published_at": "2026-12-21T11:28:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 51,
+      "hybrid_threat_score": 54,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic sabotage Russia",
+        "Polish Radio English"
+      ],
+      "related_item_count": 4
+    },
+    {
+      "event_id": "ead8a0a50bd3b8da",
+      "title": "Four suspected of Russia-ordered sabotage detained in Poland — RMF24 - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzhPblJ2ajI5MlRtdmxIcUc1RUlXU3ZmSnRQdU56UXp5NmtOQlVya0xtWnc0em00M1FiSnZRWnppb2w4enRyZHdQZ1JHdkZqcTk2V2ZybTN3THhIb3ZzZGZjTVRDNkYtNnRFYVZ5VnhGZTg2Skw1NEpuZ0oxOHR2cTdzemNwTkZ5RVhlMERWZDdlXzl5YmNqdzl1cTBBdmtLd05tNkRrSVo1UQ?oc=5",
+      "published_at": "2026-12-21T10:36:31+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 39,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "134b1b824abe708a",
+      "title": "Poles detained in Gdansk over planned arson attack on tire depot for Ukrainian army - The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWpvaW5OYy1hS3AtaGMzbmlHZFFwM0YtREdUYk44dGpMTkg5dmRLWGtXS25YeDlpTWhoTjZNdkp3OFVFT0Q0bmNuaG9ScEk2MWwyUks4QUlEVXI4T2tYNXNrZjhGZjBYWWVqTzFRNHREVnlXMUlaRmlqZDRBS0RTNGQ5WUNfS1MtZktVRXU5Q0xMbG1EZFNVQjg5LW9lTEwtVkdEYTRfaUR6aGxDeDU3NUNabXI4T2VkcWU4OUZxdl9pV3AwTUZnVnJGbDhISFHSAcsBQVVfeXFMUGFNX1VuUDFmVk1ZYmprNndFeVp3X3JCLXRlVk85Skp3c0hOckZ2TnNOejFwWHJkYnhtWmpoemFLN051LWt6b2FZSm1OdEpxSnl2MWgtOFc1cU9YbTBlOUhIRldHSWVJU2RPZ20zQmROYUo3dDZTNFZEaExEdXBXNnd2OWZUUUhtcVR4alZ6ZV9BblFRbm5tZEhBdWszWU5OYXVUVW54N2hDWGpFUEVtc01HNTdhemUteG1ycVE2LVNLd2tJU01hLUVrTWc?oc=5",
+      "published_at": "2026-12-21T12:21:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [],
+      "locations": [
+        "Gdansk"
+      ],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 37,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "c894ead0ea219e5f",
+      "title": "Four Poles arrested for alleged sabotage on behalf of Russia - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcDFSMzdoRjhqa1RScjFVcVFBOTlGSkxkNjdRZ1dpc2t3Zk1QOVB4T3I3b0drU2xTc3h0eDIzZW9MQnliRUpJNzdtN2pUV0t5Uy1NRHdmemw5X0FsbkpkYVdIZ0V6T0FYV25QTjdVYmRQSDVpc2Z1TDRyZ29GRkdOSEt6LXZfNTBzTm1NSVNfbW9zc0FENzZSVi11MS1ZS19MVWpiaHJfbEV1S3N1VTc1NGpIZ3JIZllEaGJxWVdn?oc=5",
+      "published_at": "2026-12-21T11:11:39+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 19,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "9f866cd1771bb4c2",
+      "title": "Poland foils sabotage plot by Russian military intelligence - Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3RVQ1V3U2FTOTJ1Z28xVjJUd3JNd1BDLTFPTDBVM3oxbDIzS3VnODhmbmZDQTBkSkpsMGw1aWhhd09lYjYwOVB1a1AxQzBsSkU1RlQzN1pNeWZlWUVJRWlxY2szTHlOMGRkeXhmbkpycVlVbGNqY0JwUmNoVjU0enZfQnN5Tng4VGFZ?oc=5",
+      "published_at": "2026-12-21T08:26:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia",
+        "GRU"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 14,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "86cb214dab64a716",
+      "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms - pv magazine Global",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDdzUmswaG1yc3g0R3ZDRzh6VzBrWGVOaTcyUHl5SWM1QUIzSVo2dHJaSGwyaGotZVRZeGpNdkg4dHFkaXJKVHlPTHVDNklHTnBBVDNNRXZtQU5FeXBFQ2ZIOWM0TXpMUEpiQ3dkUVNNWUVjQVliejdhc1lRdmJ0VEdzekkxRmJ0WDFDbWExNEpqUnFhWFlCWEVOMXlaNWxISzR6X3o5MTVNWUh4a19XSg?oc=5",
+      "published_at": "2026-12-21T12:17:10+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "FSB"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 13,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "78fa05b27e8b457e",
+      "title": "Citizens of Poland and Italy are suspected of sabotage in Latvia | Ukrainian News - LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaHh5cm5EMjNjem1YWnNyRGtkbkE0Q3J1Yk5oQ1RIenFmbmlCT0JoQWpZVzFaT3VUUjgzRWVlR3VLOXJWaUJCLXlLZVMwRXc5MFZXNm1WNnR4NTZkcFlUR2RQeDdMbnBKZHhwa2Q0eXc4eE9oUm53cTBVZlQtMV96b2pfc3lmbklVSlZmNVlGUXV4ZHp2MnNLbl9xdU5xVWNGUU14TTlpYkpTekdSeDVJaGxzeTZsT2hwdTVERUp1a2EyT2loV2VGUXJjRFY2UEVqYXdXbGxndmNaOEtfaTFDQjRURHRGcUYyYm8xV1ViN3FZdw?oc=5",
+      "published_at": "2026-12-21T12:40:51+00:00",
+      "primary_country": "Regional",
+      "countries": [
+        "Latvia",
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 51,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia",
+        "LSM English Latvia"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "df3785b227b476d9",
+      "title": "Poland foils alleged Russian sabotage plot targeting supplies for Ukrainian army - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTNrUmxJaE8xZW1sVllVRWNfZmNieU9FaDM0bl80WUplTjBRbEtqMURxSHlqUWI5X0VHVUtCRVFjVXpWZlZkcjFlbmJXQUJaNTlGNVdzbW5KenFoeS1WZElyeFlSN1RrZmM2OWc0M0hFMnlnb0J2RnRVRGhmRUsxYUtfQ2hqOTBPQlN5N3k1b2gybWl2ZElaRzdvSFBEdDZ0al9EWDZKZ2hoeUFVVEtFRjhpRlhOOFpUamNRMg?oc=5",
+      "published_at": "2026-12-21T10:38:59+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "266a7470b4969b34",
+      "title": "Russia’s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
+      "published_at": "2026-12-21T11:43:00+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "NATO",
+        "GRU"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 8,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    }
+  ],
+  "events": [
+    {
+      "event_id": "78fa05b27e8b457e",
+      "title": "Citizens of Poland and Italy are suspected of sabotage in Latvia | Ukrainian News - LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaHh5cm5EMjNjem1YWnNyRGtkbkE0Q3J1Yk5oQ1RIenFmbmlCT0JoQWpZVzFaT3VUUjgzRWVlR3VLOXJWaUJCLXlLZVMwRXc5MFZXNm1WNnR4NTZkcFlUR2RQeDdMbnBKZHhwa2Q0eXc4eE9oUm53cTBVZlQtMV96b2pfc3lmbklVSlZmNVlGUXV4ZHp2MnNLbl9xdU5xVWNGUU14TTlpYkpTekdSeDVJaGxzeTZsT2hwdTVERUp1a2EyT2loV2VGUXJjRFY2UEVqYXdXbGxndmNaOEtfaTFDQjRURHRGcUYyYm8xV1ViN3FZdw?oc=5",
+      "published_at": "2026-12-21T12:40:51+00:00",
+      "primary_country": "Regional",
+      "countries": [
+        "Latvia",
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 51,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia",
+        "LSM English Latvia"
+      ],
+      "related_item_count": 2
+    },
+    {
+      "event_id": "134b1b824abe708a",
+      "title": "Poles detained in Gdansk over planned arson attack on tire depot for Ukrainian army - The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYWpvaW5OYy1hS3AtaGMzbmlHZFFwM0YtREdUYk44dGpMTkg5dmRLWGtXS25YeDlpTWhoTjZNdkp3OFVFT0Q0bmNuaG9ScEk2MWwyUks4QUlEVXI4T2tYNXNrZjhGZjBYWWVqTzFRNHREVnlXMUlaRmlqZDRBS0RTNGQ5WUNfS1MtZktVRXU5Q0xMbG1EZFNVQjg5LW9lTEwtVkdEYTRfaUR6aGxDeDU3NUNabXI4T2VkcWU4OUZxdl9pV3AwTUZnVnJGbDhISFHSAcsBQVVfeXFMUGFNX1VuUDFmVk1ZYmprNndFeVp3X3JCLXRlVk85Skp3c0hOckZ2TnNOejFwWHJkYnhtWmpoemFLN051LWt6b2FZSm1OdEpxSnl2MWgtOFc1cU9YbTBlOUhIRldHSWVJU2RPZ20zQmROYUo3dDZTNFZEaExEdXBXNnd2OWZUUUhtcVR4alZ6ZV9BblFRbm5tZEhBdWszWU5OYXVUVW54N2hDWGpFUEVtc01HNTdhemUteG1ycVE2LVNLd2tJU01hLUVrTWc?oc=5",
+      "published_at": "2026-12-21T12:21:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [],
+      "locations": [
+        "Gdansk"
+      ],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 37,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "86cb214dab64a716",
+      "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms - pv magazine Global",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDdzUmswaG1yc3g0R3ZDRzh6VzBrWGVOaTcyUHl5SWM1QUIzSVo2dHJaSGwyaGotZVRZeGpNdkg4dHFkaXJKVHlPTHVDNklHTnBBVDNNRXZtQU5FeXBFQ2ZIOWM0TXpMUEpiQ3dkUVNNWUVjQVliejdhc1lRdmJ0VEdzekkxRmJ0WDFDbWExNEpqUnFhWFlCWEVOMXlaNWxISzR6X3o5MTVNWUh4a19XSg?oc=5",
+      "published_at": "2026-12-21T12:17:10+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "FSB"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 13,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "266a7470b4969b34",
+      "title": "Russia’s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
+      "published_at": "2026-12-21T11:43:00+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "espionage"
+      ],
+      "actors": [
+        "Russia",
+        "NATO",
+        "GRU"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 8,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "b338e78ab7347f46",
+      "title": "Poland foils Russian-ordered arson plot, uncovers sabotage network targeting aid to Ukraine - Hromadske",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGI5bkJocTRQcjJIOUNpVDlHY3pNLTlhUXJhdTdaUWRIdUZUTWgxOUs2VkV4bFdLRlM3VVlSY1BKY05Bd1lfbllUOGxiNjN4d2RpSW1nQnJ3TzhSYmk3aTNoQm9pLVNmVmhlWDZxbTlxdnBYU3k4VURqYWpNU1NPeWFvWTV5Y2FCbTMtNmJkZktuaFgwdTQ5ZGx3NXRKNzRpU3BRdlU1OTRURDRrNWFRNDRQOWlLbVFBOC1OdHRicEFqclhpS0HSAcsBQVVfeXFMT1d4UmtGUkd4OWtGczZET3Y4QUFBd2lsQWlIbGRrc3FRY0RtalRWdGRTRGVESENBaUJjUzVHZHM3aXA2Q0xhQ1ZyVkw3Zjl5Wkc0VW1iUmZvYTVkLWxnaWJnVnNzRWhQTV9uTjF6Z3BlRDhVQ2FiY1ZicW04dmxLVHFpQ19OendjYUkzNEMwcUU1ak1DTUw5VWtVNzd6X0dMc1pqWVZNd2k1U3Zlbkc4OU5TRklPNjBmOTZtdWNaaWJ4VjEtSGVUaE1FS0k?oc=5",
+      "published_at": "2026-12-21T11:28:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 51,
+      "hybrid_threat_score": 54,
+      "hybrid_threat_level": "elevated",
+      "source_names": [
+        "Google News - Baltic sabotage Russia",
+        "Polish Radio English"
+      ],
+      "related_item_count": 4
+    },
+    {
+      "event_id": "c894ead0ea219e5f",
+      "title": "Four Poles arrested for alleged sabotage on behalf of Russia - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcDFSMzdoRjhqa1RScjFVcVFBOTlGSkxkNjdRZ1dpc2t3Zk1QOVB4T3I3b0drU2xTc3h0eDIzZW9MQnliRUpJNzdtN2pUV0t5Uy1NRHdmemw5X0FsbkpkYVdIZ0V6T0FYV25QTjdVYmRQSDVpc2Z1TDRyZ29GRkdOSEt6LXZfNTBzTm1NSVNfbW9zc0FENzZSVi11MS1ZS19MVWpiaHJfbEV1S3N1VTc1NGpIZ3JIZllEaGJxWVdn?oc=5",
+      "published_at": "2026-12-21T11:11:39+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 19,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic critical infrastructure Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "df3785b227b476d9",
+      "title": "Poland foils alleged Russian sabotage plot targeting supplies for Ukrainian army - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTNrUmxJaE8xZW1sVllVRWNfZmNieU9FaDM0bl80WUplTjBRbEtqMURxSHlqUWI5X0VHVUtCRVFjVXpWZlZkcjFlbmJXQUJaNTlGNVdzbW5KenFoeS1WZElyeFlSN1RrZmM2OWc0M0hFMnlnb0J2RnRVRGhmRUsxYUtfQ2hqOTBPQlN5N3k1b2gybWl2ZElaRzdvSFBEdDZ0al9EWDZKZ2hoeUFVVEtFRjhpRlhOOFpUamNRMg?oc=5",
+      "published_at": "2026-12-21T10:38:59+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 12,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "ead8a0a50bd3b8da",
+      "title": "Four suspected of Russia-ordered sabotage detained in Poland — RMF24 - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzhPblJ2ajI5MlRtdmxIcUc1RUlXU3ZmSnRQdU56UXp5NmtOQlVya0xtWnc0em00M1FiSnZRWnppb2w4enRyZHdQZ1JHdkZqcTk2V2ZybTN3THhIb3ZzZGZjTVRDNkYtNnRFYVZ5VnhGZTg2Skw1NEpuZ0oxOHR2cTdzemNwTkZ5RVhlMERWZDdlXzl5YmNqdzl1cTBBdmtLd05tNkRrSVo1UQ?oc=5",
+      "published_at": "2026-12-21T10:36:31+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 39,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    },
+    {
+      "event_id": "9f866cd1771bb4c2",
+      "title": "Poland foils sabotage plot by Russian military intelligence - Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3RVQ1V3U2FTOTJ1Z28xVjJUd3JNd1BDLTFPTDBVM3oxbDIzS3VnODhmbmZDQTBkSkpsMGw1aWhhd09lYjYwOVB1a1AxQzBsSkU1RlQzN1pNeWZlWUVJRWlxY2szTHlOMGRkeXhmbkpycVlVbGNqY0JwUmNoVjU0enZfQnN5Tng4VGFZ?oc=5",
+      "published_at": "2026-12-21T08:26:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "sabotage"
+      ],
+      "actors": [
+        "Russia",
+        "GRU"
+      ],
+      "locations": [],
+      "event_type": "warning",
+      "event_subtype": "indicator",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 14,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic sabotage Russia"
+      ],
+      "related_item_count": 1
+    }
+  ]
 }
