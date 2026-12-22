@@ -2,23 +2,23 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Intelligence Matrix History",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-21T13:14:07.646829+00:00",
+  "generated_at": "2026-12-22T12:49:46.475058+00:00",
   "history_version": "baltic_intelligence_matrix_history_v1_1_backfill_safe",
-  "record_count": 132,
+  "record_count": 133,
   "first_snapshot_date": "2026-08-01",
-  "last_snapshot_date": "2026-12-21",
+  "last_snapshot_date": "2026-12-22",
   "last_update": {
     "mode": "daily_snapshot",
     "action": "inserted",
-    "updated_at": "2026-12-21T13:14:07.646829+00:00",
+    "updated_at": "2026-12-22T12:49:46.475058+00:00",
     "processed_records": 1,
     "inserted_count": 1,
     "replaced_count": 0,
     "inserted_dates": [
-      "2026-12-21"
+      "2026-12-22"
     ],
     "replaced_dates": [],
-    "source_snapshot_generated_at": "2026-12-21T13:14:07.576291+00:00",
+    "source_snapshot_generated_at": "2026-12-22T12:49:46.393835+00:00",
     "source_snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
     "source_score_engine_version": "threat_score_v3_2_current_historical_split"
   },
@@ -34467,6 +34467,546 @@
             "Google News - Baltic sabotage Russia"
           ],
           "related_item_count": 1
+        }
+      ]
+    },
+    {
+      "project": "baltic-hybrid-monitor",
+      "title": "Baltic Hybrid Threat Daily Snapshot",
+      "region": "Baltic states and Poland",
+      "generated_at": "2026-12-22T12:49:46.393835+00:00",
+      "snapshot_date": "2026-12-22",
+      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
+      "score_engine_version": "threat_score_v3_2_current_historical_split",
+      "source_generated_at": "2026-12-22T12:49:45.856120+00:00",
+      "method": {
+        "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
+        "time_basis": "UTC calendar day",
+        "rolling_window_used": false,
+        "rolling_window_days": 0,
+        "threat_index_method": "Operational Index = average of top 5 incident/activity scores. Early Warning Index = average of top 8 indicator scores. Daily Threat Index = 80% operational + 20% early warning when operational events exist; otherwise the early-warning index is used. Lifecycle v4 index-ineligible events are excluded from index calculations.",
+        "assessment_handling": "Assessment events remain visible in counts and event lists but do not contribute to operational or early-warning indices.",
+        "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
+      },
+      "overall_summary": {
+        "event_count": 6,
+        "incident_count": 2,
+        "activity_count": 0,
+        "indicator_count": 3,
+        "assessment_count": 1,
+        "score_total": 100,
+        "average_score": 20.0,
+        "highest_score": 39,
+        "operational_index": 39.0,
+        "early_warning_index": 11.33,
+        "threat_index": 33.47,
+        "overall_level": "guarded"
+      },
+      "country_summary": {
+        "Latvia": {
+          "country": "Latvia",
+          "event_count": 2,
+          "incident_count": 2,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 0,
+          "score_total": 66,
+          "average_score": 33.0,
+          "highest_score": 39,
+          "operational_index": 39.0,
+          "early_warning_index": 0.0,
+          "threat_index": 31.2,
+          "overall_level": "guarded",
+          "categories": {
+            "sabotage": 1,
+            "cyber": 1
+          },
+          "actors": {
+            "Russia": 1
+          }
+        },
+        "Poland": {
+          "country": "Poland",
+          "event_count": 3,
+          "incident_count": 0,
+          "activity_count": 0,
+          "indicator_count": 2,
+          "assessment_count": 1,
+          "score_total": 28,
+          "average_score": 14.0,
+          "highest_score": 14,
+          "operational_index": 0.0,
+          "early_warning_index": 14.0,
+          "threat_index": 14.0,
+          "overall_level": "low",
+          "categories": {
+            "sabotage": 2
+          },
+          "actors": {
+            "Russia": 3,
+            "Belarus": 1,
+            "NATO": 1
+          }
+        },
+        "Regional": {
+          "country": "Regional",
+          "event_count": 1,
+          "incident_count": 0,
+          "activity_count": 0,
+          "indicator_count": 1,
+          "assessment_count": 0,
+          "score_total": 6,
+          "average_score": 6.0,
+          "highest_score": 6,
+          "operational_index": 0.0,
+          "early_warning_index": 6.0,
+          "threat_index": 6.0,
+          "overall_level": "low",
+          "categories": {
+            "sabotage": 1
+          },
+          "actors": {
+            "Russia": 1
+          }
+        }
+      },
+      "category_summary": {
+        "sabotage": {
+          "event_count": 4,
+          "score_total": 73,
+          "average_score": 18.25,
+          "highest_score": 39
+        },
+        "cyber": {
+          "event_count": 1,
+          "score_total": 27,
+          "average_score": 27.0,
+          "highest_score": 27
+        }
+      },
+      "actor_summary": {
+        "Russia": {
+          "event_count": 5,
+          "score_total": 73,
+          "average_score": 14.6,
+          "highest_score": 39
+        },
+        "Belarus": {
+          "event_count": 1,
+          "score_total": 14,
+          "average_score": 14.0,
+          "highest_score": 14
+        },
+        "NATO": {
+          "event_count": 1,
+          "score_total": 14,
+          "average_score": 14.0,
+          "highest_score": 14
+        }
+      },
+      "subtype_summary": {
+        "incident": {
+          "event_count": 2,
+          "score_total": 66,
+          "average_score": 33.0,
+          "highest_score": 39
+        },
+        "activity": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "indicator": {
+          "event_count": 3,
+          "score_total": 34,
+          "average_score": 11.33,
+          "highest_score": 14
+        },
+        "assessment": {
+          "event_count": 1,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "scope_summary": {
+        "direct": {
+          "event_count": 5,
+          "score_total": 94,
+          "average_score": 18.8,
+          "highest_score": 39
+        },
+        "external_context": {
+          "event_count": 1,
+          "score_total": 6,
+          "average_score": 6.0,
+          "highest_score": 6
+        }
+      },
+      "hotspot": {
+        "location": "Latvia",
+        "score": 66,
+        "event_count": 2
+      },
+      "key_driver": "sabotage",
+      "dominant_actor": "Russia",
+      "top_events": [
+        {
+          "event_id": "6a51c367806f1173",
+          "title": "Rimini boxer arrested in Latvia, accused of organising sabotage for Russian intelligence - Insider.sm",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MUjB3aG1CWUJndnpNSVZpYXZ6S2wwNkRyWnZZa1Riem5kTFpOLWI3Y3dhQTJkU1RCRWxrV1R3dDlkeThRR2RqOXd2ejFWYWtpdjJCMFp4VUlsQlYtT3ZkUFMzajlOdDcyOFRwcjlFWDlHTHlMSkVv?oc=5",
+          "published_at": "2026-12-22T09:02:13+00:00",
+          "primary_country": "Latvia",
+          "countries": [
+            "Latvia"
+          ],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 39,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "bd4c2e6f87344888",
+          "title": "Cyberattack on Latvian State Forests detected / Article - Latvian Public Service Media",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalp0aDhXcm85REdiZU05T09CU1YzVERmQUZtcWJkalFoQWZkbklMeldmTWNrWS0yYThka01IM3hfUTlwNUplZnJpdWFpZkdFMGdhLWh3Q3NBVjFRM0dPeThUOWkzR0o2QnZQazkxOWQ1MnpyUFl6VWlrbU5wMm5YNEZCUzhaakVZM2pTSDFyS21LcTFNSnBGSlpvbzRtbzN1OE5yY2tQaGFWUQ?oc=5",
+          "published_at": "2026-12-22T09:58:58+00:00",
+          "primary_country": "Latvia",
+          "countries": [
+            "Latvia"
+          ],
+          "categories": [
+            "cyber"
+          ],
+          "actors": [],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 48,
+          "hybrid_threat_score": 27,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - CERT Latvia cyber threat"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "40ac61559f20463e",
+          "title": "Russian sabotage in Europe: Professional networks, cheap recruits - Defence24.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkFMRTZqcDVqTTdVUllIZ09WaXAzaFNHMHVEZ1k1dlVrZzlTVmVxS3dfR0JBeVhkSWgzMEFhazhYYnVONExoS3Z2NmEwVnFjRWVxT0RsaW00NU4ybE9lcDJ0dWRLYTRPUkV3NE5GdTVuVlJaSmxqZVNyNEM1aS02Vm81enZqRFQ5RFRtY0hRWTNTdTVpRHR2cWxlTGhVTUp3MVE?oc=5",
+          "published_at": "2026-12-22T07:00:02+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia",
+            "Belarus"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 14,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic sabotage Russia",
+            "Google News - Poland Belarus border hybrid"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "1ed899d1bd0c50b8",
+          "title": "Poland Foils Suspected Russian Sabotage Plot Targeting Support for Ukraine - EU Today",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zRVF5Mi05aURqeWVrNFg5QUxVNEZ3LUtlaU9oSlY5c1pxUFp2djZya3RvU25tU1JCS1dQMXhTdkZoUFkyYjVXRDVSbklncnFLOGZ5MkJZQkV6akdpNWszN1VNV3pZM2ZXUzBkcXJJYWNzeFptM2c?oc=5",
+          "published_at": "2026-12-22T07:15:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 14,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 6
+        },
+        {
+          "event_id": "6d903ee8d83265c4",
+          "title": "European Defense Firms Tighten Security Amid Russian Sabotage Threat - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjZ0enJfbUswRTV2MnYwZVdLcFk3bUxsa01QM3RBbXB2TThJRTJyTUtaWEJjRHhtLUpnUUNsVk0zaDFHaEVaMlVmTkRnOUZsdThTRDhSaWJ1cEY5UGFwUnhGNnRtNUl2bTRrWXh4OWlBQnp0blJobUtGY1RWSHd1WF9IbTJieWZXeFNSVFFZMDR0YUJUWHV4T1VrcGR5R2g2X1E?oc=5",
+          "published_at": "2026-12-22T07:40:13+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 6,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "d8c510e83bb4bb2c",
+          "title": "Poland Sees Russia Hiring Skilled Saboteurs For Hybrid Attacks - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGo4M2IyWHJqU0VyWG1QM2NlNklxd0oxcWlJQWhIM0dibk96TU9MNFRGcmUwdVdkQVliRGxFdHB3S2RCVDduRHJ6d1NfY25pbDF4ZGhfMy15dHkyN2d3RmZKSV9uX1ZoWlc3Q0FrMHVoS1ZQLTVxSkFEMnRsdWtKZVc1NVM0ZFFtSDF5Z0RtbGgwajlwSGV5TzdOQ2M3czJLVXVVYnFFLWN5Rk9LNmYtU0xlZw?oc=5",
+          "published_at": "2026-12-22T08:43:32+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "background",
+          "event_subtype": "assessment",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 0,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic critical infrastructure Russia"
+          ],
+          "related_item_count": 1
+        }
+      ],
+      "events": [
+        {
+          "event_id": "bd4c2e6f87344888",
+          "title": "Cyberattack on Latvian State Forests detected / Article - Latvian Public Service Media",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalp0aDhXcm85REdiZU05T09CU1YzVERmQUZtcWJkalFoQWZkbklMeldmTWNrWS0yYThka01IM3hfUTlwNUplZnJpdWFpZkdFMGdhLWh3Q3NBVjFRM0dPeThUOWkzR0o2QnZQazkxOWQ1MnpyUFl6VWlrbU5wMm5YNEZCUzhaakVZM2pTSDFyS21LcTFNSnBGSlpvbzRtbzN1OE5yY2tQaGFWUQ?oc=5",
+          "published_at": "2026-12-22T09:58:58+00:00",
+          "primary_country": "Latvia",
+          "countries": [
+            "Latvia"
+          ],
+          "categories": [
+            "cyber"
+          ],
+          "actors": [],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 48,
+          "hybrid_threat_score": 27,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - CERT Latvia cyber threat"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "6a51c367806f1173",
+          "title": "Rimini boxer arrested in Latvia, accused of organising sabotage for Russian intelligence - Insider.sm",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MUjB3aG1CWUJndnpNSVZpYXZ6S2wwNkRyWnZZa1Riem5kTFpOLWI3Y3dhQTJkU1RCRWxrV1R3dDlkeThRR2RqOXd2ejFWYWtpdjJCMFp4VUlsQlYtT3ZkUFMzajlOdDcyOFRwcjlFWDlHTHlMSkVv?oc=5",
+          "published_at": "2026-12-22T09:02:13+00:00",
+          "primary_country": "Latvia",
+          "countries": [
+            "Latvia"
+          ],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 39,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "d8c510e83bb4bb2c",
+          "title": "Poland Sees Russia Hiring Skilled Saboteurs For Hybrid Attacks - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGo4M2IyWHJqU0VyWG1QM2NlNklxd0oxcWlJQWhIM0dibk96TU9MNFRGcmUwdVdkQVliRGxFdHB3S2RCVDduRHJ6d1NfY25pbDF4ZGhfMy15dHkyN2d3RmZKSV9uX1ZoWlc3Q0FrMHVoS1ZQLTVxSkFEMnRsdWtKZVc1NVM0ZFFtSDF5Z0RtbGgwajlwSGV5TzdOQ2M3czJLVXVVYnFFLWN5Rk9LNmYtU0xlZw?oc=5",
+          "published_at": "2026-12-22T08:43:32+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "background",
+          "event_subtype": "assessment",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 0,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic critical infrastructure Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "6d903ee8d83265c4",
+          "title": "European Defense Firms Tighten Security Amid Russian Sabotage Threat - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjZ0enJfbUswRTV2MnYwZVdLcFk3bUxsa01QM3RBbXB2TThJRTJyTUtaWEJjRHhtLUpnUUNsVk0zaDFHaEVaMlVmTkRnOUZsdThTRDhSaWJ1cEY5UGFwUnhGNnRtNUl2bTRrWXh4OWlBQnp0blJobUtGY1RWSHd1WF9IbTJieWZXeFNSVFFZMDR0YUJUWHV4T1VrcGR5R2g2X1E?oc=5",
+          "published_at": "2026-12-22T07:40:13+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 6,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "1ed899d1bd0c50b8",
+          "title": "Poland Foils Suspected Russian Sabotage Plot Targeting Support for Ukraine - EU Today",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zRVF5Mi05aURqeWVrNFg5QUxVNEZ3LUtlaU9oSlY5c1pxUFp2djZya3RvU25tU1JCS1dQMXhTdkZoUFkyYjVXRDVSbklncnFLOGZ5MkJZQkV6akdpNWszN1VNV3pZM2ZXUzBkcXJJYWNzeFptM2c?oc=5",
+          "published_at": "2026-12-22T07:15:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 14,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 6
+        },
+        {
+          "event_id": "40ac61559f20463e",
+          "title": "Russian sabotage in Europe: Professional networks, cheap recruits - Defence24.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkFMRTZqcDVqTTdVUllIZ09WaXAzaFNHMHVEZ1k1dlVrZzlTVmVxS3dfR0JBeVhkSWgzMEFhazhYYnVONExoS3Z2NmEwVnFjRWVxT0RsaW00NU4ybE9lcDJ0dWRLYTRPUkV3NE5GdTVuVlJaSmxqZVNyNEM1aS02Vm81enZqRFQ5RFRtY0hRWTNTdTVpRHR2cWxlTGhVTUp3MVE?oc=5",
+          "published_at": "2026-12-22T07:00:02+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "sabotage"
+          ],
+          "actors": [
+            "Russia",
+            "Belarus"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 14,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic sabotage Russia",
+            "Google News - Poland Belarus border hybrid"
+          ],
+          "related_item_count": 2
         }
       ]
     }
