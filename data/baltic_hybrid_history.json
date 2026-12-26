@@ -2,8 +2,8 @@
   "project": "baltic-hybrid-monitor",
   "region": "Baltic states and Poland",
   "created_at": "2026-08-28T08:05:16.786041+00:00",
-  "updated_at": "2026-12-25T12:23:10.823563+00:00",
-  "record_count": 145,
+  "updated_at": "2026-12-26T11:47:58.736596+00:00",
+  "record_count": 146,
   "method": {
     "description": "Historical Baltic hybrid-threat backfill using the unified daily and rolling threat schema.",
     "warning": "Historical records are reconstructed from currently available scored items using published_at dates. The backfill is not a complete historical archive if older source items are no longer available.",
@@ -83362,6 +83362,559 @@
             "analytical_layer": "operational",
             "confidence": "low",
             "hybrid_threat_score": 20,
+            "hybrid_threat_level": "guarded"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T11:47:58.736405+00:00",
+      "input_generated_at": "2026-12-26T11:47:58.103856+00:00",
+      "daily_activity": {
+        "description": "Calculated only from events published on this calendar day.",
+        "overall": {
+          "event_count": 2,
+          "incident_count": 2,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 0,
+          "score_total": 96,
+          "average_score": 48.0,
+          "highest_score": 74,
+          "overall_level": "elevated"
+        },
+        "countries": {
+          "Estonia": {
+            "country": "Estonia",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Latvia": {
+            "country": "Latvia",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Lithuania": {
+            "country": "Lithuania",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Poland": {
+            "country": "Poland",
+            "event_count": 1,
+            "score_total": 74,
+            "average_score": 74.0,
+            "highest_score": 74,
+            "level": "high",
+            "categories": {
+              "drone_incident": 1,
+              "military_provocation": 1
+            }
+          },
+          "Regional": {
+            "country": "Regional",
+            "event_count": 1,
+            "score_total": 22,
+            "average_score": 22.0,
+            "highest_score": 22,
+            "level": "guarded",
+            "categories": {
+              "drone_incident": 1
+            }
+          }
+        },
+        "categories": {
+          "drone_incident": {
+            "category": "drone_incident",
+            "event_count": 2,
+            "score_total": 96,
+            "average_score": 48.0,
+            "highest_score": 74
+          },
+          "military_provocation": {
+            "category": "military_provocation",
+            "event_count": 1,
+            "score_total": 74,
+            "average_score": 74.0,
+            "highest_score": 74
+          }
+        },
+        "layers": {
+          "information": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "early_warning": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "operational": {
+            "event_count": 2,
+            "score_total": 96,
+            "average_score": 48.0,
+            "highest_score": 74,
+            "level": "elevated"
+          },
+          "assessment": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          }
+        },
+        "hotspot": {
+          "location": "Poland",
+          "score": 74,
+          "event_count": 1
+        },
+        "key_driver": "drone_incident",
+        "trend": "increasing",
+        "top_items": [
+          {
+            "id": null,
+            "title": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation - Philenews",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5",
+            "published_at": "2026-12-26T09:10:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident",
+              "military_provocation"
+            ],
+            "actors": [
+              "Russia",
+              "NATO"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 74,
+            "hybrid_threat_level": "high"
+          },
+          {
+            "id": null,
+            "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+            "published_at": "2026-12-26T04:58:59+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 22,
+            "hybrid_threat_level": "guarded"
+          }
+        ]
+      },
+      "rolling_threat": {
+        "description": "Rolling threat environment ending on this calendar day.",
+        "window": {
+          "days": 14,
+          "start_date": "2026-12-13",
+          "end_date": "2026-12-26"
+        },
+        "overall": {
+          "event_count": 33,
+          "incident_count": 15,
+          "activity_count": 0,
+          "indicator_count": 14,
+          "assessment_count": 4,
+          "score_total": 619,
+          "average_score": 18.76,
+          "highest_score": 74,
+          "overall_level": "low"
+        },
+        "countries": {
+          "Estonia": {
+            "country": "Estonia",
+            "event_count": 4,
+            "score_total": 24,
+            "average_score": 6.0,
+            "highest_score": 12,
+            "level": "low",
+            "categories": {
+              "sabotage": 3,
+              "espionage": 1
+            }
+          },
+          "Latvia": {
+            "country": "Latvia",
+            "event_count": 4,
+            "score_total": 115,
+            "average_score": 28.75,
+            "highest_score": 39,
+            "level": "guarded",
+            "categories": {
+              "sabotage": 3,
+              "cyber": 1
+            }
+          },
+          "Lithuania": {
+            "country": "Lithuania",
+            "event_count": 1,
+            "score_total": 29,
+            "average_score": 29.0,
+            "highest_score": 29,
+            "level": "guarded",
+            "categories": {
+              "cyber": 1
+            }
+          },
+          "Poland": {
+            "country": "Poland",
+            "event_count": 18,
+            "score_total": 351,
+            "average_score": 19.5,
+            "highest_score": 74,
+            "level": "low",
+            "categories": {
+              "drone_incident": 1,
+              "military_provocation": 1,
+              "cyber": 4,
+              "sabotage": 9,
+              "espionage": 2
+            }
+          },
+          "Regional": {
+            "country": "Regional",
+            "event_count": 13,
+            "score_total": 268,
+            "average_score": 20.62,
+            "highest_score": 40,
+            "level": "guarded",
+            "categories": {
+              "cyber": 8,
+              "espionage": 1,
+              "sabotage": 4,
+              "drone_incident": 1
+            }
+          }
+        },
+        "categories": {
+          "cyber": {
+            "category": "cyber",
+            "event_count": 12,
+            "score_total": 306,
+            "average_score": 25.5,
+            "highest_score": 48
+          },
+          "sabotage": {
+            "category": "sabotage",
+            "event_count": 14,
+            "score_total": 205,
+            "average_score": 14.64,
+            "highest_score": 39
+          },
+          "drone_incident": {
+            "category": "drone_incident",
+            "event_count": 2,
+            "score_total": 96,
+            "average_score": 48.0,
+            "highest_score": 74
+          },
+          "military_provocation": {
+            "category": "military_provocation",
+            "event_count": 1,
+            "score_total": 74,
+            "average_score": 74.0,
+            "highest_score": 74
+          },
+          "espionage": {
+            "category": "espionage",
+            "event_count": 4,
+            "score_total": 66,
+            "average_score": 16.5,
+            "highest_score": 40
+          }
+        },
+        "layers": {
+          "information": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "early_warning": {
+            "event_count": 14,
+            "score_total": 163,
+            "average_score": 11.64,
+            "highest_score": 20,
+            "level": "low"
+          },
+          "operational": {
+            "event_count": 15,
+            "score_total": 456,
+            "average_score": 30.4,
+            "highest_score": 74,
+            "level": "guarded"
+          },
+          "assessment": {
+            "event_count": 4,
+            "score_total": 0,
+            "average_score": 0.0,
+            "highest_score": 0,
+            "level": "low"
+          }
+        },
+        "hotspot": {
+          "location": "Poland",
+          "score": 273,
+          "event_count": 15
+        },
+        "top_items": [
+          {
+            "id": null,
+            "title": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation - Philenews",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5",
+            "published_at": "2026-12-26T09:10:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident",
+              "military_provocation"
+            ],
+            "actors": [
+              "Russia",
+              "NATO"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 74,
+            "hybrid_threat_level": "high"
+          },
+          {
+            "id": null,
+            "title": "Poland Power Grid Cyberattack 2025: What Happened | GOS - globaloilshock.com",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVhQdzhDd1EtYUFzSkNqVHpncm5nNnliTmM1TVhnaDNfbmdLcnRvMUxjejUxaVUwdDhsQS1WTUpvUk45VlpOZFFmUUVza1h0Q1ZTaEp6blAteElsQWFja3lnVmNrcU82czQ4b1RER2VLVDZjN1l4ZVNmTWVnR2ZkV1ZwWUFlWFZ4TzAxTjVR?oc=5",
+            "published_at": "2026-12-18T21:17:20+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 48,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "UK Blames Russia’s FSB for Energy Cyberattack, Sanctions Centre 16 - ClashReport",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTUwaklrV3pJQW5mcU1QUHBGX1VrS0hadTlDNjFOamt1RnY3Z0VaQVVaQzV2Q010Wnpodm5LVVp1N3FORjlhZnRwaU1yMEp2QUItMGc2TVY3VURWeDF3VjlzdzZWZmM4UjlMOFNsVFFXc3FQZ05EQlVFTndPTG5yS3N3aVRFbGVoRWhlTVRXaDRlTmJqbTBB?oc=5",
+            "published_at": "2026-12-14T08:00:00+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "cyber",
+              "espionage"
+            ],
+            "actors": [
+              "Russia",
+              "FSB"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 40,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Rimini boxer arrested in Latvia, accused of organising sabotage for Russian intelligence - Insider.sm",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MUjB3aG1CWUJndnpNSVZpYXZ6S2wwNkRyWnZZa1Riem5kTFpOLWI3Y3dhQTJkU1RCRWxrV1R3dDlkeThRR2RqOXd2ejFWYWtpdjJCMFp4VUlsQlYtT3ZkUFMzajlOdDcyOFRwcjlFWDlHTHlMSkVv?oc=5",
+            "published_at": "2026-12-22T09:02:13+00:00",
+            "source_name": null,
+            "primary_country": "Latvia",
+            "countries": [
+              "Latvia"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 39,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+            "url": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+            "published_at": "2026-12-21T08:26:00+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [
+              "Latvia",
+              "Poland"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 35,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Orlen Cyberattack Shuts All 30 Lithuanian Stations and Halts Polish Gas Trading - Technology Org",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVS1Ed09rLTZvNFQyX25Hel94UWJiR1FIMFJHQUZoOVdDdjZVWmZ4eGFUQ3A4NGNxekdodmdmdGVMc0lVNlZ3NG1UZkprbXBHTW9BU2I4VUN1ODAwTEFGbHJBZmdrSnF5bUdsTHY3ajdjYnM4Y014Z3NzTDFHNlpIdkN4MFp3ZXRTakY2bDNQT1ZxUEd1MW9LNjJNNUk5aFhwcGN0Ug?oc=5",
+            "published_at": "2026-12-18T08:25:18+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [
+              "Lithuania",
+              "Poland"
+            ],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 29,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Cyberattack on Latvian State Forests detected / Article - Latvian Public Service Media",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalp0aDhXcm85REdiZU05T09CU1YzVERmQUZtcWJkalFoQWZkbklMeldmTWNrWS0yYThka01IM3hfUTlwNUplZnJpdWFpZkdFMGdhLWh3Q3NBVjFRM0dPeThUOWkzR0o2QnZQazkxOWQ1MnpyUFl6VWlrbU5wMm5YNEZCUzhaakVZM2pTSDFyS21LcTFNSnBGSlpvbzRtbzN1OE5yY2tQaGFWUQ?oc=5",
+            "published_at": "2026-12-24T17:32:23+00:00",
+            "source_name": null,
+            "primary_country": "Latvia",
+            "countries": [
+              "Latvia"
+            ],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 27,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper - Security Affairs",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODc4ZnUxMWhnQ083WkNQWHd2eENuX1ZLZDBOMTBzdTY3d3EweTY1UFhmNFpmWnQ3cm9VZUZtVVh2U3EybEhNZDVwc2ExNDFGcU5qWVJtTVNmQWhOdVJyMUJTWGozcnh5Zm9wX2M3djNQWDZlbFdpeEtiT1p6VE0yUGJsNUNpS1Z0SUdQQ29LdEZUX2VLLWxnVmE5bTJFVzdzbDFXbGZZaHcyNW9WdERENXZROGVISFlHYXJ3b3Rn0gHDAUFVX3lxTE1jUnhzVVNhWmJRVlBlbDE0VXRPaC1zbElOMk1uZ0V1TEhvMHFES202RzI2V01DMDB5SWtIaEFsSTdfUUNFLWhZR09UVFhWRWpRR2ZmRVFVRUlVbjZSd000V0dybGZuZ3ZLbV9GVWxSX2dfUFl6eTN3SmdSOXpfUFI5YVdkQS1nZmRuQzI4aWlubG50Rk1JRTBadzFQNTA2Q0cxRjNGdTU5T0Z1YnRkY05sa1NFenVnb0swLXdIWWF0QkwzOA?oc=5",
+            "published_at": "2026-12-17T15:56:56+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 27,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "UK blames Russian security service for June cyberattack on its energy sector - سانا",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xZ1AyekpjUm9jYUxYQXZtcFdDclRSVkpVUVN6RkxmZlUyTUR0N0hjN1hjb05kelQ3cXpZdHZBblBRRXA4eXlSb0dqR2JlWnVDbjVV?oc=5",
+            "published_at": "2026-12-14T09:50:57+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 25,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+            "published_at": "2026-12-26T04:58:59+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 22,
             "hybrid_threat_level": "guarded"
           }
         ]

@@ -2,15 +2,15 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat 7-Day Intelligence Matrix",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-25T12:23:10.762377+00:00",
+  "generated_at": "2026-12-26T11:47:58.667475+00:00",
   "matrix_version": "baltic_7day_matrix_v1_0",
   "source_history_version": "baltic_intelligence_matrix_history_v1_1_backfill_safe",
-  "source_history_generated_at": "2026-12-25T12:23:10.673438+00:00",
+  "source_history_generated_at": "2026-12-26T11:47:58.564843+00:00",
   "window": {
     "time_basis": "UTC calendar day",
     "window_days": 7,
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-25",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-26",
     "anchor": "latest available snapshot_date in history",
     "construction": "Seven separate exact-day snapshots. No rolling-window snapshots are used."
   },
@@ -32,33 +32,34 @@
   "seven_day_summary": {
     "totals": {
       "event_count": 20,
-      "incident_count": 6,
+      "incident_count": 8,
       "activity_count": 0,
       "indicator_count": 10,
-      "assessment_count": 4
+      "assessment_count": 2
     },
     "indices": {
-      "average_operational_index_observed_days": 10.89,
+      "average_operational_index_observed_days": 17.75,
       "average_early_warning_index_observed_days": 5.16,
-      "average_threat_index_observed_days": 11.23,
+      "average_threat_index_observed_days": 16.72,
       "average_threat_level_observed_days": "low",
-      "highest_daily_threat_index": 33.47
+      "highest_daily_threat_index": 38.4
     },
     "peak_day": {
-      "date": "2026-12-22",
-      "threat_index": 33.47,
+      "date": "2026-12-26",
+      "threat_index": 38.4,
       "overall_level": "guarded",
-      "event_count": 6
+      "event_count": 2
     },
     "country_totals": {
-      "Estonia": 0.0,
       "Latvia": 0.0,
       "Poland": 0.0,
       "Regional": 0.0
     },
     "category_totals": {
       "cyber": 0.0,
+      "drone_incident": 0.0,
       "espionage": 0.0,
+      "military_provocation": 0.0,
       "sabotage": 0.0
     },
     "actor_totals": {
@@ -70,6 +71,69 @@
     }
   },
   "top_events": [
+    {
+      "event_id": "41b3fd3457be7a56",
+      "title": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation - Philenews",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5",
+      "published_at": "2026-12-26T09:10:00+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [
+        "drone_incident",
+        "military_provocation"
+      ],
+      "actors": [
+        "Russia",
+        "NATO"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 2,
+      "confidence": "medium",
+      "confidence_score": 56,
+      "hybrid_threat_score": 74,
+      "hybrid_threat_level": "high",
+      "source_names": [
+        "Google News - Baltic airspace violation Russia",
+        "Google News - NATO Eastern Flank Baltic Poland"
+      ],
+      "related_item_count": 3,
+      "matrix_snapshot_date": "2026-12-26"
+    },
+    {
+      "event_id": "82e474cccfa1fbcf",
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "published_at": "2026-12-26T04:58:59+00:00",
+      "primary_country": "Regional",
+      "countries": [],
+      "categories": [
+        "drone_incident"
+      ],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "operational",
+      "event_subtype": "incident",
+      "analysis_layer": null,
+      "geographic_scope": "external_context",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 48,
+      "hybrid_threat_score": 22,
+      "hybrid_threat_level": "guarded",
+      "source_names": [
+        "Google News - NATO Eastern Flank Baltic Poland"
+      ],
+      "related_item_count": 1,
+      "matrix_snapshot_date": "2026-12-26"
+    },
     {
       "event_id": "f29a6a6e2440ce40",
       "title": "Can Europe shield its defence industry from Russian sabotage? - Euronews.com",
@@ -311,326 +375,9 @@
       ],
       "related_item_count": 6,
       "matrix_snapshot_date": "2026-12-22"
-    },
-    {
-      "event_id": "40ac61559f20463e",
-      "title": "Russian sabotage in Europe: Professional networks, cheap recruits - Defence24.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkFMRTZqcDVqTTdVUllIZ09WaXAzaFNHMHVEZ1k1dlVrZzlTVmVxS3dfR0JBeVhkSWgzMEFhazhYYnVONExoS3Z2NmEwVnFjRWVxT0RsaW00NU4ybE9lcDJ0dWRLYTRPUkV3NE5GdTVuVlJaSmxqZVNyNEM1aS02Vm81enZqRFQ5RFRtY0hRWTNTdTVpRHR2cWxlTGhVTUp3MVE?oc=5",
-      "published_at": "2026-12-22T07:00:02+00:00",
-      "primary_country": "Poland",
-      "countries": [
-        "Poland"
-      ],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [
-        "Russia",
-        "Belarus"
-      ],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "analysis_layer": null,
-      "geographic_scope": "direct",
-      "source_count": 2,
-      "confidence": "low",
-      "confidence_score": 46,
-      "hybrid_threat_score": 14,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "Google News - Poland Belarus border hybrid"
-      ],
-      "related_item_count": 2,
-      "matrix_snapshot_date": "2026-12-22"
-    },
-    {
-      "event_id": "78fa05b27e8b457e",
-      "title": "Citizens of Poland and Italy are suspected of sabotage in Latvia | Ukrainian News - LIGA.net",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaHh5cm5EMjNjem1YWnNyRGtkbkE0Q3J1Yk5oQ1RIenFmbmlCT0JoQWpZVzFaT3VUUjgzRWVlR3VLOXJWaUJCLXlLZVMwRXc5MFZXNm1WNnR4NTZkcFlUR2RQeDdMbnBKZHhwa2Q0eXc4eE9oUm53cTBVZlQtMV96b2pfc3lmbklVSlZmNVlGUXV4ZHp2MnNLbl9xdU5xVWNGUU14TTlpYkpTekdSeDVJaGxzeTZsT2hwdTVERUp1a2EyT2loV2VGUXJjRFY2UEVqYXdXbGxndmNaOEtfaTFDQjRURHRGcUYyYm8xV1ViN3FZdw?oc=5",
-      "published_at": "2026-12-21T12:40:51+00:00",
-      "primary_country": "Regional",
-      "countries": [
-        "Latvia",
-        "Poland"
-      ],
-      "categories": [
-        "sabotage"
-      ],
-      "actors": [],
-      "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
-      "analysis_layer": null,
-      "geographic_scope": "direct",
-      "source_count": 2,
-      "confidence": "medium",
-      "confidence_score": 51,
-      "hybrid_threat_score": 12,
-      "hybrid_threat_level": "low",
-      "source_names": [
-        "Google News - Baltic sabotage Russia",
-        "LSM English Latvia"
-      ],
-      "related_item_count": 2,
-      "matrix_snapshot_date": "2026-12-21"
     }
   ],
   "daily_matrix": [
-    {
-      "date": "2026-12-19",
-      "status": "available",
-      "snapshot_generated_at": "2026-12-19T10:53:19.543793+00:00",
-      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
-      "score_engine_version": "threat_score_v3_2_current_historical_split",
-      "event_count": 2,
-      "incident_count": 0,
-      "activity_count": 0,
-      "indicator_count": 0,
-      "assessment_count": 2,
-      "score_total": 0.0,
-      "average_score": 0.0,
-      "highest_score": 0.0,
-      "operational_index": 0.0,
-      "early_warning_index": 0.0,
-      "threat_index": 0.0,
-      "overall_level": "low",
-      "country_summary": {
-        "Estonia": {
-          "country": "Estonia",
-          "event_count": 1,
-          "incident_count": 0,
-          "activity_count": 0,
-          "indicator_count": 0,
-          "assessment_count": 1,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0,
-          "operational_index": 0.0,
-          "early_warning_index": 0.0,
-          "threat_index": 0.0,
-          "overall_level": "low",
-          "categories": {
-            "espionage": 1,
-            "sabotage": 1
-          },
-          "actors": {
-            "Russia": 1
-          }
-        },
-        "Regional": {
-          "country": "Regional",
-          "event_count": 1,
-          "incident_count": 0,
-          "activity_count": 0,
-          "indicator_count": 0,
-          "assessment_count": 1,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0,
-          "operational_index": 0.0,
-          "early_warning_index": 0.0,
-          "threat_index": 0.0,
-          "overall_level": "low",
-          "categories": {},
-          "actors": {
-            "Russia": 1
-          }
-        }
-      },
-      "category_summary": {
-        "espionage": {
-          "event_count": 1,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        },
-        "sabotage": {
-          "event_count": 1,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        }
-      },
-      "actor_summary": {
-        "Russia": {
-          "event_count": 2,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        }
-      },
-      "subtype_summary": {
-        "incident": {
-          "event_count": 0,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        },
-        "activity": {
-          "event_count": 0,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        },
-        "indicator": {
-          "event_count": 0,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        },
-        "assessment": {
-          "event_count": 2,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        }
-      },
-      "scope_summary": {
-        "direct": {
-          "event_count": 1,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        },
-        "regional_direct": {
-          "event_count": 1,
-          "score_total": 0,
-          "average_score": 0.0,
-          "highest_score": 0
-        }
-      },
-      "hotspot": {
-        "location": "Kaliningrad",
-        "score": 0,
-        "event_count": 1
-      },
-      "key_driver": "sabotage",
-      "dominant_actor": "Russia",
-      "top_events": [
-        {
-          "event_id": "562404f5798ff1f5",
-          "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? - TWZ",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdV9zdldMUGFDTUJ0WXkzdlRJY21taS12bzhwa3BuWkNCenREYmt3REw5dFhidkhPWHJNUDlTUVRaR2NLSkVXUFVlNk5aZ2RaZzNkUmU2N1Zla05SQ2NoM3Y2ZC1zVndncFpxSVQyaktsNTMtb3h4cEYzakVlcjFzbGRkVHl2bVFLSWZ6QmVlV0I4LTkxQ0F5SXlB?oc=5",
-          "published_at": "2026-12-19T02:00:03+00:00",
-          "primary_country": "Regional",
-          "countries": [],
-          "categories": [],
-          "actors": [
-            "Russia"
-          ],
-          "locations": [
-            "Kaliningrad"
-          ],
-          "event_type": "background",
-          "event_subtype": "assessment",
-          "analysis_layer": null,
-          "geographic_scope": "regional_direct",
-          "source_count": 1,
-          "confidence": "low",
-          "confidence_score": 48,
-          "hybrid_threat_score": 0,
-          "hybrid_threat_level": "low",
-          "source_names": [
-            "Google News - NATO Baltic hybrid threat"
-          ],
-          "related_item_count": 1
-        },
-        {
-          "event_id": "1e2c34b6c5ec3e24",
-          "title": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage - EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG9vM0xla1RyRmZMelVWa2R5OVA1UlFhcThKdng4SWZnVnhYejdqZjBmYkJnQkxwX0lyaFJfTXozMWwtbURiN2gzODNISXJnSDNkZk1ySVR3akhhMWQ1M3ZvblJPaFFPZDJvZWlDOEhqazVrQmJneE1rOHk1TnVMQndmNHlnSUsyTUU5eUZKQjFCTDJqbnlxaWtPTVByX0ktekFZQmpjOWFYUGlYS0NpbHFhZ002QlNJWjNObkd4di01blRUaDhXSkR4M29YWExWeEQ3LV9KeXRBc3ZBdFQ5Z2JBQXRlLUZnVHZmSENVY3JLZEMwcU5TR2RWNnlfTTVfVzY2Z1hKdznSAZwCQVVfeXFMTlRCc1VNcUt0VExIUC02Z0N0TjZva05HUnhJNWZ6YU5rMzE5cXJPYlhwVTdTNkwzbVI4cXhwZ0c0cmhIQmpyalRoYWRadDhrWVB1XzR6QzFoSnFkVmVOR2doZXFsWW9TYmxmMG1rMG9TWktKTmI4cXlrUFJabVBrRlJ3Rk9nOXI0RWJoWFBHLTdvTmV3eEpzNjZBTDBmc1o0eHljcUQ3VlBYU1pKR20xTE9QZDBLdGhnN0g0NnFMM0ZadUV5dnR5c2dqWDNWTEdlTFpydG5kM1JCTmd6M0FlTXRaeV9MSXhDamE2RUhjd3ZVUHN1aEU5QnhUa0FnY2kwbVdYaTl4ZGJJN2hFS1ZBOVpCeDJuWURObXp5Ylo?oc=5",
-          "published_at": "2026-12-19T04:00:00+00:00",
-          "primary_country": "Estonia",
-          "countries": [
-            "Estonia"
-          ],
-          "categories": [
-            "espionage",
-            "sabotage"
-          ],
-          "actors": [
-            "Russia"
-          ],
-          "locations": [],
-          "event_type": "background",
-          "event_subtype": "assessment",
-          "analysis_layer": null,
-          "geographic_scope": "direct",
-          "source_count": 1,
-          "confidence": "low",
-          "confidence_score": 38,
-          "hybrid_threat_score": 0,
-          "hybrid_threat_level": "low",
-          "source_names": [
-            "Google News - Baltic sabotage Russia"
-          ],
-          "related_item_count": 1
-        }
-      ],
-      "events": [
-        {
-          "event_id": "1e2c34b6c5ec3e24",
-          "title": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage - EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG9vM0xla1RyRmZMelVWa2R5OVA1UlFhcThKdng4SWZnVnhYejdqZjBmYkJnQkxwX0lyaFJfTXozMWwtbURiN2gzODNISXJnSDNkZk1ySVR3akhhMWQ1M3ZvblJPaFFPZDJvZWlDOEhqazVrQmJneE1rOHk1TnVMQndmNHlnSUsyTUU5eUZKQjFCTDJqbnlxaWtPTVByX0ktekFZQmpjOWFYUGlYS0NpbHFhZ002QlNJWjNObkd4di01blRUaDhXSkR4M29YWExWeEQ3LV9KeXRBc3ZBdFQ5Z2JBQXRlLUZnVHZmSENVY3JLZEMwcU5TR2RWNnlfTTVfVzY2Z1hKdznSAZwCQVVfeXFMTlRCc1VNcUt0VExIUC02Z0N0TjZva05HUnhJNWZ6YU5rMzE5cXJPYlhwVTdTNkwzbVI4cXhwZ0c0cmhIQmpyalRoYWRadDhrWVB1XzR6QzFoSnFkVmVOR2doZXFsWW9TYmxmMG1rMG9TWktKTmI4cXlrUFJabVBrRlJ3Rk9nOXI0RWJoWFBHLTdvTmV3eEpzNjZBTDBmc1o0eHljcUQ3VlBYU1pKR20xTE9QZDBLdGhnN0g0NnFMM0ZadUV5dnR5c2dqWDNWTEdlTFpydG5kM1JCTmd6M0FlTXRaeV9MSXhDamE2RUhjd3ZVUHN1aEU5QnhUa0FnY2kwbVdYaTl4ZGJJN2hFS1ZBOVpCeDJuWURObXp5Ylo?oc=5",
-          "published_at": "2026-12-19T04:00:00+00:00",
-          "primary_country": "Estonia",
-          "countries": [
-            "Estonia"
-          ],
-          "categories": [
-            "espionage",
-            "sabotage"
-          ],
-          "actors": [
-            "Russia"
-          ],
-          "locations": [],
-          "event_type": "background",
-          "event_subtype": "assessment",
-          "analysis_layer": null,
-          "geographic_scope": "direct",
-          "source_count": 1,
-          "confidence": "low",
-          "confidence_score": 38,
-          "hybrid_threat_score": 0,
-          "hybrid_threat_level": "low",
-          "source_names": [
-            "Google News - Baltic sabotage Russia"
-          ],
-          "related_item_count": 1
-        },
-        {
-          "event_id": "562404f5798ff1f5",
-          "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? - TWZ",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdV9zdldMUGFDTUJ0WXkzdlRJY21taS12bzhwa3BuWkNCenREYmt3REw5dFhidkhPWHJNUDlTUVRaR2NLSkVXUFVlNk5aZ2RaZzNkUmU2N1Zla05SQ2NoM3Y2ZC1zVndncFpxSVQyaktsNTMtb3h4cEYzakVlcjFzbGRkVHl2bVFLSWZ6QmVlV0I4LTkxQ0F5SXlB?oc=5",
-          "published_at": "2026-12-19T02:00:03+00:00",
-          "primary_country": "Regional",
-          "countries": [],
-          "categories": [],
-          "actors": [
-            "Russia"
-          ],
-          "locations": [
-            "Kaliningrad"
-          ],
-          "event_type": "background",
-          "event_subtype": "assessment",
-          "analysis_layer": null,
-          "geographic_scope": "regional_direct",
-          "source_count": 1,
-          "confidence": "low",
-          "confidence_score": 48,
-          "hybrid_threat_score": 0,
-          "hybrid_threat_level": "low",
-          "source_names": [
-            "Google News - NATO Baltic hybrid threat"
-          ],
-          "related_item_count": 1
-        }
-      ]
-    },
     {
       "date": "2026-12-20",
       "status": "available",
@@ -2392,6 +2139,272 @@
       "dominant_actor": null,
       "top_events": [],
       "events": []
+    },
+    {
+      "date": "2026-12-26",
+      "status": "available",
+      "snapshot_generated_at": "2026-12-26T11:47:58.514528+00:00",
+      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
+      "score_engine_version": "threat_score_v3_2_current_historical_split",
+      "event_count": 2,
+      "incident_count": 2,
+      "activity_count": 0,
+      "indicator_count": 0,
+      "assessment_count": 0,
+      "score_total": 96.0,
+      "average_score": 48.0,
+      "highest_score": 74.0,
+      "operational_index": 48.0,
+      "early_warning_index": 0.0,
+      "threat_index": 38.4,
+      "overall_level": "guarded",
+      "country_summary": {
+        "Poland": {
+          "country": "Poland",
+          "event_count": 1,
+          "incident_count": 1,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 0,
+          "score_total": 74,
+          "average_score": 74.0,
+          "highest_score": 74,
+          "operational_index": 74.0,
+          "early_warning_index": 0.0,
+          "threat_index": 59.2,
+          "overall_level": "elevated",
+          "categories": {
+            "drone_incident": 1,
+            "military_provocation": 1
+          },
+          "actors": {
+            "Russia": 1,
+            "NATO": 1
+          }
+        },
+        "Regional": {
+          "country": "Regional",
+          "event_count": 1,
+          "incident_count": 1,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 0,
+          "score_total": 22,
+          "average_score": 22.0,
+          "highest_score": 22,
+          "operational_index": 22.0,
+          "early_warning_index": 0.0,
+          "threat_index": 17.6,
+          "overall_level": "low",
+          "categories": {
+            "drone_incident": 1
+          },
+          "actors": {
+            "Russia": 1
+          }
+        }
+      },
+      "category_summary": {
+        "drone_incident": {
+          "event_count": 2,
+          "score_total": 96,
+          "average_score": 48.0,
+          "highest_score": 74
+        },
+        "military_provocation": {
+          "event_count": 1,
+          "score_total": 74,
+          "average_score": 74.0,
+          "highest_score": 74
+        }
+      },
+      "actor_summary": {
+        "Russia": {
+          "event_count": 2,
+          "score_total": 96,
+          "average_score": 48.0,
+          "highest_score": 74
+        },
+        "NATO": {
+          "event_count": 1,
+          "score_total": 74,
+          "average_score": 74.0,
+          "highest_score": 74
+        }
+      },
+      "subtype_summary": {
+        "incident": {
+          "event_count": 2,
+          "score_total": 96,
+          "average_score": 48.0,
+          "highest_score": 74
+        },
+        "activity": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "indicator": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "assessment": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "scope_summary": {
+        "direct": {
+          "event_count": 1,
+          "score_total": 74,
+          "average_score": 74.0,
+          "highest_score": 74
+        },
+        "external_context": {
+          "event_count": 1,
+          "score_total": 22,
+          "average_score": 22.0,
+          "highest_score": 22
+        }
+      },
+      "hotspot": {
+        "location": "Poland",
+        "score": 74,
+        "event_count": 1
+      },
+      "key_driver": "drone_incident",
+      "dominant_actor": "Russia",
+      "top_events": [
+        {
+          "event_id": "41b3fd3457be7a56",
+          "title": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation - Philenews",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5",
+          "published_at": "2026-12-26T09:10:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident",
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 56,
+          "hybrid_threat_score": 74,
+          "hybrid_threat_level": "high",
+          "source_names": [
+            "Google News - Baltic airspace violation Russia",
+            "Google News - NATO Eastern Flank Baltic Poland"
+          ],
+          "related_item_count": 3
+        },
+        {
+          "event_id": "82e474cccfa1fbcf",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "published_at": "2026-12-26T04:58:59+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 48,
+          "hybrid_threat_score": 22,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - NATO Eastern Flank Baltic Poland"
+          ],
+          "related_item_count": 1
+        }
+      ],
+      "events": [
+        {
+          "event_id": "41b3fd3457be7a56",
+          "title": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation - Philenews",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmpxbUlXMlItaVNhYTlJOXJXNHBtM3BkSHE4ZWNBdHdFNTZ0dlpyRzZya0pHMTA0SUNnZklOdkplNGxjc25Ua3l1Y19CY1plMjhCdkg2eUlRbEQ5UnprQloyQnoyelhqU3ZJamlJNk1zcWVDdUdKWkNUcll1UlZhallxRTMyNmdWdFpSN01sWnptTGRFTWtOMWRzNDVxeTVTQ1ExYjJULUZkVlBCbUQ4aVpR?oc=5",
+          "published_at": "2026-12-26T09:10:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident",
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 56,
+          "hybrid_threat_score": 74,
+          "hybrid_threat_level": "high",
+          "source_names": [
+            "Google News - Baltic airspace violation Russia",
+            "Google News - NATO Eastern Flank Baltic Poland"
+          ],
+          "related_item_count": 3
+        },
+        {
+          "event_id": "82e474cccfa1fbcf",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "published_at": "2026-12-26T04:58:59+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 48,
+          "hybrid_threat_score": 22,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - NATO Eastern Flank Baltic Poland"
+          ],
+          "related_item_count": 1
+        }
+      ]
     }
   ]
 }
