@@ -2,8 +2,8 @@
   "project": "baltic-hybrid-monitor",
   "region": "Baltic states and Poland",
   "created_at": "2026-08-28T08:05:16.786041+00:00",
-  "updated_at": "2026-12-26T11:47:58.736596+00:00",
-  "record_count": 146,
+  "updated_at": "2026-12-27T11:54:50.306290+00:00",
+  "record_count": 147,
   "method": {
     "description": "Historical Baltic hybrid-threat backfill using the unified daily and rolling threat schema.",
     "warning": "Historical records are reconstructed from currently available scored items using published_at dates. The backfill is not a complete historical archive if older source items are no longer available.",
@@ -83915,6 +83915,653 @@
             "analytical_layer": "operational",
             "confidence": "low",
             "hybrid_threat_score": 22,
+            "hybrid_threat_level": "guarded"
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "generated_at": "2026-12-27T11:54:50.305942+00:00",
+      "input_generated_at": "2026-12-27T11:54:49.585620+00:00",
+      "daily_activity": {
+        "description": "Calculated only from events published on this calendar day.",
+        "overall": {
+          "event_count": 6,
+          "incident_count": 5,
+          "activity_count": 0,
+          "indicator_count": 1,
+          "assessment_count": 0,
+          "score_total": 189,
+          "average_score": 31.5,
+          "highest_score": 41,
+          "overall_level": "guarded"
+        },
+        "countries": {
+          "Estonia": {
+            "country": "Estonia",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Latvia": {
+            "country": "Latvia",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Lithuania": {
+            "country": "Lithuania",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          },
+          "Poland": {
+            "country": "Poland",
+            "event_count": 6,
+            "score_total": 189,
+            "average_score": 31.5,
+            "highest_score": 41,
+            "level": "guarded",
+            "categories": {
+              "drone_incident": 5,
+              "sabotage": 1
+            }
+          },
+          "Regional": {
+            "country": "Regional",
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low",
+            "categories": {}
+          }
+        },
+        "categories": {
+          "drone_incident": {
+            "category": "drone_incident",
+            "event_count": 5,
+            "score_total": 175,
+            "average_score": 35.0,
+            "highest_score": 41
+          },
+          "sabotage": {
+            "category": "sabotage",
+            "event_count": 1,
+            "score_total": 20,
+            "average_score": 20.0,
+            "highest_score": 20
+          }
+        },
+        "layers": {
+          "information": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "early_warning": {
+            "event_count": 1,
+            "score_total": 20,
+            "average_score": 20.0,
+            "highest_score": 20,
+            "level": "guarded"
+          },
+          "operational": {
+            "event_count": 5,
+            "score_total": 169,
+            "average_score": 33.8,
+            "highest_score": 41,
+            "level": "guarded"
+          },
+          "assessment": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          }
+        },
+        "hotspot": {
+          "location": "Poland",
+          "score": 189,
+          "event_count": 6
+        },
+        "key_driver": "drone_incident",
+        "trend": "decreasing",
+        "top_items": [
+          {
+            "id": null,
+            "title": "Poland reveals initial findings from investigation at site where Russian drone crashed - Українська правда",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBidUlWQnRkU3hXT3VCYTNWRHlZamFUMkVLNWRBRVowVExZa3FzQlJPbmxOc1NrZ1lxaUZadGJ2bi10dUJIN0k5MlpBaHhyY2hSOWsyeVVMSkhkZUk3RGJveFozLXjSAXBBVV95cUxQUGdLdmtVRWpVV2FZT1VxdHd2QUJOdTlpQzhzZHo3alUxeGduQ1pYa1c5RWpObXEwSDkwSVRCaVFQZ3NmR21kZlUwYTJ5U3JzNzRhSmdyd3dpSUN0ZGJtRW4zZURfbUwtX002LVJjbndl?oc=5",
+            "published_at": "2026-12-27T09:30:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 41,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say - Nacionale",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnVKcFA1YmV2R2dOak5oQlQzSnlkSS1waTE0UXhNeTZHUG5LVUpxRU9KOV93ZFBqZUZVVmg3RzZIWm5CSnRtaER5Tjk2SFAwMDg3aEVMRjl5bk56ZzdtMFRkSGhrVjdNVVRkZGM3RDZDX3Y3ZmpmSEY5VjM4eElJNVFReWZFVmJZMkVoSzhRRjZMYW1QcGFvM1hpcVFIdWo4Wm9qcjZZQUJHcVE?oc=5",
+            "published_at": "2026-12-27T00:32:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 41,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Poland puts air defences on alert after Russian drone crash - AzerNews",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WcHJWNUtDSG4wZEpBYmRlY2k1V3pVMWFpSFZ2UFlKbDNrY19GYXdLTHdoUHBYa1VnbmZsLXV4OGFyZ2J3VENiNUF6M1plX0xpMml1bg?oc=5",
+            "published_at": "2026-12-27T07:49:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 38,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Flight of Russian drone that crashed in Poland disrupted by Ukrainian electronic warfare – Polish defence minister - Українська правда",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVEdRaHRsV3FyWUNxbV9HOG5VYUtGM2MwM1JndHFpSURuZ0dfTDcyZ3k3TlhKZ1hEN3VtM3RPemRONkZLakR3dnlOMllvUEVWTlI1RVdHUlk4RzBNcFM2cWlKMEPSAXBBVV95cUxQbF9Ob3BiOTlzS2hKMmVzSmVlTEI5X1J6Q0Y3cGZQTzM2S2Y3Q1ZMWkpfTVk0X3BIMGk0T0U5WTJoSmYyQV9QQzRQTDM3RENVMnJmSHZCUDgzeXFvQ2xEZlFjWnpqYklRMXMtMlgyam5Y?oc=5",
+            "published_at": "2026-12-27T06:55:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 35,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Poland Reports Russian Drone Incursion and Foils Sabotage Plot - cwibc.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kQlNqeHdTT1ZodzJra182RVJFVzloakdhRnRaOUlZdWtYZWZNbjBYV2I0eWwtOVpPOGs4b081Q2t2NXhiZTY5YkxhQmJ0MmwzUmU1Zk5GbTNkeUJoWnk1RWNDd184WHda?oc=5",
+            "published_at": "2026-12-27T00:33:27+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident",
+              "sabotage"
+            ],
+            "actors": [
+              "Russia",
+              "NATO"
+            ],
+            "locations": [],
+            "event_subtype": "indicator",
+            "analytical_layer": "early_warning",
+            "confidence": "low",
+            "hybrid_threat_score": 20,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Poland Scrambles Fighter Jets as Russian Spy Plane Flies Near Its Airspace - Around Prague",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdW5FLTJTbmRnaTNXcFNvVjNYZzNTSmtZZFlsMzVHMnNnRzJrRW51bGJIc1dnbmlFVklFM2lyeG1GMmRTbFJxU0dIcXZEdGNrbFViRE14bTlrbkFTR2Y1Y2hzZWVxSmFFdTBDOVBrd1d1bTZNX2Uxcjg2TE9vdDJfMlR2WWJ6c1lkSXVvNkhQdHpjOHljdXJiRGJlYkI4MmJyaEljVE1BMEJ3OFlzVkk3Mkt3?oc=5",
+            "published_at": "2026-12-27T02:13:42+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 14,
+            "hybrid_threat_level": "low"
+          }
+        ]
+      },
+      "rolling_threat": {
+        "description": "Rolling threat environment ending on this calendar day.",
+        "window": {
+          "days": 14,
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-27"
+        },
+        "overall": {
+          "event_count": 44,
+          "incident_count": 21,
+          "activity_count": 0,
+          "indicator_count": 16,
+          "assessment_count": 7,
+          "score_total": 767,
+          "average_score": 17.43,
+          "highest_score": 41,
+          "overall_level": "low"
+        },
+        "countries": {
+          "Estonia": {
+            "country": "Estonia",
+            "event_count": 5,
+            "score_total": 36,
+            "average_score": 7.2,
+            "highest_score": 12,
+            "level": "low",
+            "categories": {
+              "sabotage": 4,
+              "espionage": 1
+            }
+          },
+          "Latvia": {
+            "country": "Latvia",
+            "event_count": 4,
+            "score_total": 115,
+            "average_score": 28.75,
+            "highest_score": 39,
+            "level": "guarded",
+            "categories": {
+              "sabotage": 3,
+              "cyber": 1
+            }
+          },
+          "Lithuania": {
+            "country": "Lithuania",
+            "event_count": 1,
+            "score_total": 29,
+            "average_score": 29.0,
+            "highest_score": 29,
+            "level": "guarded",
+            "categories": {
+              "cyber": 1
+            }
+          },
+          "Poland": {
+            "country": "Poland",
+            "event_count": 24,
+            "score_total": 441,
+            "average_score": 18.38,
+            "highest_score": 41,
+            "level": "low",
+            "categories": {
+              "drone_incident": 6,
+              "sabotage": 10,
+              "cyber": 3,
+              "espionage": 1
+            }
+          },
+          "Regional": {
+            "country": "Regional",
+            "event_count": 17,
+            "score_total": 314,
+            "average_score": 18.47,
+            "highest_score": 35,
+            "level": "low",
+            "categories": {
+              "sabotage": 4,
+              "cyber": 7,
+              "espionage": 1,
+              "drone_incident": 4,
+              "disinformation": 2
+            }
+          }
+        },
+        "categories": {
+          "drone_incident": {
+            "category": "drone_incident",
+            "event_count": 10,
+            "score_total": 308,
+            "average_score": 30.8,
+            "highest_score": 41
+          },
+          "cyber": {
+            "category": "cyber",
+            "event_count": 10,
+            "score_total": 231,
+            "average_score": 23.1,
+            "highest_score": 32
+          },
+          "sabotage": {
+            "category": "sabotage",
+            "event_count": 16,
+            "score_total": 228,
+            "average_score": 14.25,
+            "highest_score": 39
+          },
+          "espionage": {
+            "category": "espionage",
+            "event_count": 3,
+            "score_total": 45,
+            "average_score": 15.0,
+            "highest_score": 32
+          },
+          "disinformation": {
+            "category": "disinformation",
+            "event_count": 2,
+            "score_total": 7,
+            "average_score": 3.5,
+            "highest_score": 4
+          }
+        },
+        "layers": {
+          "information": {
+            "event_count": 0,
+            "score_total": 0,
+            "average_score": 0,
+            "highest_score": 0,
+            "level": "low"
+          },
+          "early_warning": {
+            "event_count": 16,
+            "score_total": 180,
+            "average_score": 11.25,
+            "highest_score": 20,
+            "level": "low"
+          },
+          "operational": {
+            "event_count": 21,
+            "score_total": 587,
+            "average_score": 27.95,
+            "highest_score": 41,
+            "level": "guarded"
+          },
+          "assessment": {
+            "event_count": 7,
+            "score_total": 0,
+            "average_score": 0.0,
+            "highest_score": 0,
+            "level": "low"
+          }
+        },
+        "hotspot": {
+          "location": "Baltic Sea",
+          "score": 0,
+          "event_count": 3
+        },
+        "top_items": [
+          {
+            "id": null,
+            "title": "Poland reveals initial findings from investigation at site where Russian drone crashed - Українська правда",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBidUlWQnRkU3hXT3VCYTNWRHlZamFUMkVLNWRBRVowVExZa3FzQlJPbmxOc1NrZ1lxaUZadGJ2bi10dUJIN0k5MlpBaHhyY2hSOWsyeVVMSkhkZUk3RGJveFozLXjSAXBBVV95cUxQUGdLdmtVRWpVV2FZT1VxdHd2QUJOdTlpQzhzZHo3alUxeGduQ1pYa1c5RWpObXEwSDkwSVRCaVFQZ3NmR21kZlUwYTJ5U3JzNzRhSmdyd3dpSUN0ZGJtRW4zZURfbUwtX002LVJjbndl?oc=5",
+            "published_at": "2026-12-27T09:30:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 41,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say - Nacionale",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnVKcFA1YmV2R2dOak5oQlQzSnlkSS1waTE0UXhNeTZHUG5LVUpxRU9KOV93ZFBqZUZVVmg3RzZIWm5CSnRtaER5Tjk2SFAwMDg3aEVMRjl5bk56ZzdtMFRkSGhrVjdNVVRkZGM3RDZDX3Y3ZmpmSEY5VjM4eElJNVFReWZFVmJZMkVoSzhRRjZMYW1QcGFvM1hpcVFIdWo4Wm9qcjZZQUJHcVE?oc=5",
+            "published_at": "2026-12-27T00:32:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 41,
+            "hybrid_threat_level": "elevated"
+          },
+          {
+            "id": null,
+            "title": "Rimini boxer arrested in Latvia, accused of organising sabotage for Russian intelligence - Insider.sm",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MUjB3aG1CWUJndnpNSVZpYXZ6S2wwNkRyWnZZa1Riem5kTFpOLWI3Y3dhQTJkU1RCRWxrV1R3dDlkeThRR2RqOXd2ejFWYWtpdjJCMFp4VUlsQlYtT3ZkUFMzajlOdDcyOFRwcjlFWDlHTHlMSkVv?oc=5",
+            "published_at": "2026-12-22T09:02:13+00:00",
+            "source_name": null,
+            "primary_country": "Latvia",
+            "countries": [
+              "Latvia"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 39,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Poland puts air defences on alert after Russian drone crash - AzerNews",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WcHJWNUtDSG4wZEpBYmRlY2k1V3pVMWFpSFZ2UFlKbDNrY19GYXdLTHdoUHBYa1VnbmZsLXV4OGFyZ2J3VENiNUF6M1plX0xpMml1bg?oc=5",
+            "published_at": "2026-12-27T07:49:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 38,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Rzeszów Airport suspended operations tonight after Russian drone crashed in eastern Poland after violating airspace - airlive",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVlktOXVDUmdORE55eHFPQVRCWUVlV3BzbVdESFB5WTk5cTFqRFhLWTFTOFhTa1ZZejJaZUNwT3ZQNDNsQ3VtNFFUZkNvUmw4V2tMdnJ6SHo5aHZab2ZBY3VMeUZmcGZfVXFxQ05ReFFCZ0phZkVKLVJhTElqYW1WRElJT3FnZy1hQ0E2WUlvYmtqUWRSWkJNWTdrZjBxQ1VYXzQ2Wm5HOW11ZF9RRXo0d1llNnBFWmx5MGVyOHUzdTRSNE12UHhWcDJfZzFmSDFXS2hZWmNfdHAyVmxueHhGQXhMM2Q2WWc?oc=5",
+            "published_at": "2026-12-26T20:49:20+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 38,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Flight of Russian drone that crashed in Poland disrupted by Ukrainian electronic warfare – Polish defence minister - Українська правда",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVEdRaHRsV3FyWUNxbV9HOG5VYUtGM2MwM1JndHFpSURuZ0dfTDcyZ3k3TlhKZ1hEN3VtM3RPemRONkZLakR3dnlOMllvUEVWTlI1RVdHUlk4RzBNcFM2cWlKMEPSAXBBVV95cUxQbF9Ob3BiOTlzS2hKMmVzSmVlTEI5X1J6Q0Y3cGZQTzM2S2Y3Q1ZMWkpfTVk0X3BIMGk0T0U5WTJoSmYyQV9QQzRQTDM3RENVMnJmSHZCUDgzeXFvQ2xEZlFjWnpqYklRMXMtMlgyam5Y?oc=5",
+            "published_at": "2026-12-27T06:55:00+00:00",
+            "source_name": null,
+            "primary_country": "Poland",
+            "countries": [
+              "Poland"
+            ],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 35,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+            "url": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+            "published_at": "2026-12-21T08:26:00+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [
+              "Latvia",
+              "Poland"
+            ],
+            "categories": [
+              "sabotage"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 35,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "UK Blames Russia’s FSB for Energy Cyberattack, Sanctions Centre 16 - ClashReport",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTUwaklrV3pJQW5mcU1QUHBGX1VrS0hadTlDNjFOamt1RnY3Z0VaQVVaQzV2Q010Wnpodm5LVVp1N3FORjlhZnRwaU1yMEp2QUItMGc2TVY3VURWeDF3VjlzdzZWZmM4UjlMOFNsVFFXc3FQZ05EQlVFTndPTG5yS3N3aVRFbGVoRWhlTVRXaDRlTmJqbTBB?oc=5",
+            "published_at": "2026-12-14T08:00:00+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "cyber",
+              "espionage"
+            ],
+            "actors": [
+              "Russia",
+              "FSB"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 32,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
+            "published_at": "2026-12-26T16:48:08+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [],
+            "categories": [
+              "drone_incident"
+            ],
+            "actors": [
+              "Russia"
+            ],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "medium",
+            "hybrid_threat_score": 29,
+            "hybrid_threat_level": "guarded"
+          },
+          {
+            "id": null,
+            "title": "Orlen Cyberattack Shuts All 30 Lithuanian Stations and Halts Polish Gas Trading - Technology Org",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVS1Ed09rLTZvNFQyX25Hel94UWJiR1FIMFJHQUZoOVdDdjZVWmZ4eGFUQ3A4NGNxekdodmdmdGVMc0lVNlZ3NG1UZkprbXBHTW9BU2I4VUN1ODAwTEFGbHJBZmdrSnF5bUdsTHY3ajdjYnM4Y014Z3NzTDFHNlpIdkN4MFp3ZXRTakY2bDNQT1ZxUEd1MW9LNjJNNUk5aFhwcGN0Ug?oc=5",
+            "published_at": "2026-12-18T08:25:18+00:00",
+            "source_name": null,
+            "primary_country": "Regional",
+            "countries": [
+              "Lithuania",
+              "Poland"
+            ],
+            "categories": [
+              "cyber"
+            ],
+            "actors": [],
+            "locations": [],
+            "event_subtype": "incident",
+            "analytical_layer": "operational",
+            "confidence": "low",
+            "hybrid_threat_score": 29,
             "hybrid_threat_level": "guarded"
           }
         ]

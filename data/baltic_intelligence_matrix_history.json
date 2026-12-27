@@ -2,23 +2,23 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Intelligence Matrix History",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-26T11:47:58.564843+00:00",
+  "generated_at": "2026-12-27T11:54:50.058547+00:00",
   "history_version": "baltic_intelligence_matrix_history_v1_1_backfill_safe",
-  "record_count": 137,
+  "record_count": 138,
   "first_snapshot_date": "2026-08-01",
-  "last_snapshot_date": "2026-12-26",
+  "last_snapshot_date": "2026-12-27",
   "last_update": {
     "mode": "daily_snapshot",
     "action": "inserted",
-    "updated_at": "2026-12-26T11:47:58.564843+00:00",
+    "updated_at": "2026-12-27T11:54:50.058547+00:00",
     "processed_records": 1,
     "inserted_count": 1,
     "replaced_count": 0,
     "inserted_dates": [
-      "2026-12-26"
+      "2026-12-27"
     ],
     "replaced_dates": [],
-    "source_snapshot_generated_at": "2026-12-26T11:47:58.514528+00:00",
+    "source_snapshot_generated_at": "2026-12-27T11:54:49.980244+00:00",
     "source_snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
     "source_score_engine_version": "threat_score_v3_2_current_historical_split"
   },
@@ -35805,6 +35805,503 @@
             "Google News - NATO Eastern Flank Baltic Poland"
           ],
           "related_item_count": 1
+        }
+      ]
+    },
+    {
+      "project": "baltic-hybrid-monitor",
+      "title": "Baltic Hybrid Threat Daily Snapshot",
+      "region": "Baltic states and Poland",
+      "generated_at": "2026-12-27T11:54:49.980244+00:00",
+      "snapshot_date": "2026-12-27",
+      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
+      "score_engine_version": "threat_score_v3_2_current_historical_split",
+      "source_generated_at": "2026-12-27T11:54:49.585620+00:00",
+      "method": {
+        "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
+        "time_basis": "UTC calendar day",
+        "rolling_window_used": false,
+        "rolling_window_days": 0,
+        "threat_index_method": "Operational Index = average of top 5 incident/activity scores. Early Warning Index = average of top 8 indicator scores. Daily Threat Index = 80% operational + 20% early warning when operational events exist; otherwise the early-warning index is used. Lifecycle v4 index-ineligible events are excluded from index calculations.",
+        "assessment_handling": "Assessment events remain visible in counts and event lists but do not contribute to operational or early-warning indices.",
+        "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
+      },
+      "overall_summary": {
+        "event_count": 6,
+        "incident_count": 5,
+        "activity_count": 0,
+        "indicator_count": 1,
+        "assessment_count": 0,
+        "score_total": 189,
+        "average_score": 31.5,
+        "highest_score": 41,
+        "operational_index": 33.8,
+        "early_warning_index": 20.0,
+        "threat_index": 31.04,
+        "overall_level": "guarded"
+      },
+      "country_summary": {
+        "Poland": {
+          "country": "Poland",
+          "event_count": 6,
+          "incident_count": 5,
+          "activity_count": 0,
+          "indicator_count": 1,
+          "assessment_count": 0,
+          "score_total": 189,
+          "average_score": 31.5,
+          "highest_score": 41,
+          "operational_index": 33.8,
+          "early_warning_index": 20.0,
+          "threat_index": 31.04,
+          "overall_level": "guarded",
+          "categories": {
+            "drone_incident": 5,
+            "sabotage": 1
+          },
+          "actors": {
+            "Russia": 6,
+            "NATO": 1
+          }
+        }
+      },
+      "category_summary": {
+        "drone_incident": {
+          "event_count": 5,
+          "score_total": 175,
+          "average_score": 35.0,
+          "highest_score": 41
+        },
+        "sabotage": {
+          "event_count": 1,
+          "score_total": 20,
+          "average_score": 20.0,
+          "highest_score": 20
+        }
+      },
+      "actor_summary": {
+        "Russia": {
+          "event_count": 6,
+          "score_total": 189,
+          "average_score": 31.5,
+          "highest_score": 41
+        },
+        "NATO": {
+          "event_count": 1,
+          "score_total": 20,
+          "average_score": 20.0,
+          "highest_score": 20
+        }
+      },
+      "subtype_summary": {
+        "incident": {
+          "event_count": 5,
+          "score_total": 169,
+          "average_score": 33.8,
+          "highest_score": 41
+        },
+        "activity": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "indicator": {
+          "event_count": 1,
+          "score_total": 20,
+          "average_score": 20.0,
+          "highest_score": 20
+        },
+        "assessment": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "scope_summary": {
+        "direct": {
+          "event_count": 6,
+          "score_total": 189,
+          "average_score": 31.5,
+          "highest_score": 41
+        }
+      },
+      "hotspot": {
+        "location": "Poland",
+        "score": 189,
+        "event_count": 6
+      },
+      "key_driver": "drone_incident",
+      "dominant_actor": "Russia",
+      "top_events": [
+        {
+          "event_id": "880fd6427af68d28",
+          "title": "Poland reveals initial findings from investigation at site where Russian drone crashed - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBidUlWQnRkU3hXT3VCYTNWRHlZamFUMkVLNWRBRVowVExZa3FzQlJPbmxOc1NrZ1lxaUZadGJ2bi10dUJIN0k5MlpBaHhyY2hSOWsyeVVMSkhkZUk3RGJveFozLXjSAXBBVV95cUxQUGdLdmtVRWpVV2FZT1VxdHd2QUJOdTlpQzhzZHo3alUxeGduQ1pYa1c5RWpObXEwSDkwSVRCaVFQZ3NmR21kZlUwYTJ5U3JzNzRhSmdyd3dpSUN0ZGJtRW4zZURfbUwtX002LVJjbndl?oc=5",
+          "published_at": "2026-12-27T09:30:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 41,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "fbcaa4245b25a833",
+          "title": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnVKcFA1YmV2R2dOak5oQlQzSnlkSS1waTE0UXhNeTZHUG5LVUpxRU9KOV93ZFBqZUZVVmg3RzZIWm5CSnRtaER5Tjk2SFAwMDg3aEVMRjl5bk56ZzdtMFRkSGhrVjdNVVRkZGM3RDZDX3Y3ZmpmSEY5VjM4eElJNVFReWZFVmJZMkVoSzhRRjZMYW1QcGFvM1hpcVFIdWo4Wm9qcjZZQUJHcVE?oc=5",
+          "published_at": "2026-12-27T00:32:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 41,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 3
+        },
+        {
+          "event_id": "9fbf95f0468f1c9e",
+          "title": "Poland puts air defences on alert after Russian drone crash - AzerNews",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WcHJWNUtDSG4wZEpBYmRlY2k1V3pVMWFpSFZ2UFlKbDNrY19GYXdLTHdoUHBYa1VnbmZsLXV4OGFyZ2J3VENiNUF6M1plX0xpMml1bg?oc=5",
+          "published_at": "2026-12-27T07:49:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 38,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "873040428df6b09f",
+          "title": "Flight of Russian drone that crashed in Poland disrupted by Ukrainian electronic warfare – Polish defence minister - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVEdRaHRsV3FyWUNxbV9HOG5VYUtGM2MwM1JndHFpSURuZ0dfTDcyZ3k3TlhKZ1hEN3VtM3RPemRONkZLakR3dnlOMllvUEVWTlI1RVdHUlk4RzBNcFM2cWlKMEPSAXBBVV95cUxQbF9Ob3BiOTlzS2hKMmVzSmVlTEI5X1J6Q0Y3cGZQTzM2S2Y3Q1ZMWkpfTVk0X3BIMGk0T0U5WTJoSmYyQV9QQzRQTDM3RENVMnJmSHZCUDgzeXFvQ2xEZlFjWnpqYklRMXMtMlgyam5Y?oc=5",
+          "published_at": "2026-12-27T06:55:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 35,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "e6545c4f9b4834c5",
+          "title": "Poland Reports Russian Drone Incursion and Foils Sabotage Plot - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kQlNqeHdTT1ZodzJra182RVJFVzloakdhRnRaOUlZdWtYZWZNbjBYV2I0eWwtOVpPOGs4b081Q2t2NXhiZTY5YkxhQmJ0MmwzUmU1Zk5GbTNkeUJoWnk1RWNDd184WHda?oc=5",
+          "published_at": "2026-12-27T00:33:27+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident",
+            "sabotage"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 20,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 4
+        },
+        {
+          "event_id": "4ba45fd10726dbac",
+          "title": "Poland Scrambles Fighter Jets as Russian Spy Plane Flies Near Its Airspace - Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdW5FLTJTbmRnaTNXcFNvVjNYZzNTSmtZZFlsMzVHMnNnRzJrRW51bGJIc1dnbmlFVklFM2lyeG1GMmRTbFJxU0dIcXZEdGNrbFViRE14bTlrbkFTR2Y1Y2hzZWVxSmFFdTBDOVBrd1d1bTZNX2Uxcjg2TE9vdDJfMlR2WWJ6c1lkSXVvNkhQdHpjOHljdXJiRGJlYkI4MmJyaEljVE1BMEJ3OFlzVkk3Mkt3?oc=5",
+          "published_at": "2026-12-27T02:13:42+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 14,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 1
+        }
+      ],
+      "events": [
+        {
+          "event_id": "880fd6427af68d28",
+          "title": "Poland reveals initial findings from investigation at site where Russian drone crashed - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBidUlWQnRkU3hXT3VCYTNWRHlZamFUMkVLNWRBRVowVExZa3FzQlJPbmxOc1NrZ1lxaUZadGJ2bi10dUJIN0k5MlpBaHhyY2hSOWsyeVVMSkhkZUk3RGJveFozLXjSAXBBVV95cUxQUGdLdmtVRWpVV2FZT1VxdHd2QUJOdTlpQzhzZHo3alUxeGduQ1pYa1c5RWpObXEwSDkwSVRCaVFQZ3NmR21kZlUwYTJ5U3JzNzRhSmdyd3dpSUN0ZGJtRW4zZURfbUwtX002LVJjbndl?oc=5",
+          "published_at": "2026-12-27T09:30:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 41,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "9fbf95f0468f1c9e",
+          "title": "Poland puts air defences on alert after Russian drone crash - AzerNews",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WcHJWNUtDSG4wZEpBYmRlY2k1V3pVMWFpSFZ2UFlKbDNrY19GYXdLTHdoUHBYa1VnbmZsLXV4OGFyZ2J3VENiNUF6M1plX0xpMml1bg?oc=5",
+          "published_at": "2026-12-27T07:49:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 38,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "873040428df6b09f",
+          "title": "Flight of Russian drone that crashed in Poland disrupted by Ukrainian electronic warfare – Polish defence minister - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVEdRaHRsV3FyWUNxbV9HOG5VYUtGM2MwM1JndHFpSURuZ0dfTDcyZ3k3TlhKZ1hEN3VtM3RPemRONkZLakR3dnlOMllvUEVWTlI1RVdHUlk4RzBNcFM2cWlKMEPSAXBBVV95cUxQbF9Ob3BiOTlzS2hKMmVzSmVlTEI5X1J6Q0Y3cGZQTzM2S2Y3Q1ZMWkpfTVk0X3BIMGk0T0U5WTJoSmYyQV9QQzRQTDM3RENVMnJmSHZCUDgzeXFvQ2xEZlFjWnpqYklRMXMtMlgyam5Y?oc=5",
+          "published_at": "2026-12-27T06:55:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 35,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "4ba45fd10726dbac",
+          "title": "Poland Scrambles Fighter Jets as Russian Spy Plane Flies Near Its Airspace - Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdW5FLTJTbmRnaTNXcFNvVjNYZzNTSmtZZFlsMzVHMnNnRzJrRW51bGJIc1dnbmlFVklFM2lyeG1GMmRTbFJxU0dIcXZEdGNrbFViRE14bTlrbkFTR2Y1Y2hzZWVxSmFFdTBDOVBrd1d1bTZNX2Uxcjg2TE9vdDJfMlR2WWJ6c1lkSXVvNkhQdHpjOHljdXJiRGJlYkI4MmJyaEljVE1BMEJ3OFlzVkk3Mkt3?oc=5",
+          "published_at": "2026-12-27T02:13:42+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 14,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "e6545c4f9b4834c5",
+          "title": "Poland Reports Russian Drone Incursion and Foils Sabotage Plot - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kQlNqeHdTT1ZodzJra182RVJFVzloakdhRnRaOUlZdWtYZWZNbjBYV2I0eWwtOVpPOGs4b081Q2t2NXhiZTY5YkxhQmJ0MmwzUmU1Zk5GbTNkeUJoWnk1RWNDd184WHda?oc=5",
+          "published_at": "2026-12-27T00:33:27+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident",
+            "sabotage"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 20,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic sabotage Russia"
+          ],
+          "related_item_count": 4
+        },
+        {
+          "event_id": "fbcaa4245b25a833",
+          "title": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnVKcFA1YmV2R2dOak5oQlQzSnlkSS1waTE0UXhNeTZHUG5LVUpxRU9KOV93ZFBqZUZVVmg3RzZIWm5CSnRtaER5Tjk2SFAwMDg3aEVMRjl5bk56ZzdtMFRkSGhrVjdNVVRkZGM3RDZDX3Y3ZmpmSEY5VjM4eElJNVFReWZFVmJZMkVoSzhRRjZMYW1QcGFvM1hpcVFIdWo4Wm9qcjZZQUJHcVE?oc=5",
+          "published_at": "2026-12-27T00:32:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 41,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 3
         }
       ]
     }
