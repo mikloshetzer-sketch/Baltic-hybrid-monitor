@@ -2,23 +2,23 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Intelligence Matrix History",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-28T14:33:33.812197+00:00",
+  "generated_at": "2026-12-29T13:43:18.892034+00:00",
   "history_version": "baltic_intelligence_matrix_history_v1_1_backfill_safe",
-  "record_count": 139,
+  "record_count": 140,
   "first_snapshot_date": "2026-08-01",
-  "last_snapshot_date": "2026-12-28",
+  "last_snapshot_date": "2026-12-29",
   "last_update": {
     "mode": "daily_snapshot",
     "action": "inserted",
-    "updated_at": "2026-12-28T14:33:33.812197+00:00",
+    "updated_at": "2026-12-29T13:43:18.892034+00:00",
     "processed_records": 1,
     "inserted_count": 1,
     "replaced_count": 0,
     "inserted_dates": [
-      "2026-12-28"
+      "2026-12-29"
     ],
     "replaced_dates": [],
-    "source_snapshot_generated_at": "2026-12-28T14:33:33.743680+00:00",
+    "source_snapshot_generated_at": "2026-12-29T13:43:18.835162+00:00",
     "source_snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
     "source_score_engine_version": "threat_score_v3_2_current_historical_split"
   },
@@ -36810,6 +36810,737 @@
           "confidence": "low",
           "confidence_score": 38,
           "hybrid_threat_score": 11,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        }
+      ]
+    },
+    {
+      "project": "baltic-hybrid-monitor",
+      "title": "Baltic Hybrid Threat Daily Snapshot",
+      "region": "Baltic states and Poland",
+      "generated_at": "2026-12-29T13:43:18.835162+00:00",
+      "snapshot_date": "2026-12-29",
+      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
+      "score_engine_version": "threat_score_v3_2_current_historical_split",
+      "source_generated_at": "2026-12-29T13:43:18.485825+00:00",
+      "method": {
+        "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
+        "time_basis": "UTC calendar day",
+        "rolling_window_used": false,
+        "rolling_window_days": 0,
+        "threat_index_method": "Operational Index = average of top 5 incident/activity scores. Early Warning Index = average of top 8 indicator scores. Daily Threat Index = 80% operational + 20% early warning when operational events exist; otherwise the early-warning index is used. Lifecycle v4 index-ineligible events are excluded from index calculations.",
+        "assessment_handling": "Assessment events remain visible in counts and event lists but do not contribute to operational or early-warning indices.",
+        "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
+      },
+      "overall_summary": {
+        "event_count": 9,
+        "incident_count": 5,
+        "activity_count": 0,
+        "indicator_count": 4,
+        "assessment_count": 0,
+        "score_total": 181,
+        "average_score": 20.11,
+        "highest_score": 41,
+        "operational_index": 27.8,
+        "early_warning_index": 10.5,
+        "threat_index": 24.34,
+        "overall_level": "guarded"
+      },
+      "country_summary": {
+        "Estonia": {
+          "country": "Estonia",
+          "event_count": 1,
+          "incident_count": 0,
+          "activity_count": 0,
+          "indicator_count": 1,
+          "assessment_count": 0,
+          "score_total": 6,
+          "average_score": 6.0,
+          "highest_score": 6,
+          "operational_index": 0.0,
+          "early_warning_index": 6.0,
+          "threat_index": 6.0,
+          "overall_level": "low",
+          "categories": {
+            "border_pressure": 1
+          },
+          "actors": {}
+        },
+        "Poland": {
+          "country": "Poland",
+          "event_count": 5,
+          "incident_count": 2,
+          "activity_count": 0,
+          "indicator_count": 3,
+          "assessment_count": 0,
+          "score_total": 116,
+          "average_score": 23.2,
+          "highest_score": 41,
+          "operational_index": 40.0,
+          "early_warning_index": 12.0,
+          "threat_index": 34.4,
+          "overall_level": "guarded",
+          "categories": {
+            "drone_incident": 3,
+            "military_provocation": 1
+          },
+          "actors": {
+            "Russia": 5,
+            "NATO": 2
+          }
+        },
+        "Regional": {
+          "country": "Regional",
+          "event_count": 3,
+          "incident_count": 3,
+          "activity_count": 0,
+          "indicator_count": 0,
+          "assessment_count": 0,
+          "score_total": 59,
+          "average_score": 19.67,
+          "highest_score": 22,
+          "operational_index": 19.67,
+          "early_warning_index": 0.0,
+          "threat_index": 15.74,
+          "overall_level": "low",
+          "categories": {
+            "military_provocation": 2,
+            "espionage": 1
+          },
+          "actors": {
+            "Russia": 3,
+            "FSB": 1
+          }
+        }
+      },
+      "category_summary": {
+        "drone_incident": {
+          "event_count": 3,
+          "score_total": 93,
+          "average_score": 31.0,
+          "highest_score": 41
+        },
+        "military_provocation": {
+          "event_count": 3,
+          "score_total": 50,
+          "average_score": 16.67,
+          "highest_score": 22
+        },
+        "espionage": {
+          "event_count": 1,
+          "score_total": 21,
+          "average_score": 21.0,
+          "highest_score": 21
+        },
+        "border_pressure": {
+          "event_count": 1,
+          "score_total": 6,
+          "average_score": 6.0,
+          "highest_score": 6
+        }
+      },
+      "actor_summary": {
+        "Russia": {
+          "event_count": 8,
+          "score_total": 175,
+          "average_score": 21.88,
+          "highest_score": 41
+        },
+        "NATO": {
+          "event_count": 2,
+          "score_total": 24,
+          "average_score": 12.0,
+          "highest_score": 13
+        },
+        "FSB": {
+          "event_count": 1,
+          "score_total": 21,
+          "average_score": 21.0,
+          "highest_score": 21
+        }
+      },
+      "subtype_summary": {
+        "incident": {
+          "event_count": 5,
+          "score_total": 139,
+          "average_score": 27.8,
+          "highest_score": 41
+        },
+        "activity": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "indicator": {
+          "event_count": 4,
+          "score_total": 42,
+          "average_score": 10.5,
+          "highest_score": 13
+        },
+        "assessment": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "scope_summary": {
+        "direct": {
+          "event_count": 6,
+          "score_total": 122,
+          "average_score": 20.33,
+          "highest_score": 41
+        },
+        "external_context": {
+          "event_count": 3,
+          "score_total": 59,
+          "average_score": 19.67,
+          "highest_score": 22
+        }
+      },
+      "hotspot": {
+        "location": "Poland",
+        "score": 116,
+        "event_count": 5
+      },
+      "key_driver": "drone_incident",
+      "dominant_actor": "Russia",
+      "top_events": [
+        {
+          "event_id": "ec71ac360d6d83c0",
+          "title": "Tusk Presents Evidence That Russian Geran-5 Drone Crashed in Poland - REFORM.news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUd1UlhyM2FSRnhkbzJfaFNhTXowWjBNTzV4U1NDWEluWGVxX1AySC1DX0NLTDBRd2Nuck52N3dxQl80RG84V0xneHN6UXp0T3ZkUnhyX01LRzdzWmE3bGtXNGZsZFN2SjNnNDJtZjJKNTNGRnJyM3pieGVIeTdOYnI5dWwySm1OTWdGeVJXdE1FMFc1Y0HSAZsBQVVfeXFMTWZzY3lxcVo4Ui1SczlZTWZaSFVobk92dnpFVklxZjZyeEFEeTZxb2JoY1QyTlA0bU01ZUFZQnJialV4RXU1NnBvcy15MmNtYmtoR3c2akpJZTZST1RXQ3J3U2RNOEtBV1ZNOVAtQVhGYUhid1lGU2JfWlktRGN2MWw3MWtaTzVYNmhhUk9WX2pVa0hGMEg1TzQ3Z3M?oc=5",
+          "published_at": "2026-12-29T11:46:07+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 41,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "df37e1d3f72a1fa8",
+          "title": "Putin Denies Russian Drone Entered Poland, Citing 135 km Distance - ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNME9rVW9UVFVqM3hNSGk1N3liYTZaS2NTYzFwQUIwcWVZamJvcHJKMnVPZW9hS1JPSy1WUUhmWlJhWGRGU21pZDZKY2I2NjQwWjI3N1BpVUoxaUlEbXNrVTZuVnFPOExwOExIVUtGOG40SnUxSjhmVThiMUpIZXRsVkdTUEpoQ1NKZWpfc1ZDMXMzVzZrQVAxMUJKdWhHX2VMOVRNZUtOSERabHpZSVF3bWhfWFluWXJiRS0yNVZZVk0?oc=5",
+          "published_at": "2026-12-29T10:35:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 39,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "c12ce25c09b7bd5d",
+          "title": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\" - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnNab2VKeERvcmlfWDdXZzgySjYtVmRzbXZVU2kzenpPd2FYZjdoQ1hfNlVPREtoczBxM2NYYnB5b3BIMVVkSWNkU2c4bVNXb1hYZ0NZM2dUR1ZGR1VFc1daNHpZRC1RWENLS1l4V2NtQWpWLVpaSm91SFY2SGxoQ3hVUS13Z3ZZb3c?oc=5",
+          "published_at": "2026-12-29T08:19:35+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 56,
+          "hybrid_threat_score": 22,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - NATO Baltic hybrid threat",
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "9c10ad86f270c1aa",
+          "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+          "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+          "published_at": "2026-12-29T13:00:00+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "espionage"
+          ],
+          "actors": [
+            "Russia",
+            "FSB"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 21,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "The Record Cybersecurity"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "1f9904a12d62d96d",
+          "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmN5bkg3eEZ0S1B4cjRMeTcxTXZoTmRua3RMakQ3NWptU0VFRVhrQWs1YlJqcmRGZ21CeV9pdFRBdzBiYnFLanI5RWVDQlNybV90bUdzTDZRNjU1aEN3MWZzblJsbTJ2WkZLcm5lVHlWU0NidWIwR29CMGlaTmxhZkZKaGJqUXlSeWdUbWtKczRPbGF3dHRhcElCTEpTRkFPb0RlY1F6aFBsUF9QSm1uNzhhRTA4LU1xNEdZ0gHAAUFVX3lxTE1KZGV5NWNKNTNGLVJuY3FscFJPZkxIaHdLTnhwbFdZbWpCZkQ3eGYtdDl5OUE5WkZFaVV2VFQ5VjNIRDZ5N3dpMHppY3RjVDF6RlJwc0pBQ3p4WE5DdGJqTG5qQUx6NDNBOHM4YnVubUdna1JhX01XOWtuMjJLN0hiVEM5Yk4yQlQ4d2VxSUtzRkgxaUU3eFdaWHM1QlBHaUxGVDVtbHJiSXZyZHBPelRiYVMxT0J4ck82NmY2ejBwZQ?oc=5",
+          "published_at": "2026-12-29T09:51:09+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 16,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "269b78884c7dd0da",
+          "title": "Poland Accuses Russia Of Trying To Divide NATO Over Drone Incursion - Arise News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWTJwdlBpYjVESkEyRGtzbzFDM0JjWm9oYzl6ekJHcXJoUFdvcmdmZmtIZXk5VEllcnVKZWtkVDhLTm42V3BDQUx4V3VOd2dkS0RyQURJd3hUek1Bd3R2clFablZZZlhxMGk0VkVPVkxLU095VmFrRzZ3Q3U5WEhxUDdEYUJRSGgtQWdVdjh0ak1nWWc?oc=5",
+          "published_at": "2026-12-29T13:41:17+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 13,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "89173ba4a516e6ac",
+          "title": "Putin dismisses Poland’s Russian drone claim, explains missile incursion into Finland | Videos - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQzNfZWVHNEQtd2dpZzJXUUFZS1N6bXVJbUFOU01UdkFHSEFIdW5NR29pT0YzWkxORndieEppYXlfenZnczlUNnZZdU1FZzg1dk52UUdvX2ZaS01vNlU1MHdwWUpfM0xOaDRaM3hiTnBhbTBxcGpyMExYcUlzRE4zVUtPSzF4VTJ1RzZFN0NBVHlwNXN3Vzg3TzVtajFGWldiaEVCRzJEMHAyUDhkLXd2bm1mS0l5WTIzRTFiWDU0ZVVvQllBdGRVRXdkblg0dEdxSVoydmx2MDFtWTjSAeABQVVfeXFMTmxtRkVHTGFwZWtET0lpOUFOTDIxNGJPWkEybVJSTlNiTVIyWmtjcU1PQW1VaUtPeW4wQ1pINGdNcjlqZnlVdENHY3JCNGxJcFdyTnc4RnN4TjdHbHVYZ0VpaG1mX3puZUx1aWNyc1I2Umx6LUFlTGRCX1gydU8zZTNSWW5MM3hmNDFqZmluWi1pS3daeWl5MnBoZ2pPeUZyLWt3MFNaa2JxVzhGYklfUlhKNy1XWjloREdjR29HSFRoZGJrRmYyVVJRTG9MazBuVUdNVDN0dEYyWFZ3MldMRGY?oc=5",
+          "published_at": "2026-12-29T06:51:51+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 12,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "9a990e6826779245",
+          "title": "Poland warns of Russian attempts to divide NATO over airspace incursions - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
+          "published_at": "2026-12-29T12:34:03+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 56,
+          "hybrid_threat_score": 11,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - NATO Baltic hybrid threat",
+            "Google News - Kaliningrad hybrid threat"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "96abf5e83087dd76",
+          "title": "Government approves contested healthcare price caps despite pushback",
+          "url": "https://news.err.ee/1610236147/government-approves-contested-healthcare-price-caps-despite-pushback",
+          "published_at": "2026-12-29T12:39:00+00:00",
+          "primary_country": "Estonia",
+          "countries": [
+            "Estonia"
+          ],
+          "categories": [
+            "border_pressure"
+          ],
+          "actors": [],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 6,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "ERR News Estonia"
+          ],
+          "related_item_count": 1
+        }
+      ],
+      "events": [
+        {
+          "event_id": "269b78884c7dd0da",
+          "title": "Poland Accuses Russia Of Trying To Divide NATO Over Drone Incursion - Arise News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWTJwdlBpYjVESkEyRGtzbzFDM0JjWm9oYzl6ekJHcXJoUFdvcmdmZmtIZXk5VEllcnVKZWtkVDhLTm42V3BDQUx4V3VOd2dkS0RyQURJd3hUek1Bd3R2clFablZZZlhxMGk0VkVPVkxLU095VmFrRzZ3Q3U5WEhxUDdEYUJRSGgtQWdVdjh0ak1nWWc?oc=5",
+          "published_at": "2026-12-29T13:41:17+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 13,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "9c10ad86f270c1aa",
+          "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+          "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+          "published_at": "2026-12-29T13:00:00+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "espionage"
+          ],
+          "actors": [
+            "Russia",
+            "FSB"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 21,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "The Record Cybersecurity"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "96abf5e83087dd76",
+          "title": "Government approves contested healthcare price caps despite pushback",
+          "url": "https://news.err.ee/1610236147/government-approves-contested-healthcare-price-caps-despite-pushback",
+          "published_at": "2026-12-29T12:39:00+00:00",
+          "primary_country": "Estonia",
+          "countries": [
+            "Estonia"
+          ],
+          "categories": [
+            "border_pressure"
+          ],
+          "actors": [],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 6,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "ERR News Estonia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "9a990e6826779245",
+          "title": "Poland warns of Russian attempts to divide NATO over airspace incursions - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
+          "published_at": "2026-12-29T12:34:03+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [],
+          "actors": [
+            "Russia",
+            "NATO"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 56,
+          "hybrid_threat_score": 11,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - NATO Baltic hybrid threat",
+            "Google News - Kaliningrad hybrid threat"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "ec71ac360d6d83c0",
+          "title": "Tusk Presents Evidence That Russian Geran-5 Drone Crashed in Poland - REFORM.news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUd1UlhyM2FSRnhkbzJfaFNhTXowWjBNTzV4U1NDWEluWGVxX1AySC1DX0NLTDBRd2Nuck52N3dxQl80RG84V0xneHN6UXp0T3ZkUnhyX01LRzdzWmE3bGtXNGZsZFN2SjNnNDJtZjJKNTNGRnJyM3pieGVIeTdOYnI5dWwySm1OTWdGeVJXdE1FMFc1Y0HSAZsBQVVfeXFMTWZzY3lxcVo4Ui1SczlZTWZaSFVobk92dnpFVklxZjZyeEFEeTZxb2JoY1QyTlA0bU01ZUFZQnJialV4RXU1NnBvcy15MmNtYmtoR3c2akpJZTZST1RXQ3J3U2RNOEtBV1ZNOVAtQVhGYUhid1lGU2JfWlktRGN2MWw3MWtaTzVYNmhhUk9WX2pVa0hGMEg1TzQ3Z3M?oc=5",
+          "published_at": "2026-12-29T11:46:07+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 2,
+          "confidence": "low",
+          "confidence_score": 46,
+          "hybrid_threat_score": 41,
+          "hybrid_threat_level": "elevated",
+          "source_names": [
+            "Google News - Baltic drone incident Russia",
+            "Google News - Baltic airspace violation Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "df37e1d3f72a1fa8",
+          "title": "Putin Denies Russian Drone Entered Poland, Citing 135 km Distance - ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNME9rVW9UVFVqM3hNSGk1N3liYTZaS2NTYzFwQUIwcWVZamJvcHJKMnVPZW9hS1JPSy1WUUhmWlJhWGRGU21pZDZKY2I2NjQwWjI3N1BpVUoxaUlEbXNrVTZuVnFPOExwOExIVUtGOG40SnUxSjhmVThiMUpIZXRsVkdTUEpoQ1NKZWpfc1ZDMXMzVzZrQVAxMUJKdWhHX2VMOVRNZUtOSERabHpZSVF3bWhfWFluWXJiRS0yNVZZVk0?oc=5",
+          "published_at": "2026-12-29T10:35:00+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 39,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "1f9904a12d62d96d",
+          "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmN5bkg3eEZ0S1B4cjRMeTcxTXZoTmRua3RMakQ3NWptU0VFRVhrQWs1YlJqcmRGZ21CeV9pdFRBdzBiYnFLanI5RWVDQlNybV90bUdzTDZRNjU1aEN3MWZzblJsbTJ2WkZLcm5lVHlWU0NidWIwR29CMGlaTmxhZkZKaGJqUXlSeWdUbWtKczRPbGF3dHRhcElCTEpTRkFPb0RlY1F6aFBsUF9QSm1uNzhhRTA4LU1xNEdZ0gHAAUFVX3lxTE1KZGV5NWNKNTNGLVJuY3FscFJPZkxIaHdLTnhwbFdZbWpCZkQ3eGYtdDl5OUE5WkZFaVV2VFQ5VjNIRDZ5N3dpMHppY3RjVDF6RlJwc0pBQ3p4WE5DdGJqTG5qQUx6NDNBOHM4YnVubUdna1JhX01XOWtuMjJLN0hiVEM5Yk4yQlQ4d2VxSUtzRkgxaUU3eFdaWHM1QlBHaUxGVDVtbHJiSXZyZHBPelRiYVMxT0J4ck82NmY2ejBwZQ?oc=5",
+          "published_at": "2026-12-29T09:51:09+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 16,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        },
+        {
+          "event_id": "c12ce25c09b7bd5d",
+          "title": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\" - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnNab2VKeERvcmlfWDdXZzgySjYtVmRzbXZVU2kzenpPd2FYZjdoQ1hfNlVPREtoczBxM2NYYnB5b3BIMVVkSWNkU2c4bVNXb1hYZ0NZM2dUR1ZGR1VFc1daNHpZRC1RWENLS1l4V2NtQWpWLVpaSm91SFY2SGxoQ3hVUS13Z3ZZb3c?oc=5",
+          "published_at": "2026-12-29T08:19:35+00:00",
+          "primary_country": "Regional",
+          "countries": [],
+          "categories": [
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "operational",
+          "event_subtype": "incident",
+          "analysis_layer": null,
+          "geographic_scope": "external_context",
+          "source_count": 2,
+          "confidence": "medium",
+          "confidence_score": 56,
+          "hybrid_threat_score": 22,
+          "hybrid_threat_level": "guarded",
+          "source_names": [
+            "Google News - NATO Baltic hybrid threat",
+            "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 2
+        },
+        {
+          "event_id": "89173ba4a516e6ac",
+          "title": "Putin dismisses Poland’s Russian drone claim, explains missile incursion into Finland | Videos - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQzNfZWVHNEQtd2dpZzJXUUFZS1N6bXVJbUFOU01UdkFHSEFIdW5NR29pT0YzWkxORndieEppYXlfenZnczlUNnZZdU1FZzg1dk52UUdvX2ZaS01vNlU1MHdwWUpfM0xOaDRaM3hiTnBhbTBxcGpyMExYcUlzRE4zVUtPSzF4VTJ1RzZFN0NBVHlwNXN3Vzg3TzVtajFGWldiaEVCRzJEMHAyUDhkLXd2bm1mS0l5WTIzRTFiWDU0ZVVvQllBdGRVRXdkblg0dEdxSVoydmx2MDFtWTjSAeABQVVfeXFMTmxtRkVHTGFwZWtET0lpOUFOTDIxNGJPWkEybVJSTlNiTVIyWmtjcU1PQW1VaUtPeW4wQ1pINGdNcjlqZnlVdENHY3JCNGxJcFdyTnc4RnN4TjdHbHVYZ0VpaG1mX3puZUx1aWNyc1I2Umx6LUFlTGRCX1gydU8zZTNSWW5MM3hmNDFqZmluWi1pS3daeWl5MnBoZ2pPeUZyLWt3MFNaa2JxVzhGYklfUlhKNy1XWjloREdjR29HSFRoZGJrRmYyVVJRTG9MazBuVUdNVDN0dEYyWFZ3MldMRGY?oc=5",
+          "published_at": "2026-12-29T06:51:51+00:00",
+          "primary_country": "Poland",
+          "countries": [
+            "Poland"
+          ],
+          "categories": [
+            "military_provocation"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 12,
           "hybrid_threat_level": "low",
           "source_names": [
             "Google News - Baltic drone incident Russia"
