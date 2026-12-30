@@ -2,23 +2,23 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Intelligence Matrix History",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-29T13:43:18.892034+00:00",
+  "generated_at": "2026-12-30T12:57:59.298981+00:00",
   "history_version": "baltic_intelligence_matrix_history_v1_1_backfill_safe",
-  "record_count": 140,
+  "record_count": 141,
   "first_snapshot_date": "2026-08-01",
-  "last_snapshot_date": "2026-12-29",
+  "last_snapshot_date": "2026-12-30",
   "last_update": {
     "mode": "daily_snapshot",
     "action": "inserted",
-    "updated_at": "2026-12-29T13:43:18.892034+00:00",
+    "updated_at": "2026-12-30T12:57:59.298981+00:00",
     "processed_records": 1,
     "inserted_count": 1,
     "replaced_count": 0,
     "inserted_dates": [
-      "2026-12-29"
+      "2026-12-30"
     ],
     "replaced_dates": [],
-    "source_snapshot_generated_at": "2026-12-29T13:43:18.835162+00:00",
+    "source_snapshot_generated_at": "2026-12-30T12:57:59.165294+00:00",
     "source_snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
     "source_score_engine_version": "threat_score_v3_2_current_historical_split"
   },
@@ -37544,6 +37544,183 @@
           "hybrid_threat_level": "low",
           "source_names": [
             "Google News - Baltic drone incident Russia"
+          ],
+          "related_item_count": 1
+        }
+      ]
+    },
+    {
+      "project": "baltic-hybrid-monitor",
+      "title": "Baltic Hybrid Threat Daily Snapshot",
+      "region": "Baltic states and Poland",
+      "generated_at": "2026-12-30T12:57:59.165294+00:00",
+      "snapshot_date": "2026-12-30",
+      "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
+      "score_engine_version": "threat_score_v3_2_current_historical_split",
+      "source_generated_at": "2026-12-30T12:57:58.770216+00:00",
+      "method": {
+        "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
+        "time_basis": "UTC calendar day",
+        "rolling_window_used": false,
+        "rolling_window_days": 0,
+        "threat_index_method": "Operational Index = average of top 5 incident/activity scores. Early Warning Index = average of top 8 indicator scores. Daily Threat Index = 80% operational + 20% early warning when operational events exist; otherwise the early-warning index is used. Lifecycle v4 index-ineligible events are excluded from index calculations.",
+        "assessment_handling": "Assessment events remain visible in counts and event lists but do not contribute to operational or early-warning indices.",
+        "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
+      },
+      "overall_summary": {
+        "event_count": 1,
+        "incident_count": 0,
+        "activity_count": 0,
+        "indicator_count": 1,
+        "assessment_count": 0,
+        "score_total": 12,
+        "average_score": 12.0,
+        "highest_score": 12,
+        "operational_index": 0.0,
+        "early_warning_index": 12.0,
+        "threat_index": 12.0,
+        "overall_level": "low"
+      },
+      "country_summary": {
+        "Estonia": {
+          "country": "Estonia",
+          "event_count": 1,
+          "incident_count": 0,
+          "activity_count": 0,
+          "indicator_count": 1,
+          "assessment_count": 0,
+          "score_total": 12,
+          "average_score": 12.0,
+          "highest_score": 12,
+          "operational_index": 0.0,
+          "early_warning_index": 12.0,
+          "threat_index": 12.0,
+          "overall_level": "low",
+          "categories": {
+            "drone_incident": 1
+          },
+          "actors": {
+            "Russia": 1
+          }
+        }
+      },
+      "category_summary": {
+        "drone_incident": {
+          "event_count": 1,
+          "score_total": 12,
+          "average_score": 12.0,
+          "highest_score": 12
+        }
+      },
+      "actor_summary": {
+        "Russia": {
+          "event_count": 1,
+          "score_total": 12,
+          "average_score": 12.0,
+          "highest_score": 12
+        }
+      },
+      "subtype_summary": {
+        "incident": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "activity": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        },
+        "indicator": {
+          "event_count": 1,
+          "score_total": 12,
+          "average_score": 12.0,
+          "highest_score": 12
+        },
+        "assessment": {
+          "event_count": 0,
+          "score_total": 0,
+          "average_score": 0.0,
+          "highest_score": 0
+        }
+      },
+      "scope_summary": {
+        "direct": {
+          "event_count": 1,
+          "score_total": 12,
+          "average_score": 12.0,
+          "highest_score": 12
+        }
+      },
+      "hotspot": {
+        "location": "Estonia",
+        "score": 12,
+        "event_count": 1
+      },
+      "key_driver": "drone_incident",
+      "dominant_actor": "Russia",
+      "top_events": [
+        {
+          "event_id": "f68fc67fd627b956",
+          "title": "Drone debris continues to wash up on Estonia's beaches",
+          "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+          "published_at": "2026-12-30T07:04:00+00:00",
+          "primary_country": "Estonia",
+          "countries": [
+            "Estonia"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 12,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "ERR News Estonia"
+          ],
+          "related_item_count": 1
+        }
+      ],
+      "events": [
+        {
+          "event_id": "f68fc67fd627b956",
+          "title": "Drone debris continues to wash up on Estonia's beaches",
+          "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+          "published_at": "2026-12-30T07:04:00+00:00",
+          "primary_country": "Estonia",
+          "countries": [
+            "Estonia"
+          ],
+          "categories": [
+            "drone_incident"
+          ],
+          "actors": [
+            "Russia"
+          ],
+          "locations": [],
+          "event_type": "warning",
+          "event_subtype": "indicator",
+          "analysis_layer": null,
+          "geographic_scope": "direct",
+          "source_count": 1,
+          "confidence": "low",
+          "confidence_score": 38,
+          "hybrid_threat_score": 12,
+          "hybrid_threat_level": "low",
+          "source_names": [
+            "ERR News Estonia"
           ],
           "related_item_count": 1
         }
