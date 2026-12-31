@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2026-12-30T12:57:59.165294+00:00",
-  "snapshot_date": "2026-12-30",
+  "generated_at": "2026-12-31T13:16:34.411407+00:00",
+  "snapshot_date": "2026-12-31",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2026-12-30T12:57:58.770216+00:00",
+  "source_generated_at": "2026-12-31T13:16:34.134923+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -18,63 +18,54 @@
   },
   "overall_summary": {
     "event_count": 1,
-    "incident_count": 0,
+    "incident_count": 1,
     "activity_count": 0,
-    "indicator_count": 1,
+    "indicator_count": 0,
     "assessment_count": 0,
-    "score_total": 12,
-    "average_score": 12.0,
-    "highest_score": 12,
-    "operational_index": 0.0,
-    "early_warning_index": 12.0,
-    "threat_index": 12.0,
-    "overall_level": "low"
+    "score_total": 27,
+    "average_score": 27.0,
+    "highest_score": 27,
+    "operational_index": 27.0,
+    "early_warning_index": 0.0,
+    "threat_index": 21.6,
+    "overall_level": "guarded"
   },
   "country_summary": {
     "Estonia": {
       "country": "Estonia",
       "event_count": 1,
-      "incident_count": 0,
+      "incident_count": 1,
       "activity_count": 0,
-      "indicator_count": 1,
+      "indicator_count": 0,
       "assessment_count": 0,
-      "score_total": 12,
-      "average_score": 12.0,
-      "highest_score": 12,
-      "operational_index": 0.0,
-      "early_warning_index": 12.0,
-      "threat_index": 12.0,
-      "overall_level": "low",
+      "score_total": 27,
+      "average_score": 27.0,
+      "highest_score": 27,
+      "operational_index": 27.0,
+      "early_warning_index": 0.0,
+      "threat_index": 21.6,
+      "overall_level": "guarded",
       "categories": {
-        "drone_incident": 1
+        "cyber": 1
       },
-      "actors": {
-        "Russia": 1
-      }
+      "actors": {}
     }
   },
   "category_summary": {
-    "drone_incident": {
+    "cyber": {
       "event_count": 1,
-      "score_total": 12,
-      "average_score": 12.0,
-      "highest_score": 12
+      "score_total": 27,
+      "average_score": 27.0,
+      "highest_score": 27
     }
   },
-  "actor_summary": {
-    "Russia": {
-      "event_count": 1,
-      "score_total": 12,
-      "average_score": 12.0,
-      "highest_score": 12
-    }
-  },
+  "actor_summary": {},
   "subtype_summary": {
     "incident": {
-      "event_count": 0,
-      "score_total": 0,
-      "average_score": 0.0,
-      "highest_score": 0
+      "event_count": 1,
+      "score_total": 27,
+      "average_score": 27.0,
+      "highest_score": 27
     },
     "activity": {
       "event_count": 0,
@@ -83,10 +74,10 @@
       "highest_score": 0
     },
     "indicator": {
-      "event_count": 1,
-      "score_total": 12,
-      "average_score": 12.0,
-      "highest_score": 12
+      "event_count": 0,
+      "score_total": 0,
+      "average_score": 0.0,
+      "highest_score": 0
     },
     "assessment": {
       "event_count": 0,
@@ -98,44 +89,42 @@
   "scope_summary": {
     "direct": {
       "event_count": 1,
-      "score_total": 12,
-      "average_score": 12.0,
-      "highest_score": 12
+      "score_total": 27,
+      "average_score": 27.0,
+      "highest_score": 27
     }
   },
   "hotspot": {
     "location": "Estonia",
-    "score": 12,
+    "score": 27,
     "event_count": 1
   },
-  "key_driver": "drone_incident",
-  "dominant_actor": "Russia",
+  "key_driver": "cyber",
+  "dominant_actor": null,
   "top_events": [
     {
-      "event_id": "f68fc67fd627b956",
-      "title": "Drone debris continues to wash up on Estonia's beaches",
-      "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
-      "published_at": "2026-12-30T07:04:00+00:00",
+      "event_id": "c182f917c984a3e0",
+      "title": "Criminals access Holm Bank customer data in cyberattack",
+      "url": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
+      "published_at": "2026-12-31T06:53:00+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
       ],
       "categories": [
-        "drone_incident"
+        "cyber"
       ],
-      "actors": [
-        "Russia"
-      ],
+      "actors": [],
       "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
+      "event_type": "operational",
+      "event_subtype": "incident",
       "analysis_layer": null,
       "geographic_scope": "direct",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 12,
-      "hybrid_threat_level": "low",
+      "hybrid_threat_score": 27,
+      "hybrid_threat_level": "guarded",
       "source_names": [
         "ERR News Estonia"
       ],
@@ -144,30 +133,28 @@
   ],
   "events": [
     {
-      "event_id": "f68fc67fd627b956",
-      "title": "Drone debris continues to wash up on Estonia's beaches",
-      "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
-      "published_at": "2026-12-30T07:04:00+00:00",
+      "event_id": "c182f917c984a3e0",
+      "title": "Criminals access Holm Bank customer data in cyberattack",
+      "url": "https://news.err.ee/1610237677/criminals-access-holm-bank-customer-data-in-cyberattack",
+      "published_at": "2026-12-31T06:53:00+00:00",
       "primary_country": "Estonia",
       "countries": [
         "Estonia"
       ],
       "categories": [
-        "drone_incident"
+        "cyber"
       ],
-      "actors": [
-        "Russia"
-      ],
+      "actors": [],
       "locations": [],
-      "event_type": "warning",
-      "event_subtype": "indicator",
+      "event_type": "operational",
+      "event_subtype": "incident",
       "analysis_layer": null,
       "geographic_scope": "direct",
       "source_count": 1,
       "confidence": "low",
       "confidence_score": 38,
-      "hybrid_threat_score": 12,
-      "hybrid_threat_level": "low",
+      "hybrid_threat_score": 27,
+      "hybrid_threat_level": "guarded",
       "source_names": [
         "ERR News Estonia"
       ],
