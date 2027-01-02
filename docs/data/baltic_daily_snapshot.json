@@ -2,11 +2,11 @@
   "project": "baltic-hybrid-monitor",
   "title": "Baltic Hybrid Threat Daily Snapshot",
   "region": "Baltic states and Poland",
-  "generated_at": "2027-01-01T13:48:09.820175+00:00",
-  "snapshot_date": "2027-01-01",
+  "generated_at": "2027-01-02T12:25:10.279210+00:00",
+  "snapshot_date": "2027-01-02",
   "snapshot_version": "baltic_daily_snapshot_v1_1_exact_day",
   "score_engine_version": "threat_score_v3_2_current_historical_split",
-  "source_generated_at": "2027-01-01T13:48:09.429833+00:00",
+  "source_generated_at": "2027-01-02T12:25:09.897125+00:00",
   "method": {
     "description": "Exact UTC calendar-day snapshot built only from scored events whose published_at date equals snapshot_date.",
     "time_basis": "UTC calendar day",
@@ -17,11 +17,11 @@
     "retention_role": "This file is the current exact-day snapshot. Long-term retention belongs to the history and future intelligence matrix history datasets."
   },
   "overall_summary": {
-    "event_count": 0,
+    "event_count": 1,
     "incident_count": 0,
     "activity_count": 0,
     "indicator_count": 0,
-    "assessment_count": 0,
+    "assessment_count": 1,
     "score_total": 0,
     "average_score": 0.0,
     "highest_score": 0,
@@ -30,9 +30,36 @@
     "threat_index": 0.0,
     "overall_level": "low"
   },
-  "country_summary": {},
+  "country_summary": {
+    "Poland": {
+      "country": "Poland",
+      "event_count": 1,
+      "incident_count": 0,
+      "activity_count": 0,
+      "indicator_count": 0,
+      "assessment_count": 1,
+      "score_total": 0,
+      "average_score": 0.0,
+      "highest_score": 0,
+      "operational_index": 0.0,
+      "early_warning_index": 0.0,
+      "threat_index": 0.0,
+      "overall_level": "low",
+      "categories": {},
+      "actors": {
+        "Russia": 1
+      }
+    }
+  },
   "category_summary": {},
-  "actor_summary": {},
+  "actor_summary": {
+    "Russia": {
+      "event_count": 1,
+      "score_total": 0,
+      "average_score": 0.0,
+      "highest_score": 0
+    }
+  },
   "subtype_summary": {
     "incident": {
       "event_count": 0,
@@ -53,20 +80,85 @@
       "highest_score": 0
     },
     "assessment": {
-      "event_count": 0,
+      "event_count": 1,
       "score_total": 0,
       "average_score": 0.0,
       "highest_score": 0
     }
   },
-  "scope_summary": {},
+  "scope_summary": {
+    "direct": {
+      "event_count": 1,
+      "score_total": 0,
+      "average_score": 0.0,
+      "highest_score": 0
+    }
+  },
   "hotspot": {
-    "location": null,
+    "location": "Poland",
     "score": 0,
-    "event_count": 0
+    "event_count": 1
   },
   "key_driver": null,
-  "dominant_actor": null,
-  "top_events": [],
-  "events": []
+  "dominant_actor": "Russia",
+  "top_events": [
+    {
+      "event_id": "3a323261566f5988",
+      "title": "Tusk Says Poland Faces Toughest Test Since 1989 as Russian Pressure and Hybrid Threats Grow - Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sQ013QV9PUUh2a1VPeXNxR2U3Y1labVRTU2V4Zmdmd3M0N1dsM2lkTnpRVzEtY0g3QXVrcmFTYUZUZG1sbGZrRVFacw?oc=5",
+      "published_at": "2027-01-02T12:07:59+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat"
+      ],
+      "related_item_count": 1
+    }
+  ],
+  "events": [
+    {
+      "event_id": "3a323261566f5988",
+      "title": "Tusk Says Poland Faces Toughest Test Since 1989 as Russian Pressure and Hybrid Threats Grow - Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sQ013QV9PUUh2a1VPeXNxR2U3Y1labVRTU2V4Zmdmd3M0N1dsM2lkTnpRVzEtY0g3QXVrcmFTYUZUZG1sbGZrRVFacw?oc=5",
+      "published_at": "2027-01-02T12:07:59+00:00",
+      "primary_country": "Poland",
+      "countries": [
+        "Poland"
+      ],
+      "categories": [],
+      "actors": [
+        "Russia"
+      ],
+      "locations": [],
+      "event_type": "background",
+      "event_subtype": "assessment",
+      "analysis_layer": null,
+      "geographic_scope": "direct",
+      "source_count": 1,
+      "confidence": "low",
+      "confidence_score": 38,
+      "hybrid_threat_score": 0,
+      "hybrid_threat_level": "low",
+      "source_names": [
+        "Google News - Baltic Russia hybrid threat"
+      ],
+      "related_item_count": 1
+    }
+  ]
 }
